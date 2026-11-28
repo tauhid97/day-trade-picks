@@ -6,13 +6,13 @@
   },
   "Bull Flag": {
     "mode": "live",
-    "why": "Playing: averaging +0.44R over backtest (13 trades)",
+    "why": "Playing: averaging +0.35R over backtest (10 trades)",
     "since": "2026-11-21"
   },
   "Oversold Comeback": {
-    "mode": "live",
-    "why": "Holding: averaging -0.08R over backtest (18 trades) (not clearly good or bad)",
-    "since": "2026-11-07"
+    "mode": "practice",
+    "why": "Benched: averaging -0.25R over backtest (19 trades)",
+    "since": "2026-11-28"
   },
   "Episodic Pivot": {
     "mode": "practice",
@@ -26,7 +26,7 @@
   },
   "Gap-Down Bounce": {
     "mode": "practice",
-    "why": "Benched: averaging -0.13R over backtest (21 trades)",
+    "why": "Benched: averaging -0.11R over backtest (21 trades)",
     "since": "2026-11-04"
   },
   "Hype Breakout": {
@@ -71,7 +71,7 @@
   },
   "Beaten-Down Volume": {
     "mode": "practice",
-    "why": "New skill - must prove itself first",
+    "why": "Holding: averaging +0.07R over backtest (29 trades) (not clearly good or bad)",
     "since": "2026-11-27"
   },
   "VWAP Pullback": {
