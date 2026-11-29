@@ -29,7 +29,7 @@ You check how they do for a while. When they've proven they're good, you let the
 | **VWAP Pullback** | A stock is having a good day. VWAP is the "average price" line. When the price dips back down to that line, we buy it on sale. |
 | **Oversold Bounce** | A big, famous stock fell too far, too fast, like a ball dropped hard. We wait until it starts bouncing back up, then buy. |
 | **Bull Flag** | The stock ran up fast like a rocket, then rested a few days. When it breaks above the resting spot, the rocket often takes off again. |
-| **20-Day Breakout** | The stock is about to jump over its highest price in a whole month. |
+| **20-Day Breakout** | *Retired by Boss on 2026-11-29 (it kept losing in practice).* The stock is about to jump over its highest price in a whole month. |
 | **MA20 Reclaim** | The stock slipped under its "normal" line yesterday and jumped back above it today. |
 | **ORB Stocks in Play** | **Copied from a real research paper.** We find the stocks everyone is crowding into today. If the price breaks above its first-30-minute high, we buy and hold until the end of the day. |
 
