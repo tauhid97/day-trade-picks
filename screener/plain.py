@@ -25,6 +25,7 @@ NICKNAMES = {
     "Episodic Pivot": "Big News Jump",
     "Turnaround Tuesday": "Monday Bounce",
     "Beaten-Down Volume": "Volume Wake-Up",
+    "IBS Bounce": "Low Close Bounce",
 }
 
 BUY_WORDS = {
@@ -73,6 +74,10 @@ def money(r):
     return f"{'+' if d >= 0 else '-'}${abs(d):.2f}"
 
 
+def _above_prev(p):
+    return p.get("exit_rule") == "above_prev_high"
+
+
 def _has_target(p):
     return p.get("target") is not None and p["target"] == p["target"]
 
@@ -85,6 +90,9 @@ def pick_lines(i, p):
         win_r = (p["target"] - p["entry"]) / (p["entry"] - p["stop"])
         lines += [f"Win (sell if it rises to): ${p['target']:.2f}",
                   f"If you risked ${RISK_DOLLARS}: lose {money(-1)[1:]} at Safety, win {money(win_r)} at Win."]
+    elif _above_prev(p):
+        lines += [f"Win: no set price - sell at {clock(C.EXIT_TIME)} ET on the first day it ends higher than the day before's high",
+                  f"If you risked ${RISK_DOLLARS}: lose {money(-1)[1:]} at Safety."]
     elif p["order_type"] == "at_close":
         lines += [f"Win: no set price - sell at {clock(C.EXIT_TIME)} ET the next trading day",
                   f"If you risked ${RISK_DOLLARS}: lose {money(-1)[1:]} at Safety."]
@@ -105,6 +113,8 @@ def practice_line(i, p):
     hold = _int(p.get("hold_days"))
     if _has_target(p):
         line += f", Win ${p['target']:.2f}"
+    elif _above_prev(p):
+        line += f", no Win price - sell {clock(C.EXIT_TIME)} on the first day it ends higher than the day before's high"
     elif p["order_type"] == "at_close":
         line += f", no Win price - sell {clock(C.EXIT_TIME)} next trading day"
     else:

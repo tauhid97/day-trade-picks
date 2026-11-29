@@ -18,7 +18,7 @@ from screener import backtest, commands, live, plain, report
 from screener import config as C
 from screener.bots import coach, guard, hype, news, study, teacher
 from screener.data import load_universe
-from screener.skills import turnaround_tuesday
+from screener.skills import low_close_bounce, turnaround_tuesday
 from screener.notify import to_boss
 
 
@@ -74,6 +74,10 @@ def evening():
         turnaround_tuesday.evening(now)
     except Exception as e:
         print("Turnaround Tuesday skipped:", e)
+    try:                             # Low Close Bounce: QQQ closed near its day low -> buy at the close (practice)
+        low_close_bounce.evening(now)
+    except Exception as e:
+        print("Low Close Bounce skipped:", e)
     try:                             # the Coach re-checks every skill's settings on the latest days
         intraday, daily = backtest.load_data()
         tip = coach.nightly(backtest.prepare(intraday, daily), intraday)

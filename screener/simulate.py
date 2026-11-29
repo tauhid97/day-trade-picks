@@ -12,6 +12,9 @@ If the last day hasn't happened yet, the result is "open" (still holding).
 "at_close" picks (Turnaround Tuesday) were bought at the close on the evening they were made,
 so the bars after them all belong to the next day(s).
 
+Low Close Bounce (exit_rule "above_prev_high"): sold at the 3:55 PM close of the first day that
+ends higher than the day before's high (prev_high = the buy day's high), or on its last hold day.
+
 Smart selling (half_at_r, practice tests only): when the price is up that many R,
 half is sold and the Safety price moves up to the Buy price for the other half.
 """
@@ -35,6 +38,8 @@ def simulate(pick: dict, bars_after: pd.DataFrame) -> dict:
     if target is not None and target != target:   # NaN from CSV -> no target
         target = None
     hold, half = _hold(pick), _half(pick)
+    above_prev = pick.get("exit_rule") == "above_prev_high"
+    prev_high, day_high = pick.get("prev_high"), None
     risk = entry - stop
     res = {"status": "no_fill", "fill_price": None, "exit_price": None,
            "exit_time": None, "r_multiple": 0.0, "pct_return": 0.0, "days_held": None}
@@ -66,6 +71,10 @@ def simulate(pick: dict, bars_after: pd.DataFrame) -> dict:
         if i == 0 or days[i] != days[i - 1]:           # a new trading day (we held overnight)
             day_n += 1
             res["days_held"] = day_n
+            if day_high is not None:
+                prev_high = day_high                   # yesterday's high, for the "above_prev_high" sell
+            day_high = None
+        day_high = bar["High"] if day_high is None else max(day_high, bar["High"])
         if bar["Low"] <= stop:
             return _close(res, min(stop, bar["Open"]), ts, "stop", risk, entry)
         if half and res["half_price"] is None and bar["High"] >= entry + half * risk:
@@ -73,7 +82,7 @@ def simulate(pick: dict, bars_after: pd.DataFrame) -> dict:
             stop = max(stop, entry)                    # the other half can't lose any more
         if target is not None and bar["High"] >= target:
             return _close(res, max(target, bar["Open"]), ts, "target", risk, entry)
-        if hm >= C.EXIT_TIME and day_n >= hold:
+        if hm >= C.EXIT_TIME and (day_n >= hold or (above_prev and bar["Close"] > prev_high)):
             return _close(res, bar["Close"], ts, "eod", risk, entry)
     if filled_at is not None:                          # ran out of bars
         if day_n < hold:                               # the last day hasn't come yet: still holding

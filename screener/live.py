@@ -14,7 +14,8 @@ from .skills import load_skills
 
 PICK_COLS = ["date", "published_at", "mode", "ticker", "setup", "order_type", "entry", "stop",
              "target", "risk_pct", "reason", "status", "fill_price", "exit_price",
-             "exit_time", "r_multiple", "pct_return", "breadth", "news", "hype", "hold_days", "days_held"]
+             "exit_time", "r_multiple", "pct_return", "breadth", "news", "hype", "hold_days", "days_held",
+             "exit_rule", "prev_high"]
 
 DISCLAIMER = ("Educational content only, not financial advice. Same picks for every member; "
               "not tailored to anyone. Trading involves risk of loss. Past results do not "
