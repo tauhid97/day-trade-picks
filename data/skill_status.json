@@ -1,9 +1,4 @@
 {
-  "20-Day Breakout": {
-    "mode": "practice",
-    "why": "Benched: averaging -0.54R over last 11 real trades",
-    "since": "2026-10-28"
-  },
   "Bull Flag": {
     "mode": "live",
     "why": "Playing: averaging +0.35R over backtest (10 trades)",
@@ -34,9 +29,14 @@
     "why": "New skill - must prove itself first",
     "since": "2026-11-04"
   },
+  "IBS Bounce": {
+    "mode": "practice",
+    "why": "New skill - must prove itself first",
+    "since": "2026-11-30"
+  },
   "MA20 Reclaim": {
     "mode": "practice",
-    "why": "Benched: averaging -0.17R over last 13 real trades",
+    "why": "Benched: averaging -0.15R over last 14 real trades",
     "since": "2026-10-28"
   },
   "ORB Stocks in Play": {
@@ -76,7 +76,7 @@
   },
   "VWAP Pullback": {
     "mode": "practice",
-    "why": "Benched: averaging -0.35R over last 20 real trades",
+    "why": "Benched: averaging -0.26R over last 20 real trades",
     "since": "2026-11-04"
   },
   "Downtrend Reversal": {
