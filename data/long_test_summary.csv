@@ -1,17 +1,16 @@
 setup,trades,win_pct,total_R,smart_win_pct,smart_total_R
-ALL SETUPS,5121,41.5,-231.28,49.1,-240.58
-20-Day Breakout,800,46.2,9.87,52.5,11.78
-Beaten-Down Turnaround,70,40.0,-6.0,45.7,-10.28
-Beaten-Down Volume,441,42.2,12.43,49.9,13.25
-Bull Flag,283,45.2,-17.73,47.3,-21.56
-Downtrend Reversal,75,40.0,-21.25,48.0,-13.51
-Episodic Pivot,72,34.7,1.13,56.9,9.86
-Gap & Go,270,44.1,22.45,60.0,31.2
-Gap-Down Bounce,133,47.4,5.86,50.4,4.03
-MA20 Reclaim,618,46.6,-24.27,49.8,-17.03
-NR7 Breakout,435,38.9,-65.35,41.8,-55.38
-ORB Stocks in Play,297,37.0,57.13,53.2,23.27
-Oversold Bounce,99,49.5,6.8,51.5,6.59
-Oversold Comeback,93,43.0,-3.53,48.4,-11.29
-Relative Strength,572,37.6,-39.41,50.7,-27.97
-VWAP Pullback,863,35.1,-169.4,42.8,-183.53
+ALL SETUPS,4105,40.4,-250.21,48.4,-262.11
+Beaten-Down Turnaround,70,40.0,-6.0,45.7,-10.39
+Beaten-Down Volume,221,41.2,15.38,48.0,4.28
+Bull Flag,280,45.0,-18.54,47.1,-22.53
+Downtrend Reversal,75,41.3,-20.3,49.3,-12.56
+Episodic Pivot,72,33.3,-3.5,55.6,6.6
+Gap & Go,269,43.1,16.75,59.5,28.77
+Gap-Down Bounce,137,47.4,6.76,50.4,4.53
+MA20 Reclaim,614,46.9,-27.9,50.2,-17.56
+NR7 Breakout,438,37.9,-73.7,41.1,-61.77
+ORB Stocks in Play,300,37.3,59.69,54.0,26.97
+Oversold Bounce,99,47.5,3.92,49.5,3.97
+Oversold Comeback,92,43.5,-2.49,48.9,-10.25
+Relative Strength,574,38.0,-34.37,51.2,-22.03
+VWAP Pullback,864,35.4,-165.93,42.9,-180.13

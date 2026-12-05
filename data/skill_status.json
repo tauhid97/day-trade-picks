@@ -1,7 +1,7 @@
 {
   "Bull Flag": {
     "mode": "live",
-    "why": "Playing: averaging +0.35R over backtest (10 trades)",
+    "why": "Playing: averaging +0.29R over backtest (10 trades)",
     "since": "2026-11-21"
   },
   "Oversold Comeback": {
@@ -70,9 +70,9 @@
     "since": "2026-11-04"
   },
   "Beaten-Down Volume": {
-    "mode": "practice",
-    "why": "Holding: averaging +0.07R over backtest (29 trades) (not clearly good or bad)",
-    "since": "2026-11-27"
+    "mode": "live",
+    "why": "Playing: averaging +1.49R over backtest (18 trades)",
+    "since": "2026-12-05"
   },
   "VWAP Pullback": {
     "mode": "practice",
