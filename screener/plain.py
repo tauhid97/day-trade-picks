@@ -26,12 +26,14 @@ NICKNAMES = {
     "Turnaround Tuesday": "Monday Bounce",
     "Beaten-Down Volume": "Volume Wake-Up",
     "IBS Bounce": "Low Close Bounce",
+    "Gap Day QQQ": "Market Gap Day",
 }
 
 BUY_WORDS = {
     "buy_stop": "only if the price climbs UP to",
     "buy_limit": "only if the price dips DOWN to",
     "at_close": "at today's closing price (near 3:55 PM ET, or right after) -",
+    "at_open": "right at the 9:30 AM open (or within a few minutes) - about",
 }
 
 MOOD = {
@@ -108,7 +110,7 @@ def pick_lines(i, p):
 
 def practice_line(i, p):
     """A practice pick on one short line, so a long practice list stays easy to read."""
-    buy = {"buy_limit": "buy dip to", "at_close": "buy at the close"}.get(p["order_type"], "buy above")
+    buy = {"buy_limit": "buy dip to", "at_close": "buy at the close", "at_open": "buy at the open"}.get(p["order_type"], "buy above")
     line = f"{i}. ${p['ticker']} {NICKNAMES.get(p['setup'], p['setup'])}: {buy} ${p['entry']:.2f}, Safety ${p['stop']:.2f}"
     hold = _int(p.get("hold_days"))
     if _has_target(p):

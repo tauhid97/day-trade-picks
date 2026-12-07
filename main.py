@@ -9,8 +9,10 @@
   python main.py auto       # picks the right job based on the time (used by the schedule)
   python main.py commands   # answer Boss's /status /picks /scoreboard /skills /lessons /teach messages (every ~15 min)
   python main.py study      # Study bot: learn from past charts (also runs every evening before grading)
+  python main.py gapday     # Market Gap Day: waits for 9:31, checks SPY's opening gap (Bot clock, 9:30)
 """
 import sys
+import time
 
 import pandas as pd
 
@@ -18,7 +20,7 @@ from screener import backtest, commands, live, plain, report
 from screener import config as C
 from screener.bots import coach, guard, hype, news, study, teacher
 from screener.data import load_universe
-from screener.skills import low_close_bounce, turnaround_tuesday
+from screener.skills import low_close_bounce, market_gap_day, turnaround_tuesday
 from screener.notify import to_boss
 
 
@@ -87,6 +89,27 @@ def evening():
         print("Coach skipped:", e)
 
 
+def gapday():
+    """Early weekday run: wait for the 9:30 open, then check SPY's opening gap (Market Gap Day)."""
+    while True:
+        now = pd.Timestamp.now(tz="America/New_York")
+        if now.weekday() >= 5 or now.strftime("%H:%M") > market_gap_day.SKILL["params"]["latest"]:
+            print(f"Market Gap Day: nothing to do at {now:%a %H:%M} ET.")
+            return
+        if now.strftime("%H:%M") < "09:31":
+            time.sleep(min(300, max(5, (now.normalize() + pd.Timedelta(hours=9, minutes=31) - now).total_seconds())))
+            continue
+        try:
+            msg = market_gap_day.morning(now)
+        except Exception as e:
+            print("Market Gap Day hiccup:", e)
+            msg = None
+        if msg is not None:
+            print(msg or "Market Gap Day: no big gap today.")
+            return
+        time.sleep(60)             # today's 9:30 prices aren't in yet
+
+
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "auto"
     if cmd == "scan":
@@ -104,6 +127,8 @@ def main():
         report.build()
     elif cmd == "commands":
         commands.handle()
+    elif cmd == "gapday":
+        gapday()
     elif cmd == "study":
         text = study.run(); print(text); to_boss(text)
     elif cmd == "auto":

@@ -11,6 +11,8 @@ If the last day hasn't happened yet, the result is "open" (still holding).
 
 "at_close" picks (Turnaround Tuesday) were bought at the close on the evening they were made,
 so the bars after them all belong to the next day(s).
+"at_open" picks (Market Gap Day) were bought at the 9:30 open; published_at is 9:30, so the
+bars after them start with that day's first bar.
 
 Low Close Bounce (exit_rule "above_prev_high"): sold at the 3:55 PM close of the first day that
 ends higher than the day before's high (prev_high = the buy day's high), or on its last hold day.
@@ -48,7 +50,7 @@ def simulate(pick: dict, bars_after: pd.DataFrame) -> dict:
     t = bars_after.index.strftime("%H:%M")
     days = bars_after.index.normalize()
     filled_at, day_n = None, 0
-    if pick["order_type"] == "at_close":               # already bought at the close the evening it was made
+    if pick["order_type"] in ("at_close", "at_open"):  # already bought (at the close, or at the 9:30 open)
         filled_at, res["fill_price"], res["days_held"] = -1, round(entry, 2), 0
     for i, (ts, bar) in enumerate(bars_after.iterrows()):
         hm = t[i]

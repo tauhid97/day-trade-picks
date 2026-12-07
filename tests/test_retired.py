@@ -8,7 +8,7 @@ def test_retired():
     from screener.skills import load_skills
     names = [s["name"] for s in load_skills()]
     assert "20-Day Breakout" not in names, names
-    assert len(names) == 17, names
+    assert len(names) == 18, names               # 17 after retiring, + Market Gap Day (2026-12-06)
     assert plain.nick("20-Day Breakout") == "New Monthly High (20-Day Breakout)"
     print("retired OK")
 

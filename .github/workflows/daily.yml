@@ -7,7 +7,7 @@ on:
       task:
         description: "What to run"
         type: choice
-        options: [auto, hello, backtest, approve, scan, grade, report]
+        options: [auto, hello, backtest, approve, scan, grade, report, gapday]
         default: auto
 
 permissions:

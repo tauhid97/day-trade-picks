@@ -3,6 +3,7 @@ name: Bot clock
 # Keep-awake: GitHub's own timer often skips runs, so this run STAYS AWAKE and does the bot's
 # jobs on time by itself, then starts its own next run after ~5 hours (passes the baton).
 #   every 15 min: answer Boss's Telegram messages (/status /picks ...)
+#   weekdays 9:30 ET: Market Gap Day check (buy QQQ at the open on big SPY gap days)
 #   weekdays 10:30-12:00 ET: morning scan (it sends picks only once a day)
 #   weekdays after 4:30 pm ET: evening grading, once a day
 #   Saturdays after 9:15 am ET: weekly check-up, once
@@ -57,6 +58,9 @@ jobs:
             read -r wd hm today <<< "$(TZ=America/New_York date '+%u %H:%M %F')"
             echo "== check at $hm New York time (day $wd)"
             python main.py commands || echo "commands had a hiccup"
+            if [ "$wd" -le 5 ] && [[ ! "$hm" < "09:25" && "$hm" < "09:45" ]]; then
+              python main.py gapday || echo "gap check had a hiccup"   # Market Gap Day: waits for 9:30, then checks SPY's gap
+            fi
             if [ "$wd" -le 5 ] && [[ ! "$hm" < "10:30" && ! "$hm" > "12:00" ]]; then
               python main.py scan || echo "scan had a hiccup"
             fi
