@@ -1,11 +1,7 @@
 name: Daily picks
 
+# Timers moved to clock.yml (GitHub kept skipping timed runs). This file is now for running a job by hand.
 on:
-  schedule:
-    - cron: "38 14 * * 1-5"
-    - cron: "38 15 * * 1-5"
-    - cron: "30 21 * * 1-5"
-    - cron: "17 14 * * 6"
   workflow_dispatch:
     inputs:
       task:
@@ -44,4 +40,4 @@ jobs:
           git config user.email "picks-bot@users.noreply.github.com"
           git add -A data docs
           git diff --cached --quiet || git commit -m "Update picks $(date -u +%F)"
-          git push
+          git pull --rebase --quiet && git push

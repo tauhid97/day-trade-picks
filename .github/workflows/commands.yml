@@ -1,8 +1,7 @@
 name: Telegram commands
 
+# Timer moved to clock.yml (GitHub kept skipping timed runs). This file is now for running it by hand.
 on:
-  schedule:
-    - cron: "*/15 * * * *"      # every 15 minutes (GitHub sometimes runs it a bit late)
   workflow_dispatch:
 
 permissions:

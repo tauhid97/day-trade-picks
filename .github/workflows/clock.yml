@@ -1,0 +1,81 @@
+name: Bot clock
+
+# Keep-awake: GitHub's own timer often skips runs, so this run STAYS AWAKE and does the bot's
+# jobs on time by itself, then starts its own next run after ~5 hours (passes the baton).
+#   every 15 min: answer Boss's Telegram messages (/status /picks ...)
+#   weekdays 10:30-12:00 ET: morning scan (it sends picks only once a day)
+#   weekdays after 4:30 pm ET: evening grading, once a day
+#   Saturdays after 9:15 am ET: weekly check-up, once
+# The hourly timer below is only a backup, to restart the chain if the baton ever drops.
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # backup wake-up, every hour (GitHub can run late or skip some)
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "How long this run stays awake (minutes). Leave as is."
+        default: "300"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: bot-clock
+  cancel-in-progress: false
+
+jobs:
+  clock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Do the jobs on time (checks every 15 minutes)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_COMMUNITY_CHAT_ID: ${{ secrets.TELEGRAM_COMMUNITY_CHAT_ID }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          AWAKE_MIN: ${{ github.event.inputs.minutes || '300' }}
+        run: |
+          git config user.name "picks-bot"
+          git config user.email "picks-bot@users.noreply.github.com"
+          save() {
+            mkdir -p data docs
+            git add -A data docs
+            git diff --cached --quiet || git commit -q -m "Update picks $(date -u +%F)"
+            git pull --rebase -q && git push -q || echo "save skipped this time"
+          }
+          end=$(( $(date +%s) + AWAKE_MIN * 60 ))
+          while true; do
+            read -r wd hm today <<< "$(TZ=America/New_York date '+%u %H:%M %F')"
+            echo "== check at $hm New York time (day $wd)"
+            python main.py commands || echo "commands had a hiccup"
+            if [ "$wd" -le 5 ] && [[ ! "$hm" < "10:30" && ! "$hm" > "12:00" ]]; then
+              python main.py scan || echo "scan had a hiccup"
+            fi
+            if [ "$wd" -le 5 ] && [[ ! "$hm" < "16:30" ]] && [ "$(cat data/clock_evening.txt 2>/dev/null)" != "$today" ]; then
+              echo "$today" > data/clock_evening.txt
+              python main.py grade || echo "grading had a hiccup"
+            fi
+            if [ "$wd" -eq 6 ] && [[ ! "$hm" < "09:15" ]] && [ "$(cat data/clock_weekly.txt 2>/dev/null)" != "$today" ]; then
+              echo "$today" > data/clock_weekly.txt
+              python main.py backtest || echo "weekly check-up had a hiccup"
+            fi
+            save
+            now=$(date +%s)
+            next=$(( (now / 900 + 1) * 900 ))      # the next :00, :15, :30 or :45
+            if [ "$next" -ge "$end" ]; then break; fi
+            sleep $(( next - now ))
+          done
+      - name: Pass the baton (start the next run)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run clock.yml --repo "$GITHUB_REPOSITORY" --ref main
