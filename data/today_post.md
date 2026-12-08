@@ -1,76 +1,70 @@
-**Day Trade Picks - Mon Dec 07, 2026** (sent 10:30 AM ET)
+**Day Trade Picks - Tue Dec 08, 2026** (sent 10:30 AM ET)
 
-Market mood: ⛅ CLOUDY - mixed day, be picky (SPY -0.59% today, below its 20-day average)
+Market mood: ⛅ CLOUDY - mixed day, be picky (SPY +0.17% today, below its 20-day average)
 
 How many stocks are rising [practice, info only]: HEALTHY (61% of S&P 500 stocks in uptrends, long-term trend falling)
 
 👀 Beaten-down watchlist [practice, info only] - furthest below their 6-month high:
-- $IREN: 77% below its high (3 months: -69.1%, today -6.3%)
-- $CLSK: 74% below its high (3 months: -63.1%, today -6.9%)
-- $SMR: 70% below its high (3 months: -68.2%, today -7.3%)
-- $MARA: 69% below its high (3 months: -57.1%, today -6.1%)
-- $OKLO: 69% below its high (3 months: -54.4%, today -6.2%)
+- $IREN: 79% below its high (3 months: -70.8%, today -3.1%)
+- $CLSK: 75% below its high (3 months: -64.4%, today -3.8%)
+- $SMR: 73% below its high (3 months: -70.0%, today -4.9%)
+- $LCID: 72% below its high (3 months: -44.7%, today +0.8%)
+- $MARA: 71% below its high (3 months: -60.2%, today -2.8%)
 
-**1. $TSLA - Crash Bounce (Gap-Down Bounce)**
-Buy: only if the price climbs UP to $371.44
-Safety (sell if it falls to): $357.69
-Win (sell if it rises to): $398.94
-If you risked $10: lose $10.00 at Safety, win +$20.00 at Win.
-Why: Crashed 9.8% overnight on 13.5x volume - buy only if it climbs back above the morning high
-Luck check (58 past days replayed 2,000 times): the Buy happens 26% of the time. Win first 0%, Safety first 0%. Average +$0.00 per $10 risked. A simulation, not a promise.
-News [practice, info only]: IN THE NEWS (13 headlines in the last 24 hours, mood: BAD, about: deal)
-Hype [practice, info only]: 🔥 HYPE (134 Reddit mentions in 24 hours, 15x yesterday)
-
-**2. $NVDA - Crash Bounce (Gap-Down Bounce)**
-Buy: only if the price climbs UP to $130.29
-Safety (sell if it falls to): $126.53
-Win (sell if it rises to): $137.81
-If you risked $10: lose $10.00 at Safety, win +$20.00 at Win.
-Why: Crashed 6.6% overnight on 3.8x volume - buy only if it climbs back above the morning high
-Luck check (58 past days replayed 2,000 times): the Buy happens 97% of the time. Win first 1%, Safety first 15%. Average -$1.30 per $10 risked. A simulation, not a promise.
-News [practice, info only]: IN THE NEWS (11 headlines in the last 24 hours, mood: BAD, about: analyst, legal, deal, regulatory)
-Hype [practice, info only]: 🔥 HYPE (763 Reddit mentions in 24 hours, 5x yesterday)
-
-**3. $SHOP - Crowd Breakout (ORB Stocks in Play)**
-Buy: only if the price climbs UP to $156.25
-Safety (sell if it falls to): $152.36
-Win: no set price - sell at 3:55 PM ET
-If you risked $10: lose $10.00 at Safety.
-Why: Stock in play: 2.7x normal volume, green opening range - buy the breakout
-Luck check (58 past days replayed 2,000 times): the Buy happens 52% of the time. Win first 0%, Safety first 6%. Average +$0.50 per $10 risked. A simulation, not a promise.
-News [practice, info only]: IN THE NEWS (2 headlines in the last 24 hours, mood: GOOD)
-Hype [practice, info only]: QUIET (1 Reddit mentions in 24 hours, yesterday: 0)
-
-**4. $IONQ - Crowd Breakout (ORB Stocks in Play)**
-Buy: only if the price climbs UP to $32.89
-Safety (sell if it falls to): $31.93
-Win: no set price - sell at 3:55 PM ET
-If you risked $10: lose $10.00 at Safety.
-Why: Stock in play: 2.1x normal volume, green opening range - buy the breakout
-Luck check (58 past days replayed 2,000 times): the Buy happens 4% of the time. Win first 0%, Safety first 0%. Average +$0.00 per $10 risked. A simulation, not a promise.
-News [practice, info only]: IN THE NEWS (12 headlines in the last 24 hours, mood: GOOD, about: deal, people)
-Hype [practice, info only]: QUIET (3 Reddit mentions in 24 hours, yesterday: 4)
-
-**5. $PATH - Bounce Back (Oversold Bounce)**
-Buy: only if the price climbs UP to $10.66
-Safety (sell if it falls to): $10.07
-Win (sell if it rises to): $11.54
-If you risked $10: lose $10.00 at Safety, win +$14.92 at Win.
-Why: RSI 29 (oversold), down 3.3% - only buy if it bounces back above the morning high
-Luck check (58 past days replayed 2,000 times): the Buy happens 0% of the time. Win first 0%, Safety first 0%. Average -$0.50 per $10 risked. A simulation, not a promise.
+**1. $AI - Bounce Back (Oversold Bounce)**
+Buy: only if the price climbs UP to $6.18
+Safety (sell if it falls to): $5.89
+Win (sell if it rises to): $6.62
+If you risked $10: lose $10.00 at Safety, win +$15.17 at Win.
+Why: RSI 23 (oversold), down 2.4% - only buy if it bounces back above the morning high
+Luck check (58 past days replayed 2,000 times): the Buy happens 11% of the time. Win first 0%, Safety first 0%. Average -$0.50 per $10 risked. A simulation, not a promise.
 News [practice, info only]: IN THE NEWS (1 headline in the last 24 hours, mood: NEUTRAL)
 Hype [practice, info only]: QUIET (hardly mentioned on Reddit)
 
+**2. $MSFT - Crowd Breakout (ORB Stocks in Play)**
+Buy: only if the price climbs UP to $475.09
+Safety (sell if it falls to): $467.88
+Win: no set price - sell at 3:55 PM ET
+If you risked $10: lose $10.00 at Safety.
+Why: Stock in play: 3.4x normal volume, green opening range - buy the breakout
+Luck check (58 past days replayed 2,000 times): the Buy happens 14% of the time. Win first 0%, Safety first 2%. Average -$1.10 per $10 risked. A simulation, not a promise.
+News [practice, info only]: IN THE NEWS (13 headlines in the last 24 hours, mood: NEUTRAL)
+Hype [practice, info only]: 🔥 HYPE (26 Reddit mentions in 24 hours, 2x yesterday)
+
+**3. $SCHW - Crowd Breakout (ORB Stocks in Play)**
+Buy: only if the price climbs UP to $92.77
+Safety (sell if it falls to): $90.89
+Win: no set price - sell at 3:55 PM ET
+If you risked $10: lose $10.00 at Safety.
+Why: Stock in play: 3.0x normal volume, green opening range - buy the breakout
+Luck check (58 past days replayed 2,000 times): the Buy happens 59% of the time. Win first 0%, Safety first 1%. Average -$0.10 per $10 risked. A simulation, not a promise.
+News [practice, info only]: QUIET (no headlines in the last 24 hours)
+Hype [practice, info only]: QUIET (hardly mentioned on Reddit)
+
+**4. $JNJ - Tight Spring (NR7 Breakout)**
+Buy: only if the price climbs UP to $270.94
+Safety (sell if it falls to): $267.83
+Win (sell if it rises to): $277.16
+If you risked $10: lose $10.00 at Safety, win +$20.00 at Win.
+Why: Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $270.93
+Luck check (58 past days replayed 2,000 times): the Buy happens 14% of the time. Win first 0%, Safety first 0%. Average +$0.10 per $10 risked. A simulation, not a promise.
+News [practice, info only]: IN THE NEWS (6 headlines in the last 24 hours, mood: BAD, about: earnings)
+Hype [practice, info only]: QUIET (3 Reddit mentions in 24 hours, yesterday: 0)
+
+**5. $DIS - Rest & Rocket (Bull Flag)**
+Buy: only if the price climbs UP to $133.77
+Safety (sell if it falls to): $132.49
+Win (sell if it rises to): $136.33
+If you risked $10: lose $10.00 at Safety, win +$20.00 at Win.
+Why: Bull flag: ran up 8%, rested 5 days, now pushing the top of the flag on 1.4x volume
+Luck check (58 past days replayed 2,000 times): the Buy happens 66% of the time. Win first 2%, Safety first 13%. Average +$0.50 per $10 risked. A simulation, not a promise.
+News [practice, info only]: IN THE NEWS (3 headlines in the last 24 hours, mood: GOOD)
+Hype [practice, info only]: QUIET (2 Reddit mentions in 24 hours, 2x yesterday)
+
 --- PRACTICE picks (skills still being tested - just watch, don't trade these) ---
-1. $NVDA Underdog: buy above $130.29, Safety $126.53, Win $137.81, hold up to 2 days (until 3:55 PM on day 2)
-2. $MSTR Underdog: buy above $64.96, Safety $62.31, Win $70.26, hold up to 2 days (until 3:55 PM on day 2)
-3. $RDDT Underdog: buy above $101.46, Safety $97.75, Win $108.88, hold up to 2 days (until 3:55 PM on day 2)
-4. $SHOP Dip Buy: buy dip to $153.20, Safety $151.21, Win $157.18
-5. $JD Dip Buy: buy dip to $26.14, Safety $25.94, Win $26.54
-6. $MSFT Comeback Kid: buy above $460.18, Safety $452.14, Win $476.26, hold up to 2 days (until 3:55 PM on day 2)
-7. $V Dip Buy: buy dip to $436.95, Safety $434.79, Win $441.27
-8. $CSCO Strong Kid: buy above $114.08, Safety $112.62, Win $117.00, hold up to 2 days (until 3:55 PM on day 2)
-9. $CHWY Strong Kid: buy above $20.94, Safety $20.64, Win $21.54, hold up to 2 days (until 3:55 PM on day 2)
+1. $PLTR Dip Buy: buy dip to $183.71, Safety $181.53, Win $188.07
+2. $DDOG Dip Buy: buy dip to $190.31, Safety $187.13, Win $196.67
+3. $SCHW Dip Buy: buy dip to $91.72, Safety $91.18, Win $92.80
 
 Not bought by 3:00 PM ET? Forget it. Still holding at 3:55 PM ET? Sell - unless the pick says Hold.
 
