@@ -1,37 +1,37 @@
 {
- "date": "2026-12-08",
- "market_chg": 0.17,
+ "date": "2026-12-09",
+ "market_chg": 0.05,
  "red_day": false,
  "beaten": [
   {
    "ticker": "IREN",
    "below_high_pct": 79,
-   "chg_3m": -70.8,
-   "today": -3.1273617272902676
+   "chg_3m": -69.4,
+   "today": 4.906364900785731
   },
   {
    "ticker": "CLSK",
    "below_high_pct": 75,
-   "chg_3m": -64.4,
-   "today": -3.807610220202995
+   "chg_3m": -63.1,
+   "today": 8.465610654833156
+  },
+  {
+   "ticker": "LCID",
+   "below_high_pct": 73,
+   "chg_3m": -44.5,
+   "today": 11.422418643511278
   },
   {
    "ticker": "SMR",
    "below_high_pct": 73,
-   "chg_3m": -70.0,
-   "today": -4.944448103302945
-  },
-  {
-   "ticker": "LCID",
-   "below_high_pct": 72,
-   "chg_3m": -44.7,
-   "today": 0.8474669590729178
+   "chg_3m": -68.5,
+   "today": 1.863352243677996
   },
   {
    "ticker": "MARA",
    "below_high_pct": 71,
-   "chg_3m": -60.2,
-   "today": -2.8421100817228595
+   "chg_3m": -58.5,
+   "today": 15.611820330969262
   }
  ],
  "holding_up": []
