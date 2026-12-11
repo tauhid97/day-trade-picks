@@ -1,59 +1,38 @@
 {
- "date": "2026-12-10",
- "market_chg": -1.4,
- "red_day": true,
+ "date": "2026-12-11",
+ "market_chg": 0.26,
+ "red_day": false,
  "beaten": [
   {
    "ticker": "IREN",
-   "below_high_pct": 77,
-   "chg_3m": -67.4,
-   "today": -3.428969716068664
+   "below_high_pct": 78,
+   "chg_3m": -68.2,
+   "today": -7.995629200869492
   },
   {
    "ticker": "SMR",
-   "below_high_pct": 74,
-   "chg_3m": -64.3,
-   "today": -6.1921810664113845
+   "below_high_pct": 77,
+   "chg_3m": -67.3,
+   "today": 1.9784196878860572
   },
   {
    "ticker": "CLSK",
-   "below_high_pct": 72,
-   "chg_3m": -61.0,
-   "today": -3.7523416909558405
-  },
-  {
-   "ticker": "LCID",
-   "below_high_pct": 70,
-   "chg_3m": -39.1,
-   "today": 1.556418789573888
+   "below_high_pct": 73,
+   "chg_3m": -61.3,
+   "today": -6.822610074555769
   },
   {
    "ticker": "OKLO",
-   "below_high_pct": 69,
-   "chg_3m": -45.6,
-   "today": -4.060919357496562
+   "below_high_pct": 71,
+   "chg_3m": -49.2,
+   "today": 0.16304721341022788
+  },
+  {
+   "ticker": "SNDK",
+   "below_high_pct": 71,
+   "chg_3m": -56.0,
+   "today": 0.5150444104348173
   }
  ],
- "holding_up": [
-  {
-   "ticker": "XPEV",
-   "chg": 7.0
-  },
-  {
-   "ticker": "NIO",
-   "chg": 5.4
-  },
-  {
-   "ticker": "AVGO",
-   "chg": 4.3
-  },
-  {
-   "ticker": "AMC",
-   "chg": 3.2
-  },
-  {
-   "ticker": "SNOW",
-   "chg": 2.5
-  }
- ]
+ "holding_up": []
 }
