@@ -105,7 +105,7 @@ def pick_lines(i, p):
     hold = _int(p.get("hold_days"))
     if hold > 1:
         lines.append(f"Hold: up to {hold} days - if Safety/Win aren't hit, sell at {clock(C.EXIT_TIME)} ET on day {hold}.")
-    return lines + [p[k] for k in ("hold_note", "tm", "news_note", "hype_note") if p.get(k)] + [""]
+    return lines + [p[k] for k in ("hold_note", "tm", "news_note", "hype_note", "risk_note") if p.get(k)] + [""]
 
 
 def practice_line(i, p):

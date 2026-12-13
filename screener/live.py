@@ -5,7 +5,7 @@ import pandas as pd
 
 from . import config as C
 from . import plain
-from .bots import breadth, guard, hype, news, timemachine, watchlist
+from .bots import breadth, guard, hype, news, riskcheck, timemachine, watchlist
 from .data import NY, get_daily, get_intraday, load_universe
 from .engine import market_change, picks_for_day
 from .notify import to_boss, to_community
@@ -88,6 +88,7 @@ def scan(force=False):
     add_time_machine(live + practice, ts)
     add_news(live + practice, ts)
     add_hype(live + practice)
+    riskcheck.add(live, w, picks_df)   # "What could go wrong" line on live picks (info only)
     bz, bnote = breadth.check(today)
     watch = make_watchlist(today, ts, intraday, daily)
     boss_text = format_post(live, ts, practice, note, w, bnote, bz, watch)
@@ -97,11 +98,11 @@ def scan(force=False):
     rows = ([{"date": today.strftime("%Y-%m-%d"), "published_at": ts.isoformat(), "mode": "live", "breadth": bz, **p} for p in live] +
             [{"date": today.strftime("%Y-%m-%d"), "published_at": ts.isoformat(), "mode": "practice", "breadth": bz, **p} for p in practice])
     if rows:
-        new = pd.DataFrame(rows).drop(columns=["score", "tm", "news_note", "hype_note", "hold_note"], errors="ignore")
+        new = pd.DataFrame(rows).drop(columns=["score", "tm", "news_note", "hype_note", "hold_note", "risk_note"], errors="ignore")
         picks_df = pd.concat([picks_df, new], ignore_index=True) if len(picks_df) else new
         save_picks(picks_df)
     to_boss(boss_text)
-    to_community(format_post([{k: v for k, v in p.items() if k not in ("tm", "news_note", "hype_note", "hold_note")} for p in live], ts))
+    to_community(format_post([{k: v for k, v in p.items() if k not in ("tm", "news_note", "hype_note", "hold_note", "risk_note")} for p in live], ts))
 
 
 def make_watchlist(today, ts, intraday, daily):
