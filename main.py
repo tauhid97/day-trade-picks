@@ -10,6 +10,7 @@
   python main.py commands   # answer Boss's /status /picks /scoreboard /skills /lessons /teach messages (every ~15 min)
   python main.py study      # Study bot: learn from past charts (also runs every evening before grading)
   python main.py gapday     # Market Gap Day: waits for 9:31, checks SPY's opening gap (Bot clock, 9:30)
+  python main.py headsup    # 9 AM Heads-Up: biggest premarket movers, info only (Bot clock, 9:00)
 """
 import sys
 import time
@@ -18,7 +19,7 @@ import pandas as pd
 
 from screener import backtest, commands, live, plain, report
 from screener import config as C
-from screener.bots import coach, guard, hype, news, study, teacher
+from screener.bots import coach, guard, headsup, hype, news, study, teacher
 from screener.data import load_universe
 from screener.skills import low_close_bounce, market_gap_day, turnaround_tuesday
 from screener.notify import to_boss
@@ -129,6 +130,8 @@ def main():
         commands.handle()
     elif cmd == "gapday":
         gapday()
+    elif cmd == "headsup":
+        print(headsup.run(pd.Timestamp.now(tz="America/New_York")) or "Heads-Up: nothing to send right now.")
     elif cmd == "study":
         text = study.run(); print(text); to_boss(text)
     elif cmd == "auto":
