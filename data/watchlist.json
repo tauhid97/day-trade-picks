@@ -1,37 +1,37 @@
 {
- "date": "2026-12-15",
- "market_chg": -0.29,
+ "date": "2026-12-16",
+ "market_chg": 0.35,
  "red_day": false,
  "beaten": [
   {
    "ticker": "IREN",
    "below_high_pct": 81,
-   "chg_3m": -72.9,
-   "today": 2.1230492752942975
+   "chg_3m": -72.8,
+   "today": -0.38006820704398203
   },
   {
    "ticker": "CLSK",
-   "below_high_pct": 78,
-   "chg_3m": -66.8,
-   "today": -0.9411755730124094
+   "below_high_pct": 77,
+   "chg_3m": -67.4,
+   "today": -1.4942542217354249
   },
   {
    "ticker": "SMR",
    "below_high_pct": 77,
-   "chg_3m": -66.5,
-   "today": -4.6762545813030965
+   "chg_3m": -69.9,
+   "today": -1.6544145522284337
   },
   {
    "ticker": "MARA",
-   "below_high_pct": 73,
-   "chg_3m": -60.3,
-   "today": -1.9954328146259637
+   "below_high_pct": 74,
+   "chg_3m": -63.0,
+   "today": -0.46171335005766867
   },
   {
-   "ticker": "OKLO",
-   "below_high_pct": 71,
-   "chg_3m": -48.3,
-   "today": -3.693646446560772
+   "ticker": "SNDK",
+   "below_high_pct": 72,
+   "chg_3m": -59.2,
+   "today": 8.820665353699653
   }
  ],
  "holding_up": []
