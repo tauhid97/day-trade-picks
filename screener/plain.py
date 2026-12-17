@@ -27,6 +27,7 @@ NICKNAMES = {
     "Beaten-Down Volume": "Volume Wake-Up",
     "IBS Bounce": "Low Close Bounce",
     "Gap Day QQQ": "Market Gap Day",
+    "Crash Day Bargain": "Crash Bargain",
 }
 
 BUY_WORDS = {

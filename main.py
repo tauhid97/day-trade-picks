@@ -9,7 +9,7 @@
   python main.py auto       # picks the right job based on the time (used by the schedule)
   python main.py commands   # answer Boss's /status /picks /scoreboard /skills /lessons /teach messages (every ~15 min)
   python main.py study      # Study bot: learn from past charts (also runs every evening before grading)
-  python main.py gapday     # Market Gap Day: waits for 9:31, checks SPY's opening gap (Bot clock, 9:30)
+  python main.py gapday     # Market Gap Day + Crash Day Bargain: waits for 9:31, checks SPY's opening gap (Bot clock, 9:30)
   python main.py headsup    # 9 AM Heads-Up: biggest premarket movers, info only (Bot clock, 9:00)
 """
 import sys
@@ -21,7 +21,7 @@ from screener import backtest, commands, live, plain, report
 from screener import config as C
 from screener.bots import coach, guard, headsup, hype, news, study, teacher
 from screener.data import load_universe
-from screener.skills import low_close_bounce, market_gap_day, turnaround_tuesday
+from screener.skills import crash_day_bargain, low_close_bounce, market_gap_day, turnaround_tuesday
 from screener.notify import to_boss
 
 
@@ -91,24 +91,28 @@ def evening():
 
 
 def gapday():
-    """Early weekday run: wait for the 9:30 open, then check SPY's opening gap (Market Gap Day)."""
-    while True:
+    """Early weekday run: wait for the 9:30 open, then check SPY's opening gap
+    (Market Gap Day, and Crash Day Bargain on big DOWN opens)."""
+    jobs = {"Market Gap Day": market_gap_day.morning, "Crash Day Bargain": crash_day_bargain.morning}
+    while jobs:
         now = pd.Timestamp.now(tz="America/New_York")
         if now.weekday() >= 5 or now.strftime("%H:%M") > market_gap_day.SKILL["params"]["latest"]:
-            print(f"Market Gap Day: nothing to do at {now:%a %H:%M} ET.")
+            print(f"{', '.join(jobs)}: nothing to do at {now:%a %H:%M} ET.")
             return
         if now.strftime("%H:%M") < "09:31":
             time.sleep(min(300, max(5, (now.normalize() + pd.Timedelta(hours=9, minutes=31) - now).total_seconds())))
             continue
-        try:
-            msg = market_gap_day.morning(now)
-        except Exception as e:
-            print("Market Gap Day hiccup:", e)
-            msg = None
-        if msg is not None:
-            print(msg or "Market Gap Day: no big gap today.")
-            return
-        time.sleep(60)             # today's 9:30 prices aren't in yet
+        for name, job in list(jobs.items()):
+            try:
+                msg = job(now)
+            except Exception as e:
+                print(name, "hiccup:", e)
+                msg = None
+            if msg is not None:
+                print(msg or f"{name}: nothing today.")
+                del jobs[name]
+        if jobs:
+            time.sleep(60)         # today's 9:30 prices aren't in yet
 
 
 def main():

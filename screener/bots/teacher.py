@@ -35,6 +35,7 @@ WATCH_OUT = {
     "Episodic Pivot": "Big jumps can fade back down; holding for days means overnight news can hit you too.",
     "Turnaround Tuesday": "Wins are small (under 1% most times) and a bad Tuesday can drop 3%; it only works over many tries.",
     "Gap Day QQQ": "Wins are small (about 0.2% on average) and it needs buying right at the 9:30 open - buying an hour later lost money in the test.",
+    "Crash Day Bargain": "Very wild: one past trade made 26% but others lost 6-8% in a day, and it only fires 1-2 times a month - judge it over many months, not one trade.",
     "IBS Bounce": "Wins are small (about 1% most times) but a falling market can keep falling - one past trade lost 12%. It only works over many tries.",
     "Beaten-Down Volume": "Beaten-down stocks swing hard: about half the trades lose, and one can drop 6% fast. The test win came from many small tries.",
 }
