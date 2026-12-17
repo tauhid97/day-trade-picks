@@ -55,7 +55,11 @@ GUARD_BENCH_BELOW_R = -0.10    # live skill averaging worse than this -> practic
 GUARD_PROMOTE_ABOVE_R = 0.10   # practice skill averaging better than this -> live
 # Boss's choice after the 2-year test (Nov 4): the Guard follows this until a skill has
 # GUARD_MIN_TRADES real trades, then real results decide again.
-BOSS_CHOICES = {"VWAP Pullback": "practice", "ORB Stocks in Play": "live"}
+BOSS_CHOICES = {"VWAP Pullback": "practice", "ORB Stocks in Play": "live",
+                # Proven-only team (Boss, 2026-12-17): skills that passed a 10+ year test play live first
+                "Gap Day QQQ": "live", "IBS Bounce": "live", "Turnaround Tuesday": "live"}
+LONG_TESTED = {"Gap Day QQQ", "IBS Bounce", "Turnaround Tuesday"}   # passed tests over 10+ years of prices
+GUARD_PROMOTE_MIN_TRADES = 10  # other (chart-pattern) skills need 10 real trades to play live; a 2-month test can't promote
 
 # --- Coach bot (tests better settings) ---
 COACH_TRAIN_SHARE = 0.6        # learn on the first 60% of days, check on the last 40%

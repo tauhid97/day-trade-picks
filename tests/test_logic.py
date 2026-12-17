@@ -423,11 +423,11 @@ def test_guard_boss_choice():
     json.dump({"ORB Stocks in Play": {"mode": "live", "why": "x", "since": "2026-11-04"}}, open(C.SKILL_STATUS_FILE, "w"))
     status, _ = guard.run(real.head(3), "2026-11-06")
     assert status["ORB Stocks in Play"]["mode"] == "practice" and "Benched" in status["ORB Stocks in Play"]["why"], status
-    # slow to trust: 3 winning practice trades are not enough to go live, 5 are
+    # slow to trust: 5 winning practice trades are not enough to go live, 10 are (proven-only team, 2026-12-17)
     won = lambda n: pd.DataFrame({"setup": "Oversold Bounce", "status": "target", "r_multiple": 2.0,
                                   "published_at": [f"2026-11-{d:02d}" for d in range(1, n + 1)]})
-    assert guard.run(won(3), "2026-11-06")[0]["Oversold Bounce"]["mode"] == "practice"
-    assert guard.run(won(5), "2026-11-06")[0]["Oversold Bounce"]["mode"] == "live"
+    assert guard.run(won(5), "2026-11-06")[0]["Oversold Bounce"]["mode"] == "practice"
+    assert guard.run(won(10), "2026-11-06")[0]["Oversold Bounce"]["mode"] == "live"
     # 3 trades that aren't losing: Boss's choice still stands
     json.dump({"ORB Stocks in Play": {"mode": "live", "why": "x", "since": "2026-11-04"}}, open(C.SKILL_STATUS_FILE, "w"))
     ok3 = real.head(3).assign(status=["target", "stop", "eod"], r_multiple=[2.0, -1.0, 0.0])
