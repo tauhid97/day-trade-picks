@@ -1,13 +1,18 @@
 {
   "Bull Flag": {
-    "mode": "live",
-    "why": "Playing: averaging +0.34R over backtest (11 trades)",
-    "since": "2026-11-21"
+    "mode": "practice",
+    "why": "Needs 10 real trades to play live (has 1) - chart skills must prove themselves first",
+    "since": "2026-12-17"
   },
   "Oversold Comeback": {
     "mode": "practice",
     "why": "Benched: averaging -0.52R over backtest (18 trades)",
     "since": "2026-11-28"
+  },
+  "Crash Day Bargain": {
+    "mode": "practice",
+    "why": "New skill - must prove itself first",
+    "since": "2026-12-17"
   },
   "Episodic Pivot": {
     "mode": "practice",
@@ -20,9 +25,9 @@
     "since": "2026-10-28"
   },
   "Gap-Down Bounce": {
-    "mode": "live",
-    "why": "Playing: averaging +0.12R over last 7 real trades",
-    "since": "2026-12-04"
+    "mode": "practice",
+    "why": "Needs 10 real trades to play live (has 7) - chart skills must prove themselves first",
+    "since": "2026-12-17"
   },
   "Hype Breakout": {
     "mode": "practice",
@@ -30,9 +35,9 @@
     "since": "2026-11-04"
   },
   "IBS Bounce": {
-    "mode": "practice",
-    "why": "New skill - must prove itself first",
-    "since": "2026-11-30"
+    "mode": "live",
+    "why": "Boss's choice after a 10+ year test (real results decide after 5 real trades)",
+    "since": "2026-12-17"
   },
   "MA20 Reclaim": {
     "mode": "practice",
@@ -40,9 +45,9 @@
     "since": "2026-10-28"
   },
   "Gap Day QQQ": {
-    "mode": "practice",
-    "why": "New skill - must prove itself first",
-    "since": "2026-12-07"
+    "mode": "live",
+    "why": "Boss's choice after a 10+ year test (real results decide after 5 real trades)",
+    "since": "2026-12-17"
   },
   "ORB Stocks in Play": {
     "mode": "live",
@@ -50,9 +55,9 @@
     "since": "2026-11-04"
   },
   "Oversold Bounce": {
-    "mode": "live",
-    "why": "Holding: averaging -0.02R over last 7 real trades (not clearly good or bad)",
-    "since": "2026-11-25"
+    "mode": "practice",
+    "why": "Needs 10 real trades to play live (has 7) - chart skills must prove themselves first",
+    "since": "2026-12-17"
   },
   "Relative Strength": {
     "mode": "practice",
@@ -65,13 +70,13 @@
     "since": "2026-11-07"
   },
   "Turnaround Tuesday": {
-    "mode": "practice",
-    "why": "New skill - must prove itself first",
-    "since": "2026-11-16"
+    "mode": "live",
+    "why": "Boss's choice after a 10+ year test (real results decide after 5 real trades)",
+    "since": "2026-12-17"
   },
   "Beaten-Down Turnaround": {
     "mode": "practice",
-    "why": "Benched: averaging -0.26R over last 12 real trades",
+    "why": "Holding: averaging -0.05R over last 13 real trades (not clearly good or bad)",
     "since": "2026-11-04"
   },
   "Beaten-Down Volume": {
