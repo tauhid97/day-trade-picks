@@ -1,4 +1,17 @@
 {
+  "Bull Flag": {
+    "change": {
+      "max_flag_pct": 7.0
+    },
+    "train_R": [
+      2.18,
+      3.13
+    ],
+    "test_R": [
+      0.45,
+      2.21
+    ]
+  },
   "Oversold Comeback": {
     "change": {
       "hold_days": 1
@@ -17,12 +30,12 @@
       "stop_atr": 0.4
     },
     "train_R": [
-      -1.67,
-      2.48
+      -3.41,
+      0.73
     ],
     "test_R": [
-      -6.33,
-      -2.04
+      -5.23,
+      -0.98
     ]
   }
 }
