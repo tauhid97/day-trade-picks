@@ -1,6 +1,4 @@
 date,weather,breadth,ticker,setup,order_type,entry,stop,target,risk_pct,score,reason,hold_days,status,fill_price,exit_price,exit_time,r_multiple,pct_return,days_held
-2026-10-06,sunny,weak,AMD,Bull Flag,buy_stop,649.89,638.15,673.37,1.81,3.035,"Bull flag: ran up 23%, rested 5 days, now pushing the top of the flag on 1.3x volume",1,eod,649.89,649.55,15:55,-0.084,-0.152,1.0
-2026-10-06,sunny,weak,ANET,Bull Flag,buy_stop,212.37,209.03,219.05,1.57,1.467,"Bull flag: ran up 9%, rested 5 days, now pushing the top of the flag on 1.6x volume",1,eod,212.37,215.36,15:55,0.831,1.307,1.0
 2026-10-12,cloudy,weak,META,Bull Flag,buy_stop,748.17,737.12,770.27,1.48,1.227,"Bull flag: ran up 9%, rested 5 days, now pushing the top of the flag on 1.3x volume",1,eod,748.17,743.11,15:55,-0.525,-0.776,1.0
 2026-10-15,cloudy,neutral,ABNB,Bull Flag,buy_stop,170.66,168.29,175.4,1.39,1.38,"Bull flag: ran up 7%, rested 5 days, now pushing the top of the flag on 1.9x volume",1,eod,170.66,174.27,15:55,1.45,2.013,1.0
 2026-10-23,cloudy,neutral,COP,Bull Flag,buy_stop,151.25,149.58,154.59,1.1,2.318,"Bull flag: ran up 12%, rested 5 days, now pushing the top of the flag on 2.0x volume",1,eod,151.25,150.81,15:55,-0.354,-0.391,1.0
@@ -8,17 +6,18 @@ date,weather,breadth,ticker,setup,order_type,entry,stop,target,risk_pct,score,re
 2026-10-27,cloudy,neutral,RBLX,Bull Flag,buy_stop,54.73,53.57,57.05,2.12,2.29,"Bull flag: ran up 14%, rested 5 days, now pushing the top of the flag on 1.7x volume",1,eod,54.73,54.45,15:55,-0.288,-0.611,1.0
 2026-10-29,cloudy,neutral,MA,Bull Flag,buy_stop,641.58,636.48,651.78,0.79,1.924,"Bull flag: ran up 9%, rested 5 days, now pushing the top of the flag on 2.1x volume",1,no_fill,,,,0.0,0.0,
 2026-10-29,cloudy,neutral,V,Bull Flag,buy_stop,414.61,411.13,421.57,0.84,1.312,"Bull flag: ran up 10%, rested 5 days, now pushing the top of the flag on 1.4x volume",1,no_fill,,,,0.0,0.0,
-2026-11-02,cloudy,healthy,WMT,Bull Flag,buy_stop,125.91,124.7,128.33,0.96,1.09,"Bull flag: ran up 8%, rested 5 days, now pushing the top of the flag on 1.4x volume",1,eod,125.91,127.7,15:55,1.375,1.32,1.0
-2026-11-04,cloudy,healthy,UPS,Bull Flag,buy_stop,112.98,111.85,115.24,1.0,2.449,"Bull flag: ran up 12%, rested 5 days, now pushing the top of the flag on 2.1x volume",1,eod,113.44,114.31,15:55,0.669,0.666,1.0
+2026-11-04,cloudy,healthy,UPS,Bull Flag,buy_stop,112.98,111.85,115.24,1.0,1.599,"Bull flag: ran up 12%, rested 5 days, now pushing the top of the flag on 1.3x volume",1,eod,113.44,114.31,15:55,0.669,0.666,1.0
 2026-11-04,cloudy,healthy,SBUX,Bull Flag,buy_stop,108.06,106.84,110.5,1.13,1.464,"Bull flag: ran up 12%, rested 5 days, now pushing the top of the flag on 1.2x volume",1,eod,108.45,109.68,15:55,0.919,1.033,1.0
 2026-11-17,cloudy,healthy,DIS,Bull Flag,buy_stop,122.73,121.57,125.05,0.95,3.269,"Bull flag: ran up 8%, rested 5 days, now pushing the top of the flag on 4.1x volume",1,no_fill,,,,0.0,0.0,
-2026-11-18,cloudy,healthy,TGT,Bull Flag,buy_stop,169.89,167.39,174.89,1.47,4.959,"Bull flag: ran up 9%, rested 5 days, now pushing the top of the flag on 5.3x volume",1,stop,169.89,167.39,14:50,-1.067,-1.57,1.0
+2026-11-18,cloudy,healthy,TGT,Bull Flag,buy_stop,169.89,167.39,174.89,1.47,5.499,"Bull flag: ran up 9%, rested 5 days, now pushing the top of the flag on 5.9x volume",1,stop,169.89,167.39,14:50,-1.067,-1.57,1.0
 2026-11-18,cloudy,healthy,CMG,Bull Flag,buy_stop,36.91,36.33,38.07,1.57,3.406,"Bull flag: ran up 28%, rested 5 days, now pushing the top of the flag on 1.2x volume",1,no_fill,,,,0.0,0.0,
 2026-11-19,cloudy,healthy,DIS,Bull Flag,buy_stop,123.38,121.92,126.3,1.18,1.673,"Bull flag: ran up 10%, rested 5 days, now pushing the top of the flag on 1.7x volume",1,no_fill,,,,0.0,0.0,
-2026-11-19,cloudy,healthy,TGT,Bull Flag,buy_stop,171.92,169.16,177.44,1.61,1.389,"Bull flag: ran up 9%, rested 5 days, now pushing the top of the flag on 1.5x volume",1,no_fill,,,,0.0,0.0,
+2026-11-19,cloudy,healthy,TGT,Bull Flag,buy_stop,171.92,169.16,177.44,1.61,1.491,"Bull flag: ran up 9%, rested 5 days, now pushing the top of the flag on 1.6x volume",1,no_fill,,,,0.0,0.0,
 2026-11-20,cloudy,neutral,COST,Bull Flag,buy_stop,1123.68,1114.52,1142.0,0.82,1.326,"Bull flag: ran up 10%, rested 5 days, now pushing the top of the flag on 1.4x volume",1,no_fill,,,,0.0,0.0,
 2026-12-11,cloudy,neutral,AFRM,Bull Flag,buy_stop,64.66,62.98,68.02,2.6,1.091,"Bull flag: ran up 9%, rested 5 days, now pushing the top of the flag on 1.2x volume",1,eod,64.72,66.19,15:55,0.836,2.169,1.0
 2026-12-11,cloudy,neutral,GD,Bull Flag,buy_stop,382.47,378.95,389.51,0.92,0.963,"Bull flag: ran up 7%, rested 5 days, now pushing the top of the flag on 1.3x volume",1,no_fill,,,,0.0,0.0,
+2026-12-18,sunny,neutral,APP,Bull Flag,buy_stop,482.71,469.99,508.15,2.64,2.764,"Bull flag: ran up 16%, rested 5 days, now pushing the top of the flag on 1.8x volume",1,eod,482.71,491.69,15:55,0.668,1.759,1.0
+2026-12-18,sunny,neutral,IBM,Bull Flag,buy_stop,282.75,278.02,292.21,1.67,2.072,"Bull flag: ran up 14%, rested 5 days, now pushing the top of the flag on 1.4x volume",1,stop,282.75,278.02,12:45,-1.059,-1.771,1.0
 2026-10-13,cloudy,weak,RGTI,Oversold Comeback,buy_stop,13.08,12.75,13.74,2.52,9.292,Fell 5.6% yesterday into oversold (RSI 29) - buy only if it climbs back above the morning high,2,no_fill,,,,0.0,0.0,
 2026-10-15,cloudy,neutral,QBTS,Oversold Comeback,buy_stop,11.83,11.34,12.81,4.14,87.749,Fell 10.1% yesterday into oversold (RSI 22) - buy only if it climbs back above the morning high,2,target,11.88,12.81,15:45,1.873,7.721,1.0
 2026-10-15,cloudy,neutral,RGTI,Oversold Comeback,buy_stop,11.53,11.1,12.39,3.73,76.545,Fell 8.6% yesterday into oversold (RSI 22) - buy only if it climbs back above the morning high,2,target,11.6,12.39,15:15,1.809,6.704,1.0
@@ -37,85 +36,80 @@ date,weather,breadth,ticker,setup,order_type,entry,stop,target,risk_pct,score,re
 2026-11-05,stormy,healthy,NRG,Oversold Comeback,buy_stop,83.14,80.35,88.72,3.36,14.728,Fell 13.5% yesterday into oversold (RSI 30) - buy only if it climbs back above the morning high,2,no_fill,,,,0.0,0.0,
 2026-11-06,cloudy,healthy,QBTS,Oversold Comeback,buy_stop,9.78,9.2,10.94,5.93,107.173,Fell 12.8% yesterday into oversold (RSI 23) - buy only if it climbs back above the morning high,2,target,9.78,10.94,09:50,1.982,11.749,2.0
 2026-11-06,cloudy,healthy,FCX,Oversold Comeback,buy_stop,59.66,58.29,62.4,2.3,41.474,Fell 7.5% yesterday into oversold (RSI 25) - buy only if it climbs back above the morning high,2,target,59.66,62.4,09:45,1.955,4.488,2.0
-2026-11-09,cloudy,healthy,MCHP,Oversold Comeback,buy_stop,60.4,58.55,64.1,3.06,40.812,Fell 10.0% yesterday into oversold (RSI 27) - buy only if it climbs back above the morning high,2,eod,60.5,60.35,15:55,-0.114,-0.348,2.0
+2026-11-09,cloudy,healthy,MCHP,Oversold Comeback,buy_stop,60.4,58.55,64.1,3.06,40.812,Fell 10.0% yesterday into oversold (RSI 27) - buy only if it climbs back above the morning high,2,eod,60.63,60.35,15:55,-0.184,-0.561,2.0
 2026-11-10,cloudy,healthy,NVDA,Oversold Comeback,buy_stop,174.66,170.11,183.76,2.61,15.36,Fell 4.3% yesterday into oversold (RSI 27) - buy only if it climbs back above the morning high,2,stop,174.66,170.11,13:00,-1.038,-2.702,1.0
-2026-11-11,cloudy,healthy,NVDA,Oversold Comeback,buy_stop,175.14,170.76,183.9,2.5,38.605,Fell 5.5% yesterday into oversold (RSI 24) - buy only if it climbs back above the morning high,2,stop,175.14,149.29,09:30,-5.939,-14.844,2.0
+2026-11-11,cloudy,healthy,NVDA,Oversold Comeback,buy_stop,175.14,170.76,183.9,2.5,38.605,Fell 5.5% yesterday into oversold (RSI 24) - buy only if it climbs back above the morning high,2,stop,175.14,149.27,09:30,-5.943,-14.856,2.0
 2026-11-17,cloudy,healthy,BABA,Oversold Comeback,buy_stop,88.51,87.31,90.91,1.36,4.912,Fell 4.0% yesterday into oversold (RSI 30) - buy only if it climbs back above the morning high,2,no_fill,,,,0.0,0.0,
 2026-11-20,cloudy,neutral,UNH,Oversold Comeback,buy_stop,345.23,338.23,359.23,2.03,37.805,Fell 5.6% yesterday into oversold (RSI 24) - buy only if it climbs back above the morning high,2,stop,345.23,322.3,09:30,-3.323,-6.735,2.0
 2026-11-20,cloudy,neutral,BIDU,Oversold Comeback,buy_stop,65.45,63.78,68.79,2.55,34.57,Fell 4.1% yesterday into oversold (RSI 23) - buy only if it climbs back above the morning high,2,no_fill,,,,0.0,0.0,
 2026-11-23,cloudy,neutral,BIDU,Oversold Comeback,buy_stop,66.73,64.82,70.55,2.86,83.563,Fell 6.7% yesterday into oversold (RSI 19) - buy only if it climbs back above the morning high,2,no_fill,,,,0.0,0.0,
 2026-11-23,cloudy,neutral,HOOD,Oversold Comeback,buy_stop,70.25,67.68,75.39,3.66,77.457,Fell 9.4% yesterday into oversold (RSI 23) - buy only if it climbs back above the morning high,2,no_fill,,,,0.0,0.0,
 2026-12-07,cloudy,healthy,MSTR,Oversold Comeback,buy_stop,64.96,62.31,70.26,4.08,55.418,Fell 9.2% yesterday into oversold (RSI 25) - buy only if it climbs back above the morning high,2,stop,64.96,62.31,10:20,-1.024,-4.175,2.0
-2026-10-05,sunny,weak,NU,Episodic Pivot,buy_stop,15.47,14.91,,3.62,74.971,"Jumped +11.5% at the open on 6.5x normal volume (big news?) - buy a new high, hold up to 5 days",5,no_fill,,,,0.0,0.0,
+2026-12-14,cloudy,neutral,GME,Oversold Comeback,buy_stop,21.01,20.4,22.23,2.9,131.825,Fell 17.6% yesterday into oversold (RSI 23) - buy only if it climbs back above the morning high,2,no_fill,,,,0.0,0.0,
+2026-12-15,cloudy,neutral,GME,Oversold Comeback,buy_stop,21.16,20.09,23.3,5.06,27.701,Fell 3.0% yesterday into oversold (RSI 22) - buy only if it climbs back above the morning high,2,no_fill,,,,0.0,0.0,
+2026-12-15,cloudy,neutral,SLB,Oversold Comeback,buy_stop,42.89,41.99,44.69,2.1,8.482,Fell 3.2% yesterday into oversold (RSI 28) - buy only if it climbs back above the morning high,2,no_fill,,,,0.0,0.0,
+2026-12-16,cloudy,neutral,XOM,Oversold Comeback,buy_stop,147.58,145.76,151.22,1.23,18.458,Fell 3.0% yesterday into oversold (RSI 25) - buy only if it climbs back above the morning high,2,no_fill,,,,0.0,0.0,
 2026-10-27,cloudy,neutral,SOFI,Episodic Pivot,buy_stop,16.36,15.74,,3.79,57.383,"Jumped +10.5% at the open on 5.5x normal volume (big news?) - buy a new high, hold up to 5 days",5,eod,16.36,16.6,15:55,0.36,1.365,5.0
-2026-11-04,cloudy,healthy,XYZ,Episodic Pivot,buy_stop,88.25,85.92,,2.64,88.793,"Jumped +10.5% at the open on 8.4x normal volume (big news?) - buy a new high, hold up to 5 days",5,stop,88.25,85.92,09:40,-1.037,-2.738,2.0
-2026-12-03,cloudy,neutral,NET,Episodic Pivot,buy_stop,378.01,363.08,,3.95,42.276,"Jumped +11.5% at the open on 3.7x normal volume (big news?) - buy a new high, hold up to 5 days",5,stop,378.01,363.08,10:30,-1.025,-4.046,2.0
-2026-12-09,cloudy,healthy,CHWY,Episodic Pivot,buy_stop,26.41,25.57,,3.18,256.666,"Jumped +20.1% at the open on 12.8x normal volume (big news?) - buy a new high, hold up to 5 days",5,stop,26.41,25.57,14:45,-1.031,-3.277,1.0
-2026-10-15,cloudy,neutral,WMT,Gap & Go,buy_stop,121.39,120.7,122.77,0.57,10.79,"Gapped +3.4%, 3.2x normal volume, holding above VWAP, up over the past month",1,no_fill,,,,0.0,0.0,
-2026-10-29,cloudy,neutral,NCLH,Gap & Go,buy_stop,18.1,17.91,18.48,1.05,55.808,"Gapped +9.3%, 6.0x normal volume, holding above VWAP, up over the past month",1,eod,18.1,18.2,15:55,0.457,0.48,1.0
+2026-11-04,cloudy,healthy,XYZ,Episodic Pivot,buy_stop,88.25,85.92,,2.64,88.791,"Jumped +10.5% at the open on 8.4x normal volume (big news?) - buy a new high, hold up to 5 days",5,stop,88.25,85.92,09:40,-1.037,-2.738,2.0
+2026-12-03,cloudy,neutral,NET,Episodic Pivot,buy_stop,378.01,363.08,,3.95,42.278,"Jumped +11.5% at the open on 3.7x normal volume (big news?) - buy a new high, hold up to 5 days",5,stop,378.01,363.08,10:30,-1.025,-4.046,2.0
+2026-12-09,cloudy,healthy,CHWY,Episodic Pivot,buy_stop,26.41,25.57,,3.18,277.649,"Jumped +22.6% at the open on 12.3x normal volume (big news?) - buy a new high, hold up to 5 days",5,stop,26.41,25.57,14:45,-1.031,-3.277,1.0
+2026-10-15,cloudy,neutral,WMT,Gap & Go,buy_stop,121.39,120.7,122.77,0.57,9.983,"Gapped +3.4%, 3.0x normal volume, holding above VWAP, up over the past month",1,no_fill,,,,0.0,0.0,
+2026-10-29,cloudy,neutral,NCLH,Gap & Go,buy_stop,18.1,17.91,18.48,1.05,55.811,"Gapped +9.3%, 6.0x normal volume, holding above VWAP, up over the past month",1,eod,18.1,18.2,15:55,0.457,0.48,1.0
 2026-11-04,cloudy,healthy,DG,Gap & Go,buy_stop,137.54,136.22,140.18,0.96,7.915,"Gapped +3.0%, 2.6x normal volume, holding above VWAP, up over the past month",1,target,137.54,140.18,14:55,1.895,1.818,1.0
-2026-11-04,cloudy,healthy,DLTR,Gap & Go,buy_stop,144.71,143.39,147.35,0.91,7.382,"Gapped +3.3%, 2.2x normal volume, holding above VWAP, up over the past month",1,target,145.01,147.35,11:45,1.662,1.512,1.0
+2026-11-04,cloudy,healthy,DLTR,Gap & Go,buy_stop,144.71,143.39,147.35,0.91,7.38,"Gapped +3.3%, 2.2x normal volume, holding above VWAP, up over the past month",1,target,145.01,147.35,11:45,1.662,1.512,1.0
 2026-11-06,cloudy,healthy,U,Gap & Go,buy_stop,52.51,51.73,54.07,1.49,11.38,"Gapped +4.8%, 2.4x normal volume, holding above VWAP, up over the past month",1,stop,52.51,51.73,15:55,-1.067,-1.584,1.0
 2026-11-09,cloudy,healthy,TTD,Gap & Go,buy_stop,15.01,14.83,15.37,1.2,47.291,"Gapped +6.6%, 7.2x normal volume, holding above VWAP, up over the past month",1,stop,15.01,14.83,11:10,-1.083,-1.298,1.0
-2026-12-03,cloudy,neutral,NET,Gap & Go,buy_stop,378.01,371.69,390.65,1.67,42.276,"Gapped +11.5%, 3.7x normal volume, holding above VWAP, up over the past month",1,eod,378.01,373.55,15:55,-0.765,-1.279,1.0
-2026-12-03,cloudy,neutral,PANW,Gap & Go,buy_stop,468.34,461.68,481.66,1.42,28.37,"Gapped +10.3%, 2.8x normal volume, holding above VWAP, up over the past month",1,stop,470.49,461.68,15:55,-1.393,-1.971,1.0
-2026-10-02,sunny,weak,STX,Gap-Down Bounce,buy_stop,844.01,795.77,940.49,5.72,91.789,Crashed 13.2% overnight on 7.0x volume - buy only if it climbs back above the morning high,1,eod,844.01,848.99,15:55,0.086,0.489,1.0
-2026-10-02,sunny,weak,NKE,Gap-Down Bounce,buy_stop,33.36,32.37,35.34,2.97,47.799,Crashed 7.4% overnight on 6.5x volume - buy only if it climbs back above the morning high,1,eod,33.36,33.88,15:55,0.496,1.472,1.0
+2026-12-03,cloudy,neutral,NET,Gap & Go,buy_stop,378.01,371.69,390.65,1.67,42.278,"Gapped +11.5%, 3.7x normal volume, holding above VWAP, up over the past month",1,eod,378.01,373.55,15:55,-0.765,-1.279,1.0
+2026-12-03,cloudy,neutral,IBM,Gap & Go,buy_stop,269.88,267.79,274.06,0.77,28.39,"Gapped +4.9%, 5.8x normal volume, holding above VWAP, up over the past month",1,target,269.88,274.06,11:30,1.87,1.447,1.0
+2026-12-15,cloudy,neutral,NET,Gap & Go,buy_stop,336.28,328.46,351.92,2.33,16.617,"Gapped +6.0%, 2.8x normal volume, holding above VWAP, up over the past month",1,eod,336.28,343.75,15:55,0.912,2.119,1.0
+2026-12-17,cloudy,neutral,MRNA,Gap & Go,buy_stop,275.8,270.81,285.78,1.81,183.841,"Gapped +18.6%, 9.9x normal volume, holding above VWAP, up over the past month",1,stop,275.8,270.81,12:25,-1.055,-1.907,1.0
 2026-10-12,cloudy,weak,ALB,Gap-Down Bounce,buy_stop,99.43,96.62,105.05,2.83,11.25,Crashed 4.2% overnight on 2.7x volume - buy only if it climbs back above the morning high,1,no_fill,,,,0.0,0.0,
 2026-10-14,cloudy,weak,BAC,Gap-Down Bounce,buy_stop,50.5,49.42,52.66,2.14,35.7,Crashed 7.7% overnight on 4.7x volume - buy only if it climbs back above the morning high,1,eod,50.5,51.41,15:55,0.795,1.7,1.0
 2026-10-14,cloudy,weak,PANW,Gap-Down Bounce,buy_stop,382.13,370.49,405.41,3.05,9.563,Crashed 4.6% overnight on 2.1x volume - buy only if it climbs back above the morning high,1,eod,382.13,375.04,15:55,-0.642,-1.953,1.0
-2026-10-15,cloudy,neutral,SNDK,Gap-Down Bounce,buy_stop,165.63,159.5,177.89,3.7,12.55,Crashed 6.4% overnight on 1.9x volume - buy only if it climbs back above the morning high,1,eod,165.63,174.45,15:55,1.411,5.221,1.0
-2026-10-15,cloudy,neutral,AMD,Gap-Down Bounce,buy_stop,550.82,530.08,592.3,3.77,9.841,Crashed 5.5% overnight on 1.8x volume - buy only if it climbs back above the morning high,1,eod,550.82,562.13,15:55,0.518,1.951,1.0
-2026-10-20,sunny,neutral,GM,Gap-Down Bounce,buy_stop,78.81,76.67,83.09,2.72,38.172,Crashed 6.7% overnight on 5.7x volume - buy only if it climbs back above the morning high,1,stop,78.81,76.67,12:10,-1.036,-2.813,1.0
+2026-10-15,cloudy,neutral,SNDK,Gap-Down Bounce,buy_stop,165.63,159.5,177.89,3.7,11.326,Crashed 6.4% overnight on 1.8x volume - buy only if it climbs back above the morning high,1,eod,165.63,174.45,15:55,1.411,5.221,1.0
+2026-10-15,cloudy,neutral,INTC,Gap-Down Bounce,buy_stop,93.84,90.01,101.5,4.08,9.022,Crashed 4.6% overnight on 1.9x volume - buy only if it climbs back above the morning high,1,eod,93.84,95.31,15:55,0.359,1.465,1.0
+2026-10-20,sunny,neutral,GM,Gap-Down Bounce,buy_stop,78.81,76.67,83.09,2.72,38.171,Crashed 6.7% overnight on 5.7x volume - buy only if it climbs back above the morning high,1,stop,78.81,76.67,12:10,-1.036,-2.813,1.0
 2026-10-21,cloudy,neutral,NFLX,Gap-Down Bounce,buy_stop,67.13,65.22,70.95,2.85,27.946,Crashed 6.6% overnight on 4.2x volume - buy only if it climbs back above the morning high,1,no_fill,,,,0.0,0.0,
 2026-10-22,stormy,neutral,LRCX,Gap-Down Bounce,buy_stop,241.68,232.19,260.66,3.93,37.538,Crashed 10.0% overnight on 3.7x volume - buy only if it climbs back above the morning high,1,no_fill,,,,0.0,0.0,
 2026-10-22,stormy,neutral,LVS,Gap-Down Bounce,buy_stop,37.2,36.29,39.02,2.45,14.575,Crashed 4.7% overnight on 3.1x volume - buy only if it climbs back above the morning high,1,stop,37.2,36.29,15:30,-1.04,-2.544,1.0
 2026-10-26,cloudy,neutral,NU,Gap-Down Bounce,buy_stop,12.16,11.61,13.26,4.52,353.861,Crashed 22.9% overnight on 15.5x volume - buy only if it climbs back above the morning high,1,eod,12.16,12.59,15:55,0.75,3.392,1.0
 2026-10-26,cloudy,neutral,MELI,Gap-Down Bounce,buy_stop,1642.01,1588.69,1748.65,3.25,204.149,Crashed 12.6% overnight on 16.2x volume - buy only if it climbs back above the morning high,1,eod,1642.01,1668.72,15:55,0.47,1.525,1.0
-2026-10-28,sunny,neutral,HOOD,Gap-Down Bounce,buy_stop,92.26,89.14,98.5,3.38,18.178,Crashed 5.6% overnight on 3.2x volume - buy only if it climbs back above the morning high,1,eod,92.26,91.41,15:55,-0.302,-1.02,1.0
-2026-10-29,cloudy,neutral,GOOGL,Gap-Down Bounce,buy_stop,288.21,280.35,303.93,2.73,91.233,Crashed 11.7% overnight on 7.8x volume - buy only if it climbs back above the morning high,1,eod,288.21,283.75,15:55,-0.604,-1.646,1.0
+2026-10-28,sunny,neutral,HOOD,Gap-Down Bounce,buy_stop,92.26,89.14,98.5,3.38,18.184,Crashed 5.6% overnight on 3.2x volume - buy only if it climbs back above the morning high,1,eod,92.26,91.41,15:55,-0.302,-1.02,1.0
+2026-10-29,cloudy,neutral,GOOGL,Gap-Down Bounce,buy_stop,288.21,280.35,303.93,2.73,96.729,Crashed 11.7% overnight on 8.2x volume - buy only if it climbs back above the morning high,1,eod,288.21,283.75,15:55,-0.604,-1.646,1.0
 2026-10-29,cloudy,neutral,KGC,Gap-Down Bounce,buy_stop,21.86,21.17,23.24,3.16,18.439,Crashed 6.7% overnight on 2.8x volume - buy only if it climbs back above the morning high,1,no_fill,,,,0.0,0.0,
-2026-10-30,stormy,healthy,HPQ,Gap-Down Bounce,buy_stop,29.16,27.87,31.74,4.42,87.363,Crashed 14.2% overnight on 6.1x volume - buy only if it climbs back above the morning high,1,eod,29.16,28.77,15:55,-0.321,-1.419,1.0
-2026-10-30,stormy,healthy,CCJ,Gap-Down Bounce,buy_stop,76.48,73.88,81.68,3.4,63.737,Crashed 9.3% overnight on 6.8x volume - buy only if it climbs back above the morning high,1,no_fill,,,,0.0,0.0,
+2026-10-30,stormy,healthy,HPQ,Gap-Down Bounce,buy_stop,29.16,27.87,31.74,4.42,120.448,Crashed 14.2% overnight on 8.5x volume - buy only if it climbs back above the morning high,1,eod,29.16,28.77,15:55,-0.321,-1.419,1.0
+2026-10-30,stormy,healthy,CCJ,Gap-Down Bounce,buy_stop,76.48,73.88,81.68,3.4,112.823,Crashed 9.3% overnight on 12.1x volume - buy only if it climbs back above the morning high,1,no_fill,,,,0.0,0.0,
 2026-11-03,cloudy,healthy,SHOP,Gap-Down Bounce,buy_stop,143.51,136.1,158.33,5.16,98.651,Crashed 12.8% overnight on 7.7x volume - buy only if it climbs back above the morning high,1,eod,143.51,142.66,15:55,-0.134,-0.692,1.0
 2026-11-03,cloudy,healthy,PLTR,Gap-Down Bounce,buy_stop,172.67,165.24,187.53,4.3,23.02,Crashed 5.9% overnight on 3.9x volume - buy only if it climbs back above the morning high,1,eod,172.67,175.41,15:55,0.345,1.485,1.0
 2026-11-04,cloudy,healthy,MARA,Gap-Down Bounce,buy_stop,7.01,6.68,7.67,4.71,11.395,Crashed 5.4% overnight on 2.1x volume - buy only if it climbs back above the morning high,1,stop,7.01,6.68,11:05,-1.021,-4.803,1.0
 2026-11-04,cloudy,healthy,DELL,Gap-Down Bounce,buy_stop,394.54,377.04,429.54,4.44,11.039,Crashed 5.8% overnight on 1.9x volume - buy only if it climbs back above the morning high,1,no_fill,,,,0.0,0.0,
 2026-11-05,stormy,healthy,QCOM,Gap-Down Bounce,buy_stop,158.5,150.78,173.94,4.87,62.505,Crashed 13.2% overnight on 4.7x volume - buy only if it climbs back above the morning high,1,eod,158.5,156.98,15:55,-0.217,-1.058,1.0
 2026-11-06,cloudy,healthy,LYFT,Gap-Down Bounce,buy_stop,17.14,16.4,18.62,4.32,17.824,Crashed 6.8% overnight on 2.6x volume - buy only if it climbs back above the morning high,1,no_fill,,,,0.0,0.0,
-2026-11-06,cloudy,healthy,DVN,Gap-Down Bounce,buy_stop,42.38,40.69,45.76,3.99,8.935,Crashed 4.2% overnight on 2.2x volume - buy only if it climbs back above the morning high,1,eod,42.38,42.21,15:55,-0.126,-0.501,1.0
 2026-11-12,cloudy,healthy,BABA,Gap-Down Bounce,buy_stop,95.93,93.41,100.97,2.63,17.964,Crashed 5.9% overnight on 3.0x volume - buy only if it climbs back above the morning high,1,no_fill,,,,0.0,0.0,
 2026-11-12,cloudy,healthy,SMCI,Gap-Down Bounce,buy_stop,28.22,26.95,30.76,4.5,16.881,Crashed 10.6% overnight on 1.6x volume - buy only if it climbs back above the morning high,1,stop,28.22,26.95,11:25,-1.022,-4.596,1.0
-2026-11-16,stormy,healthy,MSTR,Gap-Down Bounce,buy_stop,105.8,101.69,114.02,3.88,11.319,Crashed 7.4% overnight on 1.5x volume - buy only if it climbs back above the morning high,1,no_fill,,,,0.0,0.0,
+2026-11-16,stormy,healthy,MSTR,Gap-Down Bounce,buy_stop,105.8,101.69,114.02,3.88,10.838,Crashed 7.1% overnight on 1.5x volume - buy only if it climbs back above the morning high,1,no_fill,,,,0.0,0.0,
 2026-11-17,cloudy,healthy,JD,Gap-Down Bounce,buy_stop,26.42,25.76,27.74,2.5,15.481,Crashed 6.6% overnight on 2.3x volume - buy only if it climbs back above the morning high,1,no_fill,,,,0.0,0.0,
 2026-11-25,stormy,neutral,DE,Gap-Down Bounce,buy_stop,628.01,607.25,669.53,3.31,17.09,Crashed 4.2% overnight on 4.1x volume - buy only if it climbs back above the morning high,1,eod,633.89,641.14,15:55,0.319,1.043,1.0
 2026-11-30,cloudy,neutral,SHOP,Gap-Down Bounce,buy_stop,137.97,131.84,150.23,4.44,9.618,Crashed 4.0% overnight on 2.4x volume - buy only if it climbs back above the morning high,1,no_fill,,,,0.0,0.0,
 2026-12-03,cloudy,neutral,MSTR,Gap-Down Bounce,buy_stop,73.87,70.19,81.23,4.98,65.987,Crashed 12.9% overnight on 5.1x volume - buy only if it climbs back above the morning high,1,stop,73.87,70.19,13:15,-1.02,-5.077,1.0
-2026-12-03,cloudy,neutral,CRM,Gap-Down Bounce,buy_stop,174.43,167.87,187.55,3.76,62.491,Crashed 10.4% overnight on 6.0x volume - buy only if it climbs back above the morning high,1,eod,174.43,182.91,15:55,1.265,4.757,1.0
+2026-12-03,cloudy,neutral,CRM,Gap-Down Bounce,buy_stop,174.43,167.87,187.55,3.76,62.491,Crashed 10.4% overnight on 6.0x volume - buy only if it climbs back above the morning high,1,eod,174.43,183.0,15:55,1.279,4.808,1.0
 2026-12-04,stormy,healthy,ARM,Gap-Down Bounce,buy_stop,165.37,159.69,176.73,3.43,14.36,Crashed 8.3% overnight on 1.7x volume - buy only if it climbs back above the morning high,1,no_fill,,,,0.0,0.0,
-2026-12-07,cloudy,healthy,TSLA,Gap-Down Bounce,buy_stop,371.44,357.69,398.94,3.7,28.558,Crashed 9.8% overnight on 2.9x volume - buy only if it climbs back above the morning high,1,no_fill,,,,0.0,0.0,
+2026-12-07,cloudy,healthy,TSLA,Gap-Down Bounce,buy_stop,371.44,357.69,398.94,3.7,29.225,Crashed 9.8% overnight on 3.0x volume - buy only if it climbs back above the morning high,1,no_fill,,,,0.0,0.0,
 2026-12-10,stormy,healthy,ADBE,Gap-Down Bounce,buy_stop,205.01,197.41,220.21,3.71,35.525,Crashed 5.0% overnight on 7.1x volume - buy only if it climbs back above the morning high,1,no_fill,,,,0.0,0.0,
 2026-12-11,cloudy,neutral,CVX,Gap-Down Bounce,buy_stop,202.16,198.56,209.36,1.78,8.324,Crashed 4.2% overnight on 2.0x volume - buy only if it climbs back above the morning high,1,no_fill,,,,0.0,0.0,
 2026-12-11,cloudy,neutral,COP,Gap-Down Bounce,buy_stop,129.96,127.5,134.88,1.89,8.245,Crashed 4.6% overnight on 1.8x volume - buy only if it climbs back above the morning high,1,eod,129.96,128.38,15:55,-0.695,-1.314,1.0
-2026-10-02,sunny,weak,TSLA,MA20 Reclaim,buy_stop,374.37,364.91,393.29,2.53,9.934,Climbed back above its 20-day average ($365.15) and pushing new highs,1,no_fill,,,,0.0,0.0,
-2026-10-02,sunny,weak,FCX,MA20 Reclaim,buy_stop,73.08,71.4,76.44,2.3,7.227,Climbed back above its 20-day average ($71.81) and pushing new highs,1,no_fill,,,,0.0,0.0,
-2026-10-05,sunny,weak,NU,MA20 Reclaim,buy_stop,15.47,15.03,16.35,2.84,91.279,Climbed back above its 20-day average ($13.91) and pushing new highs,1,no_fill,,,,0.0,0.0,
-2026-10-05,sunny,weak,CLF,MA20 Reclaim,buy_stop,12.18,11.9,12.74,2.3,13.439,Climbed back above its 20-day average ($11.99) and pushing new highs,1,eod,12.18,12.23,15:55,0.135,0.31,1.0
-2026-10-06,sunny,weak,NRG,MA20 Reclaim,buy_stop,105.5,103.17,110.16,2.21,26.689,Climbed back above its 20-day average ($103.78) and pushing new highs,1,stop,105.5,103.17,14:20,-1.045,-2.306,1.0
-2026-10-06,sunny,weak,OKLO,MA20 Reclaim,buy_stop,39.13,37.8,41.79,3.4,24.149,Climbed back above its 20-day average ($38.12) and pushing new highs,1,eod,39.13,38.58,15:55,-0.447,-1.517,1.0
-2026-10-07,cloudy,weak,INTC,MA20 Reclaim,buy_stop,115.31,112.16,121.61,2.73,2.379,Climbed back above its 20-day average ($113.06) and pushing new highs,1,no_fill,,,,0.0,0.0,
-2026-10-08,cloudy,weak,CVX,MA20 Reclaim,buy_stop,211.15,207.77,217.91,1.6,3.483,Climbed back above its 20-day average ($207.95) and pushing new highs,1,eod,211.15,211.6,15:55,0.072,0.115,1.0
+2026-12-14,cloudy,neutral,BMY,Gap-Down Bounce,buy_stop,55.59,53.85,59.07,3.13,83.107,Crashed 7.4% overnight on 11.2x volume - buy only if it climbs back above the morning high,1,stop,55.59,53.85,14:40,-1.031,-3.227,1.0
 2026-10-09,sunny,weak,RBLX,MA20 Reclaim,buy_stop,48.69,46.78,52.51,3.92,8.321,Climbed back above its 20-day average ($46.49) and pushing new highs,1,eod,48.69,48.09,15:55,-0.339,-1.331,1.0
 2026-10-12,cloudy,weak,META,MA20 Reclaim,buy_stop,748.17,730.49,783.53,2.36,4.824,Climbed back above its 20-day average ($719.18) and pushing new highs,1,eod,748.17,743.11,15:55,-0.328,-0.776,1.0
 2026-10-12,cloudy,weak,CHWY,MA20 Reclaim,buy_stop,19.41,19.06,20.11,1.8,2.015,Climbed back above its 20-day average ($19.18) and pushing new highs,1,eod,19.41,19.51,15:55,0.23,0.415,1.0
 2026-10-13,cloudy,weak,LI,MA20 Reclaim,buy_stop,11.72,11.41,12.34,2.65,3.323,Climbed back above its 20-day average ($11.44) and pushing new highs,1,eod,11.72,11.76,15:55,0.075,0.198,1.0
-2026-10-13,cloudy,weak,IBM,MA20 Reclaim,buy_stop,233.51,228.6,243.33,2.1,3.025,Climbed back above its 20-day average ($227.74) and pushing new highs,1,no_fill,,,,0.0,0.0,
+2026-10-13,cloudy,weak,JD,MA20 Reclaim,buy_stop,26.9,26.66,27.38,0.89,0.753,Climbed back above its 20-day average ($26.75) and pushing new highs,1,eod,26.91,26.77,15:55,-0.674,-0.601,1.0
 2026-10-15,cloudy,neutral,TTD,MA20 Reclaim,buy_stop,13.04,12.64,13.84,3.07,13.845,Climbed back above its 20-day average ($12.52) and pushing new highs,1,eod,13.04,13.11,15:55,0.153,0.469,1.0
 2026-10-15,cloudy,neutral,BBY,MA20 Reclaim,buy_stop,93.46,91.26,97.86,2.35,7.829,Climbed back above its 20-day average ($89.33) and pushing new highs,1,eod,93.67,94.17,15:55,0.185,0.433,1.0
-2026-10-16,cloudy,neutral,AA,MA20 Reclaim,buy_stop,43.72,42.5,46.16,2.79,46.243,Climbed back above its 20-day average ($42.57) and pushing new highs,1,stop,43.72,42.5,13:00,-1.035,-2.888,1.0
+2026-10-16,cloudy,neutral,AA,MA20 Reclaim,buy_stop,43.72,42.5,46.16,2.79,46.244,Climbed back above its 20-day average ($42.57) and pushing new highs,1,stop,43.72,42.5,13:00,-1.035,-2.888,1.0
 2026-10-16,cloudy,neutral,NEM,MA20 Reclaim,buy_stop,119.79,117.33,124.71,2.05,6.58,Climbed back above its 20-day average ($117.90) and pushing new highs,1,stop,119.79,117.33,12:00,-1.048,-2.151,1.0
 2026-10-19,cloudy,neutral,AMZN,MA20 Reclaim,buy_stop,260.24,255.48,269.76,1.83,6.468,Climbed back above its 20-day average ($253.23) and pushing new highs,1,eod,260.24,262.41,15:55,0.401,0.733,1.0
-2026-10-20,sunny,neutral,XPEV,MA20 Reclaim,buy_stop,9.85,9.64,10.27,2.13,11.8,Climbed back above its 20-day average ($9.68) and pushing new highs,1,eod,9.85,9.91,15:55,0.239,0.509,1.0
+2026-10-20,sunny,neutral,XPEV,MA20 Reclaim,buy_stop,9.85,9.64,10.27,2.13,12.016,Climbed back above its 20-day average ($9.68) and pushing new highs,1,eod,9.85,9.91,15:55,0.239,0.509,1.0
 2026-10-20,sunny,neutral,LI,MA20 Reclaim,buy_stop,11.88,11.58,12.48,2.53,7.292,Climbed back above its 20-day average ($11.32) and pushing new highs,1,eod,11.91,11.93,15:55,0.01,0.026,1.0
 2026-10-21,cloudy,neutral,DDOG,MA20 Reclaim,buy_stop,274.11,268.24,285.85,2.14,9.62,Climbed back above its 20-day average ($270.22) and pushing new highs,1,eod,274.11,272.98,15:55,-0.239,-0.512,1.0
 2026-10-26,cloudy,neutral,PANW,MA20 Reclaim,buy_stop,392.09,381.41,413.45,2.72,3.71,Climbed back above its 20-day average ($384.25) and pushing new highs,1,eod,392.73,390.54,15:55,-0.242,-0.657,1.0
@@ -125,50 +119,48 @@ date,weather,breadth,ticker,setup,order_type,entry,stop,target,risk_pct,score,re
 2026-10-29,cloudy,neutral,F,MA20 Reclaim,buy_stop,12.25,12.01,12.73,1.96,3.945,Climbed back above its 20-day average ($12.06) and pushing new highs,1,eod,12.25,12.34,15:55,0.324,0.634,1.0
 2026-11-02,cloudy,healthy,RIVN,MA20 Reclaim,buy_stop,13.53,13.09,14.41,3.25,35.521,Climbed back above its 20-day average ($12.83) and pushing new highs,1,stop,13.53,13.09,15:10,-1.03,-3.349,1.0
 2026-11-02,cloudy,healthy,RUN,MA20 Reclaim,buy_stop,8.24,7.9,8.92,4.13,18.179,Climbed back above its 20-day average ($7.52) and pushing new highs,1,eod,8.32,8.23,15:55,-0.274,-1.121,1.0
-2026-11-04,cloudy,healthy,XYZ,MA20 Reclaim,buy_stop,88.25,86.39,91.97,2.11,124.865,Climbed back above its 20-day average ($76.80) and pushing new highs,1,eod,88.25,87.57,15:55,-0.413,-0.87,1.0
-2026-11-04,cloudy,healthy,UBER,MA20 Reclaim,buy_stop,71.31,69.97,73.99,1.88,24.269,Climbed back above its 20-day average ($68.38) and pushing new highs,1,stop,71.43,69.97,14:50,-1.142,-2.142,1.0
+2026-11-04,cloudy,healthy,XYZ,MA20 Reclaim,buy_stop,88.25,86.39,91.97,2.11,124.863,Climbed back above its 20-day average ($76.80) and pushing new highs,1,eod,88.25,87.57,15:55,-0.413,-0.87,1.0
+2026-11-04,cloudy,healthy,UBER,MA20 Reclaim,buy_stop,71.31,69.97,73.99,1.88,24.269,Climbed back above its 20-day average ($68.38) and pushing new highs,1,stop,71.53,69.97,14:50,-1.217,-2.279,1.0
 2026-11-09,cloudy,healthy,CEG,MA20 Reclaim,buy_stop,266.0,261.53,274.94,1.68,11.788,Climbed back above its 20-day average ($263.47) and pushing new highs,1,target,266.0,274.94,13:00,1.939,3.258,1.0
 2026-11-09,cloudy,healthy,ANET,MA20 Reclaim,buy_stop,186.96,179.01,202.86,4.25,11.266,Climbed back above its 20-day average ($180.59) and pushing new highs,1,eod,186.96,186.26,15:55,-0.112,-0.474,1.0
-2026-11-10,cloudy,healthy,AMD,MA20 Reclaim,buy_stop,539.26,517.21,583.36,4.09,6.672,Climbed back above its 20-day average ($523.01) and pushing new highs,1,no_fill,,,,0.0,0.0,
+2026-11-10,cloudy,healthy,AMD,MA20 Reclaim,buy_stop,539.26,517.21,583.36,4.09,6.877,Climbed back above its 20-day average ($523.01) and pushing new highs,1,no_fill,,,,0.0,0.0,
 2026-11-10,cloudy,healthy,AVGO,MA20 Reclaim,buy_stop,334.68,327.99,348.06,2.0,5.117,Climbed back above its 20-day average ($330.36) and pushing new highs,1,no_fill,,,,0.0,0.0,
-2026-11-17,cloudy,healthy,NOC,MA20 Reclaim,buy_stop,550.91,544.34,564.05,1.19,1.247,Climbed back above its 20-day average ($546.57) and pushing new highs,1,eod,550.91,553.39,15:55,0.293,0.35,1.0
 2026-11-20,cloudy,neutral,KR,MA20 Reclaim,buy_stop,69.7,68.22,72.66,2.12,6.131,Climbed back above its 20-day average ($68.18) and pushing new highs,1,stop,69.7,68.22,15:55,-1.047,-2.221,1.0
-2026-11-23,cloudy,neutral,TSLA,MA20 Reclaim,buy_stop,393.21,382.23,415.17,2.79,24.729,Climbed back above its 20-day average ($384.80) and pushing new highs,1,eod,393.21,385.86,15:55,-0.705,-1.967,1.0
+2026-11-23,cloudy,neutral,TSLA,MA20 Reclaim,buy_stop,393.21,382.23,415.17,2.79,25.836,Climbed back above its 20-day average ($384.80) and pushing new highs,1,eod,393.21,385.86,15:55,-0.705,-1.967,1.0
 2026-11-23,cloudy,neutral,GE,MA20 Reclaim,buy_stop,321.54,318.08,328.46,1.08,4.9,Climbed back above its 20-day average ($319.65) and pushing new highs,1,eod,321.54,321.43,15:55,-0.125,-0.134,1.0
-2026-11-30,cloudy,neutral,GOOGL,MA20 Reclaim,buy_stop,287.4,280.85,300.5,2.28,8.655,Climbed back above its 20-day average ($282.61) and pushing new highs,1,eod,287.4,294.78,15:55,1.082,2.465,1.0
-2026-11-30,cloudy,neutral,SNOW,MA20 Reclaim,buy_stop,288.37,279.99,305.13,2.91,6.988,Climbed back above its 20-day average ($282.43) and pushing new highs,1,eod,288.37,291.29,15:55,0.314,0.912,1.0
-2026-12-01,cloudy,neutral,XYZ,MA20 Reclaim,buy_stop,81.12,79.48,84.4,2.02,44.416,Climbed back above its 20-day average ($80.02) and pushing new highs,1,stop,81.12,79.48,13:35,-1.049,-2.12,1.0
+2026-11-30,cloudy,neutral,GOOGL,MA20 Reclaim,buy_stop,287.4,280.85,300.5,2.28,7.615,Climbed back above its 20-day average ($282.61) and pushing new highs,1,eod,287.4,294.78,15:55,1.082,2.465,1.0
+2026-11-30,cloudy,neutral,SNOW,MA20 Reclaim,buy_stop,288.37,279.99,305.13,2.91,6.988,Climbed back above its 20-day average ($282.43) and pushing new highs,1,eod,288.37,291.23,15:55,0.307,0.891,1.0
+2026-12-01,cloudy,neutral,XYZ,MA20 Reclaim,buy_stop,81.12,79.48,84.4,2.02,44.413,Climbed back above its 20-day average ($80.02) and pushing new highs,1,stop,81.12,79.48,13:35,-1.049,-2.12,1.0
 2026-12-01,cloudy,neutral,NCLH,MA20 Reclaim,buy_stop,18.78,18.15,20.04,3.35,21.585,Climbed back above its 20-day average ($17.68) and pushing new highs,1,eod,18.8,19.05,15:55,0.359,1.202,1.0
-2026-12-02,cloudy,neutral,LLY,MA20 Reclaim,buy_stop,1423.51,1391.55,1487.43,2.25,4.178,Climbed back above its 20-day average ($1397.73) and pushing new highs,1,no_fill,,,,0.0,0.0,
+2026-12-02,cloudy,neutral,LLY,MA20 Reclaim,buy_stop,1423.51,1391.55,1487.43,2.25,4.463,Climbed back above its 20-day average ($1397.73) and pushing new highs,1,no_fill,,,,0.0,0.0,
 2026-12-03,cloudy,neutral,CELH,MA20 Reclaim,buy_stop,32.85,31.39,35.77,4.44,9.255,Climbed back above its 20-day average ($31.16) and pushing new highs,1,eod,32.89,33.6,15:55,0.464,2.057,1.0
 2026-12-03,cloudy,neutral,NEM,MA20 Reclaim,buy_stop,113.96,110.26,121.36,3.25,6.728,Climbed back above its 20-day average ($109.88) and pushing new highs,1,no_fill,,,,0.0,0.0,
 2026-12-08,cloudy,healthy,DDOG,MA20 Reclaim,buy_stop,194.08,183.91,214.42,5.24,20.47,Climbed back above its 20-day average ($174.69) and pushing new highs,1,eod,194.08,188.77,15:55,-0.541,-2.833,1.0
-2026-12-09,cloudy,healthy,CHWY,MA20 Reclaim,buy_stop,26.41,25.74,27.75,2.54,339.632,Climbed back above its 20-day average ($20.73) and pushing new highs,1,stop,26.41,25.74,14:45,-1.039,-2.634,1.0
-2026-12-09,cloudy,healthy,NU,MA20 Reclaim,buy_stop,12.98,12.55,13.84,3.31,18.799,Climbed back above its 20-day average ($12.26) and pushing new highs,1,eod,12.98,13.04,15:55,0.109,0.362,1.0
+2026-12-09,cloudy,healthy,CHWY,MA20 Reclaim,buy_stop,26.41,25.74,27.75,2.54,326.663,Climbed back above its 20-day average ($20.73) and pushing new highs,1,stop,26.41,25.74,14:45,-1.039,-2.634,1.0
+2026-12-09,cloudy,healthy,NU,MA20 Reclaim,buy_stop,12.98,12.55,13.84,3.31,18.799,Climbed back above its 20-day average ($12.26) and pushing new highs,1,eod,12.98,13.03,15:55,0.086,0.285,1.0
 2026-12-11,cloudy,neutral,UAL,MA20 Reclaim,buy_stop,112.38,108.63,119.88,3.34,31.769,Climbed back above its 20-day average ($106.47) and pushing new highs,1,eod,113.35,113.2,15:55,-0.07,-0.232,1.0
 2026-12-11,cloudy,neutral,AAL,MA20 Reclaim,buy_stop,12.9,12.46,13.78,3.41,19.566,Climbed back above its 20-day average ($12.54) and pushing new highs,1,eod,12.99,12.91,15:55,-0.211,-0.715,1.0
-2026-10-02,sunny,weak,STX,ORB Stocks in Play,buy_stop,844.01,817.88,,3.1,6.96,"Stock in play: 7.0x normal volume, green opening range - buy the breakout",1,eod,844.01,848.99,15:55,0.158,0.489,1.0
-2026-10-02,sunny,weak,NKE,ORB Stocks in Play,buy_stop,33.36,32.66,,2.1,6.47,"Stock in play: 6.5x normal volume, green opening range - buy the breakout",1,eod,33.36,33.88,15:55,0.702,1.472,1.0
-2026-10-05,sunny,weak,NU,ORB Stocks in Play,buy_stop,15.4,15.12,,1.82,6.538,"Stock in play: 6.5x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
-2026-10-05,sunny,weak,MELI,ORB Stocks in Play,buy_stop,1843.85,1806.8,,2.01,4.093,"Stock in play: 4.1x normal volume, green opening range - buy the breakout",1,eod,1843.85,1861.5,15:55,0.426,0.856,1.0
-2026-10-06,sunny,weak,CEG,ORB Stocks in Play,buy_stop,309.49,300.29,,2.97,7.997,"Stock in play: 8.0x normal volume, green opening range - buy the breakout",1,stop,309.49,300.29,14:20,-1.033,-3.07,1.0
-2026-10-06,sunny,weak,MRVL,ORB Stocks in Play,buy_stop,301.28,284.26,,5.65,4.945,"Stock in play: 4.9x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
-2026-10-07,cloudy,weak,CEG,ORB Stocks in Play,buy_stop,295.19,290.79,,1.49,2.004,"Stock in play: 2.0x normal volume, green opening range - buy the breakout",1,eod,295.19,299.44,15:55,0.898,1.338,1.0
-2026-10-08,cloudy,weak,SBUX,ORB Stocks in Play,buy_stop,94.12,93.49,,0.67,11.534,"Stock in play: 11.5x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
-2026-10-08,cloudy,weak,PLTR,ORB Stocks in Play,buy_stop,204.45,200.72,,1.82,3.996,"Stock in play: 4.0x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
+2026-12-14,cloudy,neutral,DDOG,MA20 Reclaim,buy_stop,183.13,172.92,203.55,5.58,17.089,Climbed back above its 20-day average ($174.02) and pushing new highs,1,eod,183.13,176.0,15:55,-0.716,-3.989,1.0
+2026-12-15,cloudy,neutral,NET,MA20 Reclaim,buy_stop,336.28,316.5,375.84,5.88,21.338,Climbed back above its 20-day average ($320.40) and pushing new highs,1,eod,336.28,343.75,15:55,0.36,2.119,1.0
+2026-12-16,cloudy,neutral,AMGN,MA20 Reclaim,buy_stop,469.38,465.67,476.8,0.79,1.209,Climbed back above its 20-day average ($467.41) and pushing new highs,1,eod,469.38,466.84,15:55,-0.811,-0.641,1.0
+2026-12-17,cloudy,neutral,MRNA,MA20 Reclaim,buy_stop,275.8,262.49,302.42,4.83,235.649,Climbed back above its 20-day average ($231.01) and pushing new highs,1,stop,275.8,262.49,13:35,-1.02,-4.921,1.0
+2026-12-17,cloudy,neutral,LRCX,MA20 Reclaim,buy_stop,198.76,190.69,214.9,4.06,11.359,Climbed back above its 20-day average ($192.79) and pushing new highs,1,eod,198.76,199.79,15:55,0.103,0.418,1.0
+2026-12-18,sunny,neutral,RCL,MA20 Reclaim,buy_stop,324.59,317.7,338.37,2.12,12.932,Climbed back above its 20-day average ($319.36) and pushing new highs,1,eod,324.59,325.28,15:55,0.053,0.112,1.0
+2026-12-18,sunny,neutral,MA,MA20 Reclaim,buy_stop,657.79,654.68,664.01,0.47,4.256,Climbed back above its 20-day average ($656.63) and pushing new highs,1,stop,657.81,654.68,15:25,-1.217,-0.575,1.0
 2026-10-09,sunny,weak,DAL,ORB Stocks in Play,buy_stop,81.15,80.15,,1.23,4.239,"Stock in play: 4.2x normal volume, green opening range - buy the breakout",1,eod,81.15,82.15,15:55,0.918,1.131,1.0
 2026-10-09,sunny,weak,UNH,ORB Stocks in Play,buy_stop,387.53,380.27,,1.87,3.014,"Stock in play: 3.0x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
 2026-10-12,cloudy,weak,FSLR,ORB Stocks in Play,buy_stop,186.43,181.97,,2.39,3.003,"Stock in play: 3.0x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
 2026-10-12,cloudy,weak,ALB,ORB Stocks in Play,buy_stop,99.43,98.02,,1.42,2.668,"Stock in play: 2.7x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
-2026-10-13,cloudy,weak,WFC,ORB Stocks in Play,buy_stop,83.44,82.0,,1.73,3.404,"Stock in play: 3.4x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
+2026-10-13,cloudy,weak,WFC,ORB Stocks in Play,buy_stop,83.44,82.0,,1.73,3.325,"Stock in play: 3.3x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
 2026-10-13,cloudy,weak,META,ORB Stocks in Play,buy_stop,771.28,753.05,,2.36,2.331,"Stock in play: 2.3x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
 2026-10-14,cloudy,weak,MS,ORB Stocks in Play,buy_stop,183.91,180.17,,2.03,3.265,"Stock in play: 3.3x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
-2026-10-14,cloudy,weak,ALB,ORB Stocks in Play,buy_stop,100.77,99.32,,1.44,2.435,"Stock in play: 2.4x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
+2026-10-14,cloudy,weak,PFE,ORB Stocks in Play,buy_stop,29.2,28.87,,1.13,2.992,"Stock in play: 3.0x normal volume, green opening range - buy the breakout",1,eod,29.2,29.23,15:55,-0.013,-0.014,1.0
 2026-10-15,cloudy,neutral,MCHP,ORB Stocks in Play,buy_stop,73.24,71.53,,2.33,3.241,"Stock in play: 3.2x normal volume, green opening range - buy the breakout",1,eod,73.24,74.31,15:55,0.583,1.36,1.0
-2026-10-15,cloudy,neutral,WMT,ORB Stocks in Play,buy_stop,121.39,120.51,,0.72,3.206,"Stock in play: 3.2x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
-2026-10-16,cloudy,neutral,SCHW,ORB Stocks in Play,buy_stop,94.62,93.81,,0.86,2.081,"Stock in play: 2.1x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
+2026-10-15,cloudy,neutral,NXPI,ORB Stocks in Play,buy_stop,228.74,223.73,,2.19,3.114,"Stock in play: 3.1x normal volume, green opening range - buy the breakout",1,eod,228.74,231.24,15:55,0.453,0.992,1.0
+2026-10-16,cloudy,neutral,SCHW,ORB Stocks in Play,buy_stop,94.62,93.81,,0.86,2.08,"Stock in play: 2.1x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
+2026-10-16,cloudy,neutral,HON,ORB Stocks in Play,buy_stop,213.51,212.08,,0.67,2.018,"Stock in play: 2.0x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
 2026-10-20,sunny,neutral,GM,ORB Stocks in Play,buy_stop,78.81,77.67,,1.45,5.712,"Stock in play: 5.7x normal volume, green opening range - buy the breakout",1,stop,78.81,77.67,11:30,-1.069,-1.545,1.0
-2026-10-20,sunny,neutral,HAL,ORB Stocks in Play,buy_stop,33.84,33.35,,1.45,5.185,"Stock in play: 5.2x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
+2026-10-20,sunny,neutral,NOC,ORB Stocks in Play,buy_stop,548.0,535.82,,2.22,5.249,"Stock in play: 5.2x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
 2026-10-21,cloudy,neutral,NFLX,ORB Stocks in Play,buy_stop,67.13,65.61,,2.26,4.21,"Stock in play: 4.2x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
 2026-10-21,cloudy,neutral,UAL,ORB Stocks in Play,buy_stop,101.86,99.06,,2.75,2.459,"Stock in play: 2.5x normal volume, green opening range - buy the breakout",1,eod,101.86,101.68,15:55,-0.099,-0.272,1.0
 2026-10-26,cloudy,neutral,MELI,ORB Stocks in Play,buy_stop,1642.01,1606.38,,2.17,16.233,"Stock in play: 16.2x normal volume, green opening range - buy the breakout",1,eod,1642.01,1668.72,15:55,0.703,1.525,1.0
@@ -176,7 +168,7 @@ date,weather,breadth,ticker,setup,order_type,entry,stop,target,risk_pct,score,re
 2026-10-27,cloudy,neutral,SOFI,ORB Stocks in Play,buy_stop,16.29,15.98,,1.9,5.459,"Stock in play: 5.5x normal volume, green opening range - buy the breakout",1,eod,16.36,16.4,15:55,0.06,0.114,1.0
 2026-10-27,cloudy,neutral,BA,ORB Stocks in Play,buy_stop,187.87,185.31,,1.36,4.184,"Stock in play: 4.2x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
 2026-10-28,sunny,neutral,ENPH,ORB Stocks in Play,buy_stop,25.96,24.89,,4.12,13.187,"Stock in play: 13.2x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
-2026-10-28,sunny,neutral,HOOD,ORB Stocks in Play,buy_stop,92.26,90.7,,1.69,3.225,"Stock in play: 3.2x normal volume, green opening range - buy the breakout",1,stop,92.26,90.7,11:55,-1.059,-1.789,1.0
+2026-10-28,sunny,neutral,HOOD,ORB Stocks in Play,buy_stop,92.26,90.7,,1.69,3.226,"Stock in play: 3.2x normal volume, green opening range - buy the breakout",1,stop,92.26,90.7,11:55,-1.059,-1.789,1.0
 2026-10-29,cloudy,neutral,NCLH,ORB Stocks in Play,buy_stop,18.1,17.74,,1.99,5.975,"Stock in play: 6.0x normal volume, green opening range - buy the breakout",1,eod,18.1,18.2,15:55,0.241,0.48,1.0
 2026-10-29,cloudy,neutral,DASH,ORB Stocks in Play,buy_stop,180.68,176.45,,2.34,5.101,"Stock in play: 5.1x normal volume, green opening range - buy the breakout",1,stop,180.8,176.45,12:00,-1.071,-2.504,1.0
 2026-11-02,cloudy,healthy,REGN,ORB Stocks in Play,buy_stop,972.07,949.53,,2.32,2.612,"Stock in play: 2.6x normal volume, green opening range - buy the breakout",1,eod,972.07,961.43,15:55,-0.515,-1.193,1.0
@@ -186,7 +178,7 @@ date,weather,breadth,ticker,setup,order_type,entry,stop,target,risk_pct,score,re
 2026-11-04,cloudy,healthy,RIOT,ORB Stocks in Play,buy_stop,16.19,15.62,,3.52,9.851,"Stock in play: 9.9x normal volume, green opening range - buy the breakout",1,stop,16.19,15.62,13:55,-1.028,-3.617,1.0
 2026-11-04,cloudy,healthy,XYZ,ORB Stocks in Play,buy_stop,88.19,85.72,,2.8,8.435,"Stock in play: 8.4x normal volume, green opening range - buy the breakout",1,eod,88.19,87.57,15:55,-0.287,-0.802,1.0
 2026-11-06,cloudy,healthy,AFRM,ORB Stocks in Play,buy_stop,71.79,68.9,,4.03,5.359,"Stock in play: 5.4x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
-2026-11-06,cloudy,healthy,OKLO,ORB Stocks in Play,buy_stop,22.51,21.68,,3.69,3.152,"Stock in play: 3.2x normal volume, green opening range - buy the breakout",1,eod,22.57,23.56,15:55,1.165,4.282,1.0
+2026-11-06,cloudy,healthy,OKLO,ORB Stocks in Play,buy_stop,22.51,21.68,,3.69,3.152,"Stock in play: 3.2x normal volume, green opening range - buy the breakout",1,eod,22.51,23.56,15:55,1.237,4.56,1.0
 2026-11-10,cloudy,healthy,TTD,ORB Stocks in Play,buy_stop,15.17,14.73,,2.9,6.445,"Stock in play: 6.4x normal volume, green opening range - buy the breakout",1,eod,15.17,15.43,15:55,0.545,1.579,1.0
 2026-11-10,cloudy,healthy,SE,ORB Stocks in Play,buy_stop,84.75,81.24,,4.14,3.62,"Stock in play: 3.6x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
 2026-11-11,cloudy,healthy,OXY,ORB Stocks in Play,buy_stop,57.52,57.09,,0.75,4.198,"Stock in play: 4.2x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
@@ -194,7 +186,6 @@ date,weather,breadth,ticker,setup,order_type,entry,stop,target,risk_pct,score,re
 2026-11-13,cloudy,healthy,GME,ORB Stocks in Play,buy_stop,26.48,26.07,,1.55,3.964,"Stock in play: 4.0x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
 2026-11-17,cloudy,healthy,DIS,ORB Stocks in Play,buy_stop,122.73,120.49,,1.83,4.139,"Stock in play: 4.1x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
 2026-11-17,cloudy,healthy,JD,ORB Stocks in Play,buy_stop,26.42,26.03,,1.48,2.343,"Stock in play: 2.3x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
-2026-11-18,cloudy,healthy,BBY,ORB Stocks in Play,buy_stop,99.28,97.97,,1.32,3.113,"Stock in play: 3.1x normal volume, green opening range - buy the breakout",1,eod,99.56,100.32,15:55,0.504,0.663,1.0
 2026-11-19,cloudy,healthy,PDD,ORB Stocks in Play,buy_stop,87.39,84.7,,3.08,6.554,"Stock in play: 6.6x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
 2026-11-19,cloudy,healthy,PANW,ORB Stocks in Play,buy_stop,370.01,362.1,,2.14,4.1,"Stock in play: 4.1x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
 2026-11-20,cloudy,neutral,KR,ORB Stocks in Play,buy_stop,69.59,69.15,,0.63,2.653,"Stock in play: 2.7x normal volume, green opening range - buy the breakout",1,stop,69.59,69.15,12:40,-1.158,-0.732,1.0
@@ -206,20 +197,26 @@ date,weather,breadth,ticker,setup,order_type,entry,stop,target,risk_pct,score,re
 2026-12-01,cloudy,neutral,AAL,ORB Stocks in Play,buy_stop,12.71,12.53,,1.42,2.138,"Stock in play: 2.1x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
 2026-12-02,cloudy,neutral,REGN,ORB Stocks in Play,buy_stop,1013.55,1000.27,,1.31,2.755,"Stock in play: 2.8x normal volume, green opening range - buy the breakout",1,stop,1013.55,1000.27,13:40,-1.076,-1.409,1.0
 2026-12-02,cloudy,neutral,NCLH,ORB Stocks in Play,buy_stop,19.59,19.17,,2.14,2.391,"Stock in play: 2.4x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
-2026-12-03,cloudy,neutral,CRM,ORB Stocks in Play,buy_stop,174.43,171.15,,1.88,6.032,"Stock in play: 6.0x normal volume, green opening range - buy the breakout",1,eod,174.43,182.91,15:55,2.531,4.757,1.0
-2026-12-03,cloudy,neutral,IBM,ORB Stocks in Play,buy_stop,269.56,265.35,,1.56,5.46,"Stock in play: 5.5x normal volume, green opening range - buy the breakout",1,eod,269.65,274.82,15:55,1.163,1.815,1.0
+2026-12-03,cloudy,neutral,CRM,ORB Stocks in Play,buy_stop,174.43,171.15,,1.88,6.032,"Stock in play: 6.0x normal volume, green opening range - buy the breakout",1,eod,174.43,183.0,15:55,2.558,4.808,1.0
+2026-12-03,cloudy,neutral,IBM,ORB Stocks in Play,buy_stop,269.56,265.35,,1.56,5.813,"Stock in play: 5.8x normal volume, green opening range - buy the breakout",1,eod,269.65,274.8,15:55,1.159,1.808,1.0
 2026-12-07,cloudy,healthy,SHOP,ORB Stocks in Play,buy_stop,156.25,152.36,,2.49,2.689,"Stock in play: 2.7x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
 2026-12-07,cloudy,healthy,IONQ,ORB Stocks in Play,buy_stop,32.89,31.93,,2.92,2.118,"Stock in play: 2.1x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
 2026-12-08,cloudy,healthy,SCHW,ORB Stocks in Play,buy_stop,92.77,90.89,,2.03,2.999,"Stock in play: 3.0x normal volume, green opening range - buy the breakout",1,eod,92.77,94.16,15:55,0.69,1.397,1.0
 2026-12-08,cloudy,healthy,DDOG,ORB Stocks in Play,buy_stop,193.84,184.63,,4.75,2.074,"Stock in play: 2.1x normal volume, green opening range - buy the breakout",1,eod,193.84,188.77,15:55,-0.571,-2.713,1.0
-2026-12-09,cloudy,healthy,CHWY,ORB Stocks in Play,buy_stop,26.41,25.4,,3.82,12.784,"Stock in play: 12.8x normal volume, green opening range - buy the breakout",1,eod,26.41,26.39,15:55,-0.046,-0.176,1.0
+2026-12-09,cloudy,healthy,CHWY,ORB Stocks in Play,buy_stop,26.41,25.4,,3.82,12.295,"Stock in play: 12.3x normal volume, green opening range - buy the breakout",1,eod,26.41,26.39,15:55,-0.046,-0.176,1.0
 2026-12-09,cloudy,healthy,LULU,ORB Stocks in Play,buy_stop,98.01,94.72,,3.36,9.472,"Stock in play: 9.5x normal volume, green opening range - buy the breakout",1,eod,98.01,99.68,15:55,0.478,1.602,1.0
 2026-12-11,cloudy,neutral,BIDU,ORB Stocks in Play,buy_stop,65.92,64.91,,1.53,2.447,"Stock in play: 2.4x normal volume, green opening range - buy the breakout",1,eod,65.92,65.92,15:55,-0.065,-0.1,1.0
-2026-10-02,sunny,weak,NKE,Oversold Bounce,buy_stop,33.36,31.96,35.46,4.2,31.597,"RSI 26 (oversold), down 5.3% - only buy if it bounces back above the morning high",1,eod,33.36,33.88,15:55,0.351,1.472,1.0
-2026-10-05,sunny,weak,NKE,Oversold Bounce,buy_stop,34.13,32.75,36.2,4.04,15.368,"RSI 25 (oversold), down 2.8% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
-2026-10-05,sunny,weak,BMY,Oversold Bounce,buy_stop,60.16,58.63,62.45,2.54,3.469,"RSI 30 (oversold), down 4.0% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
-2026-10-07,cloudy,weak,GS,Oversold Bounce,buy_stop,883.8,868.51,906.73,1.73,6.914,"RSI 27 (oversold), down 3.0% - only buy if it bounces back above the morning high",1,eod,883.8,887.19,15:55,0.164,0.283,1.0
-2026-10-07,cloudy,weak,MS,Oversold Bounce,buy_stop,188.2,185.21,192.68,1.59,4.449,"RSI 28 (oversold), down 2.2% - only buy if it bounces back above the morning high",1,eod,188.2,189.64,15:55,0.418,0.664,1.0
+2026-12-11,cloudy,neutral,DELL,ORB Stocks in Play,buy_stop,311.76,303.38,,2.69,2.129,"Stock in play: 2.1x normal volume, green opening range - buy the breakout",1,stop,311.76,303.38,13:30,-1.037,-2.785,1.0
+2026-12-14,cloudy,neutral,SHOP,ORB Stocks in Play,buy_stop,167.44,163.81,,2.17,2.499,"Stock in play: 2.5x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
+2026-12-14,cloudy,neutral,SBUX,ORB Stocks in Play,buy_stop,104.05,103.43,,0.6,2.429,"Stock in play: 2.4x normal volume, green opening range - buy the breakout",1,eod,104.05,104.42,15:55,0.429,0.255,1.0
+2026-12-15,cloudy,neutral,ORCL,ORB Stocks in Play,buy_stop,109.43,107.01,,2.21,4.41,"Stock in play: 4.4x normal volume, green opening range - buy the breakout",1,eod,109.43,108.36,15:55,-0.487,-1.077,1.0
+2026-12-15,cloudy,neutral,RDDT,ORB Stocks in Play,buy_stop,93.11,90.77,,2.51,2.289,"Stock in play: 2.3x normal volume, green opening range - buy the breakout",1,eod,93.11,96.06,15:55,1.22,3.065,1.0
+2026-12-16,cloudy,neutral,GM,ORB Stocks in Play,buy_stop,83.03,81.67,,1.64,2.407,"Stock in play: 2.4x normal volume, green opening range - buy the breakout",1,eod,83.03,82.51,15:55,-0.443,-0.726,1.0
+2026-12-16,cloudy,neutral,MELI,ORB Stocks in Play,buy_stop,1421.48,1390.73,,2.16,2.38,"Stock in play: 2.4x normal volume, green opening range - buy the breakout",1,eod,1421.48,1417.62,15:55,-0.172,-0.371,1.0
+2026-12-17,cloudy,neutral,ARM,ORB Stocks in Play,buy_stop,191.11,186.16,,2.59,2.323,"Stock in play: 2.3x normal volume, green opening range - buy the breakout",1,eod,191.11,192.63,15:55,0.268,0.695,1.0
+2026-12-17,cloudy,neutral,CLSK,ORB Stocks in Play,buy_stop,5.24,5.0,,4.58,2.092,"Stock in play: 2.1x normal volume, green opening range - buy the breakout",1,no_fill,,,,0.0,0.0,
+2026-12-18,sunny,neutral,CCL,ORB Stocks in Play,buy_stop,31.23,30.59,,2.05,5.258,"Stock in play: 5.3x normal volume, green opening range - buy the breakout",1,eod,31.24,31.25,15:55,-0.041,-0.084,1.0
+2026-12-18,sunny,neutral,RDDT,ORB Stocks in Play,buy_stop,108.81,104.88,,3.61,3.125,"Stock in play: 3.1x normal volume, green opening range - buy the breakout",1,eod,108.81,107.87,15:55,-0.267,-0.963,1.0
 2026-10-09,sunny,weak,SBUX,Oversold Bounce,buy_stop,93.5,91.15,97.02,2.51,1.682,"RSI 30 (oversold), down 2.2% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
 2026-10-12,cloudy,weak,ALB,Oversold Bounce,buy_stop,99.43,96.62,103.65,2.83,9.138,"RSI 28 (oversold), down 4.0% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
 2026-10-12,cloudy,weak,SOUN,Oversold Bounce,buy_stop,5.36,5.13,5.71,4.29,6.519,"RSI 26 (oversold), down 4.1% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
@@ -229,45 +226,45 @@ date,weather,breadth,ticker,setup,order_type,entry,stop,target,risk_pct,score,re
 2026-10-14,cloudy,weak,MS,Oversold Bounce,buy_stop,183.91,176.42,195.15,4.07,19.399,"RSI 25 (oversold), down 2.9% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
 2026-10-15,cloudy,neutral,QBTS,Oversold Bounce,buy_stop,11.83,11.34,12.57,4.14,17.319,"RSI 22 (oversold), down 2.0% - only buy if it bounces back above the morning high",1,target,11.88,12.57,14:05,1.383,5.702,1.0
 2026-10-15,cloudy,neutral,MS,Oversold Bounce,buy_stop,182.58,177.04,190.89,3.03,11.856,"RSI 22 (oversold), down 2.0% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
-2026-10-16,cloudy,neutral,IREN,Oversold Bounce,buy_stop,29.28,28.31,30.74,3.31,6.488,"RSI 24 (oversold), down 5.0% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
+2026-10-16,cloudy,neutral,IREN,Oversold Bounce,buy_stop,29.28,28.31,30.74,3.31,6.466,"RSI 24 (oversold), down 5.0% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
 2026-10-16,cloudy,neutral,CLSK,Oversold Bounce,buy_stop,9.16,8.8,9.7,3.93,5.483,"RSI 26 (oversold), down 3.4% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
-2026-10-19,cloudy,neutral,SCHW,Oversold Bounce,buy_stop,92.2,89.97,95.55,2.42,6.528,"RSI 25 (oversold), down 2.1% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
+2026-10-19,cloudy,neutral,SCHW,Oversold Bounce,buy_stop,92.2,89.97,95.55,2.42,6.529,"RSI 25 (oversold), down 2.1% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
 2026-10-19,cloudy,neutral,SE,Oversold Bounce,buy_stop,93.1,87.99,100.76,5.49,4.728,"RSI 29 (oversold), down 5.5% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
 2026-10-20,sunny,neutral,SE,Oversold Bounce,buy_stop,86.44,81.76,93.46,5.41,36.59,"RSI 24 (oversold), down 6.0% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
 2026-10-21,cloudy,neutral,SE,Oversold Bounce,buy_stop,80.19,78.11,83.31,2.59,23.112,"RSI 20 (oversold), down 2.7% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
 2026-10-21,cloudy,neutral,CMG,Oversold Bounce,buy_stop,29.11,28.12,30.59,3.4,5.813,"RSI 27 (oversold), down 5.0% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
 2026-10-22,stormy,neutral,LRCX,Oversold Bounce,buy_stop,241.68,232.19,255.92,3.93,18.92,"RSI 26 (oversold), down 9.0% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
-2026-10-22,stormy,neutral,SE,Oversold Bounce,buy_stop,76.95,75.39,79.29,2.03,15.35,"RSI 19 (oversold), down 2.6% - only buy if it bounces back above the morning high",1,eod,76.95,75.68,15:55,-0.86,-1.742,1.0
+2026-10-22,stormy,neutral,SE,Oversold Bounce,buy_stop,76.95,75.39,79.29,2.03,15.35,"RSI 19 (oversold), down 2.6% - only buy if it bounces back above the morning high",1,eod,76.95,75.69,15:55,-0.857,-1.736,1.0
 2026-10-23,cloudy,neutral,RIVN,Oversold Bounce,buy_stop,11.94,11.59,12.46,2.93,14.951,"RSI 21 (oversold), down 2.2% - only buy if it bounces back above the morning high",1,eod,11.94,11.84,15:55,-0.334,-0.978,1.0
-2026-10-23,cloudy,neutral,MGM,Oversold Bounce,buy_stop,29.51,28.22,31.45,4.37,7.68,"RSI 26 (oversold), down 3.3% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
+2026-10-23,cloudy,neutral,GE,Oversold Bounce,buy_stop,286.18,278.36,297.91,2.73,6.657,"RSI 26 (oversold), down 2.8% - only buy if it bounces back above the morning high",1,eod,286.18,285.62,15:55,-0.108,-0.295,1.0
 2026-10-26,cloudy,neutral,MELI,Oversold Bounce,buy_stop,1642.01,1570.75,1748.9,4.34,23.444,"RSI 30 (oversold), down 10.5% - only buy if it bounces back above the morning high",1,eod,1642.01,1668.72,15:55,0.352,1.525,1.0
 2026-10-26,cloudy,neutral,RIOT,Oversold Bounce,buy_stop,12.3,11.78,13.08,4.23,9.696,"RSI 24 (oversold), down 2.4% - only buy if it bounces back above the morning high",1,eod,12.3,12.61,15:55,0.572,2.418,1.0
 2026-10-28,sunny,neutral,RIVN,Oversold Bounce,buy_stop,11.79,11.43,12.33,3.05,7.933,"RSI 25 (oversold), down 2.8% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
-2026-10-29,cloudy,neutral,GOOGL,Oversold Bounce,buy_stop,288.21,280.35,300.0,2.73,64.132,"RSI 23 (oversold), down 12.1% - only buy if it bounces back above the morning high",1,eod,288.21,283.75,15:55,-0.604,-1.646,1.0
+2026-10-29,cloudy,neutral,GOOGL,Oversold Bounce,buy_stop,288.21,280.35,300.0,2.73,67.996,"RSI 23 (oversold), down 12.1% - only buy if it bounces back above the morning high",1,eod,288.21,283.75,15:55,-0.604,-1.646,1.0
 2026-10-30,stormy,healthy,CAT,Oversold Bounce,buy_stop,637.25,621.84,660.37,2.42,11.434,"RSI 25 (oversold), down 2.3% - only buy if it bounces back above the morning high",1,stop,637.25,621.84,14:20,-1.041,-2.516,1.0
 2026-10-30,stormy,healthy,APP,Oversold Bounce,buy_stop,242.46,234.17,254.9,3.42,11.079,"RSI 27 (oversold), down 7.4% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
 2026-11-03,cloudy,healthy,KGC,Oversold Bounce,buy_stop,20.58,20.1,21.3,2.33,0.955,"RSI 30 (oversold), down 2.1% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
 2026-11-04,cloudy,healthy,CAT,Oversold Bounce,buy_stop,609.46,587.89,641.82,3.54,17.401,"RSI 22 (oversold), down 5.7% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
-2026-11-04,cloudy,healthy,INTC,Oversold Bounce,buy_stop,60.21,58.29,63.09,3.19,9.299,"RSI 23 (oversold), down 2.7% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
+2026-11-04,cloudy,healthy,INTC,Oversold Bounce,buy_stop,60.21,58.29,63.09,3.19,9.811,"RSI 23 (oversold), down 2.7% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
 2026-11-05,stormy,healthy,ARM,Oversold Bounce,buy_stop,175.84,166.42,189.97,5.36,16.833,"RSI 28 (oversold), down 12.1% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
 2026-11-05,stormy,healthy,CAT,Oversold Bounce,buy_stop,585.7,559.62,624.82,4.45,16.243,"RSI 20 (oversold), down 4.8% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
-2026-11-10,cloudy,healthy,NVDA,Oversold Bounce,buy_stop,174.66,170.11,181.48,2.61,15.35,"RSI 25 (oversold), down 4.1% - only buy if it bounces back above the morning high",1,stop,174.66,170.11,13:00,-1.038,-2.702,1.0
-2026-11-16,stormy,healthy,NVDA,Oversold Bounce,buy_stop,163.01,158.1,170.38,3.01,6.626,"RSI 24 (oversold), down 2.0% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
+2026-11-10,cloudy,healthy,NVDA,Oversold Bounce,buy_stop,174.66,170.11,181.48,2.61,14.768,"RSI 25 (oversold), down 4.1% - only buy if it bounces back above the morning high",1,stop,174.66,170.11,13:00,-1.038,-2.702,1.0
+2026-11-16,stormy,healthy,NVDA,Oversold Bounce,buy_stop,163.01,158.1,170.38,3.01,6.514,"RSI 24 (oversold), down 2.0% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
 2026-11-16,stormy,healthy,COIN,Oversold Bounce,buy_stop,122.99,117.31,131.51,4.62,3.618,"RSI 29 (oversold), down 7.5% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
 2026-11-17,cloudy,healthy,BABA,Oversold Bounce,buy_stop,88.51,87.31,90.31,1.36,4.393,"RSI 27 (oversold), down 3.3% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
 2026-11-17,cloudy,healthy,DDOG,Oversold Bounce,buy_stop,173.51,163.7,188.22,5.65,3.609,"RSI 26 (oversold), down 5.0% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
-2026-11-18,cloudy,healthy,CRM,Oversold Bounce,buy_stop,193.51,186.83,203.53,3.45,17.474,"RSI 24 (oversold), down 2.8% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
+2026-11-18,cloudy,healthy,CRM,Oversold Bounce,buy_stop,193.51,186.83,203.53,3.45,17.475,"RSI 24 (oversold), down 2.8% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
 2026-11-18,cloudy,healthy,FCX,Oversold Bounce,buy_stop,52.64,50.45,55.92,4.16,13.638,"RSI 26 (oversold), down 7.5% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
 2026-11-19,cloudy,healthy,UNH,Oversold Bounce,buy_stop,353.86,335.2,381.85,5.27,16.377,"RSI 25 (oversold), down 4.2% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
 2026-11-19,cloudy,healthy,MELI,Oversold Bounce,buy_stop,1434.74,1390.6,1500.95,3.08,2.872,"RSI 28 (oversold), down 2.1% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
-2026-11-20,cloudy,neutral,BIDU,Oversold Bounce,buy_stop,65.45,63.78,67.96,2.55,23.739,"RSI 21 (oversold), down 2.9% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
+2026-11-20,cloudy,neutral,BIDU,Oversold Bounce,buy_stop,65.45,63.78,67.96,2.55,23.74,"RSI 21 (oversold), down 2.9% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
 2026-11-20,cloudy,neutral,FCX,Oversold Bounce,buy_stop,48.41,46.91,50.66,3.1,19.613,"RSI 22 (oversold), down 4.0% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
 2026-11-24,stormy,neutral,MSTR,Oversold Bounce,buy_stop,82.93,78.89,88.99,4.87,4.623,"RSI 25 (oversold), down 5.7% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
-2026-11-24,stormy,neutral,COIN,Oversold Bounce,buy_stop,107.5,103.45,113.57,3.77,2.384,"RSI 28 (oversold), down 4.8% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
+2026-11-24,stormy,neutral,COIN,Oversold Bounce,buy_stop,107.34,103.45,113.18,3.62,2.384,"RSI 28 (oversold), down 4.8% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
 2026-11-25,stormy,neutral,SNDK,Oversold Bounce,buy_stop,72.53,68.2,79.03,5.97,12.488,"RSI 26 (oversold), down 12.1% - only buy if it bounces back above the morning high",1,eod,72.53,73.51,15:55,0.209,1.25,1.0
 2026-11-25,stormy,neutral,COIN,Oversold Bounce,buy_stop,98.66,94.86,104.36,3.85,7.509,"RSI 25 (oversold), down 6.2% - only buy if it bounces back above the morning high",1,eod,98.66,103.71,15:55,1.302,5.014,1.0
 2026-11-30,cloudy,neutral,MSTR,Oversold Bounce,buy_stop,82.19,77.31,89.51,5.94,6.288,"RSI 28 (oversold), down 3.4% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
-2026-12-03,cloudy,neutral,CRM,Oversold Bounce,buy_stop,174.43,167.87,184.27,3.76,25.465,"RSI 27 (oversold), down 10.0% - only buy if it bounces back above the morning high",1,eod,174.43,182.91,15:55,1.265,4.757,1.0
+2026-12-03,cloudy,neutral,CRM,Oversold Bounce,buy_stop,174.43,167.87,184.27,3.76,25.465,"RSI 27 (oversold), down 10.0% - only buy if it bounces back above the morning high",1,eod,174.43,183.0,15:55,1.279,4.808,1.0
 2026-12-03,cloudy,neutral,MSTR,Oversold Bounce,buy_stop,73.87,70.19,79.39,4.98,15.792,"RSI 28 (oversold), down 13.8% - only buy if it bounces back above the morning high",1,stop,73.87,70.19,13:15,-1.02,-5.077,1.0
 2026-12-04,stormy,healthy,MSFT,Oversold Bounce,buy_stop,459.17,451.36,470.88,1.7,3.921,"RSI 28 (oversold), down 3.1% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
 2026-12-04,stormy,healthy,COIN,Oversold Bounce,buy_stop,98.09,92.39,106.64,5.81,3.451,"RSI 28 (oversold), down 4.9% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
@@ -279,49 +276,55 @@ date,weather,breadth,ticker,setup,order_type,entry,stop,target,risk_pct,score,re
 2026-12-10,stormy,healthy,PATH,Oversold Bounce,buy_stop,9.88,9.47,10.5,4.15,5.061,"RSI 26 (oversold), down 3.1% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
 2026-12-11,cloudy,neutral,OXY,Oversold Bounce,buy_stop,50.59,49.78,51.81,1.6,10.004,"RSI 25 (oversold), down 5.2% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
 2026-12-11,cloudy,neutral,HAL,Oversold Bounce,buy_stop,29.14,28.42,30.22,2.47,5.44,"RSI 29 (oversold), down 5.6% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
+2026-12-15,cloudy,neutral,UBER,Oversold Bounce,buy_stop,60.76,58.51,64.13,3.7,6.187,"RSI 24 (oversold), down 2.8% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
+2026-12-15,cloudy,neutral,MSTR,Oversold Bounce,buy_stop,58.86,56.58,62.28,3.87,3.812,"RSI 26 (oversold), down 3.0% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
+2026-12-16,cloudy,neutral,CRM,Oversold Bounce,buy_stop,159.95,154.17,168.62,3.61,15.968,"RSI 20 (oversold), down 4.2% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
+2026-12-16,cloudy,neutral,PFE,Oversold Bounce,buy_stop,26.21,25.64,27.07,2.17,8.75,"RSI 27 (oversold), down 2.8% - only buy if it bounces back above the morning high",1,no_fill,,,,0.0,0.0,
+2026-12-18,sunny,neutral,MSTR,Oversold Bounce,buy_stop,57.71,55.37,61.22,4.05,0.807,"RSI 30 (oversold), down 2.9% - only buy if it bounces back above the morning high",1,eod,57.71,59.12,15:55,0.578,2.341,1.0
 2026-10-12,cloudy,weak,SNAP,Relative Strength,buy_stop,6.51,6.38,6.77,2.0,6.797,"Up 4.0% while the market is -0.1%, on 1.7x volume - buy if it makes a new high",2,target,6.51,6.77,10:15,1.949,3.89,2.0
 2026-10-13,cloudy,weak,META,Relative Strength,buy_stop,771.28,757.53,798.78,1.78,8.485,"Up 3.6% while the market is -0.1%, on 2.3x volume - buy if it makes a new high",2,no_fill,,,,0.0,0.0,
 2026-10-13,cloudy,weak,PDD,Relative Strength,buy_stop,83.41,82.31,85.61,1.32,5.766,"Up 2.9% while the market is -0.1%, on 1.9x volume - buy if it makes a new high",2,stop,83.41,82.31,12:30,-1.075,-1.417,1.0
-2026-10-14,cloudy,weak,ALB,Relative Strength,buy_stop,100.77,99.43,103.45,1.33,7.83,"Up 2.6% while the market is -0.7%, on 2.4x volume - buy if it makes a new high",2,no_fill,,,,0.0,0.0,
-2026-10-14,cloudy,weak,LLY,Relative Strength,buy_stop,1214.9,1203.83,1237.04,0.91,7.127,"Up 3.8% while the market is -0.7%, on 1.6x volume - buy if it makes a new high",2,target,1214.9,1237.04,09:30,1.889,1.721,2.0
-2026-10-15,cloudy,neutral,TTD,Relative Strength,buy_stop,13.04,12.74,13.64,2.3,14.506,"Up 6.1% while the market is -0.3%, on 2.3x volume - buy if it makes a new high",2,stop,13.04,12.74,12:45,-1.043,-2.398,2.0
-2026-10-15,cloudy,neutral,WMT,Relative Strength,buy_stop,121.39,120.47,123.23,0.76,12.975,"Up 3.8% while the market is -0.3%, on 3.2x volume - buy if it makes a new high",2,no_fill,,,,0.0,0.0,
+2026-10-14,cloudy,weak,PFE,Relative Strength,buy_stop,29.28,29.07,29.7,0.72,9.921,"Up 2.7% while the market is -0.7%, on 3.0x volume - buy if it makes a new high",2,target,29.28,29.7,09:30,1.86,1.333,2.0
+2026-10-14,cloudy,weak,ALB,Relative Strength,buy_stop,100.77,99.44,103.43,1.32,7.829,"Up 2.6% while the market is -0.7%, on 2.4x volume - buy if it makes a new high",2,no_fill,,,,0.0,0.0,
+2026-10-15,cloudy,neutral,TTD,Relative Strength,buy_stop,13.04,12.74,13.64,2.3,14.505,"Up 6.1% while the market is -0.3%, on 2.3x volume - buy if it makes a new high",2,stop,13.04,12.74,12:45,-1.043,-2.398,2.0
+2026-10-15,cloudy,neutral,WMT,Relative Strength,buy_stop,121.39,120.47,123.23,0.76,12.004,"Up 3.8% while the market is -0.3%, on 3.0x volume - buy if it makes a new high",2,no_fill,,,,0.0,0.0,
 2026-10-16,cloudy,neutral,AA,Relative Strength,buy_stop,43.72,42.87,45.42,1.94,46.916,"Up 7.8% while the market is -0.1%, on 5.9x volume - buy if it makes a new high",2,stop,43.72,42.87,11:55,-1.051,-2.042,1.0
 2026-10-16,cloudy,neutral,NEM,Relative Strength,buy_stop,119.79,117.54,124.29,1.88,6.814,"Up 3.2% while the market is -0.1%, on 2.1x volume - buy if it makes a new high",2,stop,119.79,117.54,11:55,-1.053,-1.976,1.0
 2026-10-21,cloudy,neutral,UAL,Relative Strength,buy_stop,102.04,99.8,106.52,2.2,8.103,"Up 3.3% while the market is +0.0%, on 2.5x volume - buy if it makes a new high",2,stop,102.04,98.0,09:30,-1.848,-4.055,2.0
 2026-10-22,stormy,neutral,PDD,Relative Strength,buy_stop,79.92,78.73,82.3,1.49,4.188,"Up 1.4% while the market is -1.3%, on 1.6x volume - buy if it makes a new high",2,no_fill,,,,0.0,0.0,
-2026-10-23,cloudy,neutral,DVN,Relative Strength,buy_stop,50.91,50.26,52.21,1.28,8.887,"Up 3.5% while the market is -0.6%, on 2.2x volume - buy if it makes a new high",2,eod,50.91,51.63,15:55,1.029,1.313,2.0
+2026-10-23,cloudy,neutral,DVN,Relative Strength,buy_stop,50.91,50.26,52.21,1.28,9.576,"Up 3.5% while the market is -0.6%, on 2.4x volume - buy if it makes a new high",2,eod,50.91,51.63,15:55,1.029,1.313,2.0
 2026-10-23,cloudy,neutral,COP,Relative Strength,buy_stop,151.25,149.64,154.47,1.06,8.748,"Up 3.8% while the market is -0.6%, on 2.0x volume - buy if it makes a new high",2,stop,151.25,149.24,09:30,-1.342,-1.428,2.0
 2026-10-27,cloudy,neutral,SOFI,Relative Strength,buy_stop,16.36,15.99,17.1,2.26,67.244,"Up 12.5% while the market is +0.2%, on 5.5x volume - buy if it makes a new high",2,target,16.36,17.1,09:35,1.955,4.419,2.0
 2026-10-27,cloudy,neutral,STX,Relative Strength,buy_stop,682.96,669.53,709.82,1.97,15.377,"Up 6.0% while the market is +0.2%, on 2.7x volume - buy if it makes a new high",2,stop,684.4,669.53,14:20,-1.158,-2.27,1.0
 2026-10-29,cloudy,neutral,DASH,Relative Strength,buy_stop,180.68,177.8,186.44,1.59,33.929,"Up 6.3% while the market is -0.4%, on 5.1x volume - buy if it makes a new high",2,stop,180.8,177.8,11:55,-1.104,-1.758,1.0
-2026-10-29,cloudy,neutral,MGM,Relative Strength,buy_stop,28.3,27.75,29.4,1.94,12.942,"Up 2.8% while the market is -0.4%, on 4.0x volume - buy if it makes a new high",2,target,28.3,29.4,11:15,1.948,3.783,2.0
+2026-10-29,cloudy,neutral,MGM,Relative Strength,buy_stop,28.3,27.75,29.4,1.94,12.736,"Up 2.8% while the market is -0.4%, on 4.0x volume - buy if it makes a new high",2,target,28.3,29.4,11:15,1.948,3.783,2.0
 2026-10-30,stormy,healthy,FDX,Relative Strength,buy_stop,318.16,315.36,323.76,0.88,8.856,"Up 2.5% while the market is -1.5%, on 2.3x volume - buy if it makes a new high",2,stop,318.16,315.36,15:25,-1.113,-0.979,1.0
-2026-10-30,stormy,healthy,DE,Relative Strength,buy_stop,675.89,668.72,690.23,1.06,5.657,"Up 2.0% while the market is -1.5%, on 1.6x volume - buy if it makes a new high",2,no_fill,,,,0.0,0.0,
+2026-10-30,stormy,healthy,DE,Relative Strength,buy_stop,675.89,668.71,690.25,1.06,5.657,"Up 2.0% while the market is -1.5%, on 1.6x volume - buy if it makes a new high",2,no_fill,,,,0.0,0.0,
 2026-11-05,stormy,healthy,COST,Relative Strength,buy_stop,1081.21,1072.29,1099.05,0.83,15.518,"Up 2.8% while the market is -2.5%, on 2.9x volume - buy if it makes a new high",2,stop,1081.21,1072.29,11:10,-1.121,-0.924,1.0
 2026-11-05,stormy,healthy,CVS,Relative Strength,buy_stop,83.4,82.27,85.66,1.35,13.274,"Up 3.5% while the market is -2.5%, on 2.2x volume - buy if it makes a new high",2,no_fill,,,,0.0,0.0,
 2026-11-10,cloudy,healthy,MARA,Relative Strength,buy_stop,7.59,7.2,8.37,5.14,30.861,"Up 13.1% while the market is -0.4%, on 2.3x volume - buy if it makes a new high",2,no_fill,,,,0.0,0.0,
-2026-11-13,cloudy,healthy,NU,Relative Strength,buy_stop,12.79,12.56,13.25,1.8,25.024,"Up 7.9% while the market is -0.9%, on 2.8x volume - buy if it makes a new high",2,target,12.79,13.25,12:05,1.943,3.493,1.0
+2026-11-13,cloudy,healthy,NU,Relative Strength,buy_stop,12.79,12.56,13.25,1.8,23.455,"Up 7.9% while the market is -0.9%, on 2.7x volume - buy if it makes a new high",2,target,12.79,13.25,12:05,1.943,3.493,1.0
 2026-11-13,cloudy,healthy,GME,Relative Strength,buy_stop,26.48,26.1,27.24,1.44,14.832,"Up 2.8% while the market is -0.9%, on 4.0x volume - buy if it makes a new high",2,no_fill,,,,0.0,0.0,
 2026-11-17,cloudy,healthy,SNAP,Relative Strength,buy_stop,5.52,5.38,5.8,2.54,14.647,"Up 7.4% while the market is -0.4%, on 1.9x volume - buy if it makes a new high",2,no_fill,,,,0.0,0.0,
 2026-11-17,cloudy,healthy,DIS,Relative Strength,buy_stop,122.73,121.33,125.53,1.14,12.142,"Up 2.5% while the market is -0.4%, on 4.1x volume - buy if it makes a new high",2,no_fill,,,,0.0,0.0,
-2026-11-18,cloudy,healthy,TGT,Relative Strength,buy_stop,169.89,166.89,175.89,1.77,31.424,"Up 5.8% while the market is -0.1%, on 5.3x volume - buy if it makes a new high",2,stop,169.89,166.89,15:30,-1.056,-1.864,1.0
+2026-11-18,cloudy,healthy,TGT,Relative Strength,buy_stop,169.89,166.89,175.89,1.77,34.85,"Up 5.8% while the market is -0.1%, on 5.9x volume - buy if it makes a new high",2,stop,169.89,166.89,15:30,-1.056,-1.864,1.0
 2026-11-20,cloudy,neutral,MRK,Relative Strength,buy_stop,137.18,135.49,140.56,1.23,8.845,"Up 2.6% while the market is -0.8%, on 2.6x volume - buy if it makes a new high",2,no_fill,,,,0.0,0.0,
 2026-11-20,cloudy,neutral,KR,Relative Strength,buy_stop,69.7,69.34,70.42,0.52,8.121,"Up 2.3% while the market is -0.8%, on 2.7x volume - buy if it makes a new high",2,stop,69.7,69.34,12:30,-1.193,-0.616,1.0
-2026-11-24,stormy,neutral,DLTR,Relative Strength,buy_stop,155.52,152.91,160.74,1.68,72.958,"Up 10.7% while the market is -1.0%, on 6.2x volume - buy if it makes a new high",2,stop,155.52,152.91,09:45,-1.059,-1.777,2.0
+2026-11-24,stormy,neutral,DLTR,Relative Strength,buy_stop,155.52,152.91,160.74,1.68,72.959,"Up 10.7% while the market is -1.0%, on 6.2x volume - buy if it makes a new high",2,stop,155.52,152.91,09:45,-1.059,-1.777,2.0
 2026-11-24,stormy,neutral,KR,Relative Strength,buy_stop,69.7,68.93,71.24,1.1,12.364,"Up 3.2% while the market is -1.0%, on 2.9x volume - buy if it makes a new high",2,target,69.7,71.24,09:30,1.908,2.107,2.0
 2026-11-25,stormy,neutral,DE,Relative Strength,buy_stop,631.9,619.44,656.82,1.97,20.486,"Up 2.2% while the market is -2.8%, on 4.1x volume - buy if it makes a new high",2,target,633.89,656.82,09:50,1.788,3.514,2.0
 2026-11-25,stormy,neutral,CHWY,Relative Strength,buy_stop,19.71,19.47,20.19,1.22,5.068,"Up 0.2% while the market is -2.8%, on 1.7x volume - buy if it makes a new high",2,target,19.71,20.19,11:55,1.917,2.333,1.0
 2026-12-02,cloudy,neutral,AMGN,Relative Strength,buy_stop,485.95,481.74,494.37,0.87,5.947,"Up 3.6% while the market is -0.2%, on 1.6x volume - buy if it makes a new high",2,no_fill,,,,0.0,0.0,
 2026-12-02,cloudy,neutral,WFC,Relative Strength,buy_stop,83.7,82.85,85.4,1.02,4.12,"Up 2.1% while the market is -0.2%, on 1.7x volume - buy if it makes a new high",2,no_fill,,,,0.0,0.0,
 2026-12-03,cloudy,neutral,IONQ,Relative Strength,buy_stop,33.86,32.29,37.0,4.64,78.379,"Up 17.1% while the market is -0.4%, on 4.5x volume - buy if it makes a new high",2,stop,33.86,32.29,15:00,-1.021,-4.732,2.0
-2026-12-03,cloudy,neutral,PANW,Relative Strength,buy_stop,468.34,459.43,486.16,1.9,43.574,"Up 15.5% while the market is -0.4%, on 2.8x volume - buy if it makes a new high",2,stop,470.49,459.43,12:15,-1.293,-2.448,2.0
+2026-12-03,cloudy,neutral,PANW,Relative Strength,buy_stop,468.34,459.43,486.16,1.9,43.573,"Up 15.5% while the market is -0.4%, on 2.8x volume - buy if it makes a new high",2,stop,470.89,459.43,12:15,-1.338,-2.531,2.0
+2026-12-04,stormy,healthy,COST,Relative Strength,buy_stop,1118.4,1111.73,1131.74,0.6,5.148,"Up 1.9% while the market is -1.2%, on 1.7x volume - buy if it makes a new high",2,no_fill,,,,0.0,0.0,
 2026-12-07,cloudy,healthy,JD,Relative Strength,buy_stop,26.34,26.13,26.76,0.8,7.644,"Up 4.0% while the market is -0.6%, on 1.7x volume - buy if it makes a new high",2,no_fill,,,,0.0,0.0,
 2026-12-07,cloudy,healthy,CSCO,Relative Strength,buy_stop,114.08,112.62,117.0,1.28,7.075,"Up 3.8% while the market is -0.6%, on 1.6x volume - buy if it makes a new high",2,no_fill,,,,0.0,0.0,
 2026-12-09,cloudy,healthy,NU,Relative Strength,buy_stop,12.98,12.83,13.28,1.16,18.662,"Up 7.4% while the market is +0.1%, on 2.6x volume - buy if it makes a new high",2,stop,12.98,12.83,14:05,-1.086,-1.254,1.0
 2026-12-09,cloudy,healthy,CMG,Relative Strength,buy_stop,40.1,39.73,40.84,0.92,13.151,"Up 4.9% while the market is +0.1%, on 2.7x volume - buy if it makes a new high",2,stop,40.1,39.73,09:40,-1.108,-1.022,2.0
-2026-10-02,sunny,weak,TSLA,NR7 Breakout,buy_stop,374.37,368.46,386.19,1.58,1.974,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $374.36",1,no_fill,,,,0.0,0.0,
-2026-10-06,sunny,weak,DELL,NR7 Breakout,buy_stop,587.2,573.17,615.26,2.39,1.928,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $587.19",1,no_fill,,,,0.0,0.0,
+2026-12-15,cloudy,neutral,NET,Relative Strength,buy_stop,336.28,324.49,359.86,3.51,22.109,"Up 7.7% while the market is -0.3%, on 2.8x volume - buy if it makes a new high",2,eod,336.28,348.97,15:55,1.047,3.67,2.0
+2026-12-15,cloudy,neutral,WDC,Relative Strength,buy_stop,329.77,324.12,341.07,1.71,8.426,"Up 4.1% while the market is -0.3%, on 1.9x volume - buy if it makes a new high",2,stop,329.77,324.12,11:35,-1.058,-1.812,1.0
 2026-10-09,sunny,weak,MRNA,NR7 Breakout,buy_stop,216.96,209.86,231.16,3.27,1.971,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $216.95",1,eod,216.96,224.98,15:55,1.098,3.593,1.0
 2026-10-09,sunny,weak,SNAP,NR7 Breakout,buy_stop,6.17,6.04,6.43,2.11,1.743,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $6.16",1,eod,6.17,6.24,15:55,0.452,0.952,1.0
 2026-10-13,cloudy,weak,PFE,NR7 Breakout,buy_stop,28.62,28.36,29.14,0.91,2.379,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $28.61",1,no_fill,,,,0.0,0.0,
@@ -332,17 +335,16 @@ date,weather,breadth,ticker,setup,order_type,entry,stop,target,risk_pct,score,re
 2026-10-21,cloudy,neutral,DDOG,NR7 Breakout,buy_stop,274.11,267.5,287.33,2.41,2.049,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $274.10",1,eod,274.11,272.98,15:55,-0.212,-0.512,1.0
 2026-10-26,cloudy,neutral,AMGN,NR7 Breakout,buy_stop,449.81,444.52,460.39,1.18,1.918,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $449.80",1,no_fill,,,,0.0,0.0,
 2026-10-26,cloudy,neutral,RCL,NR7 Breakout,buy_stop,286.7,281.8,296.5,1.71,1.691,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $286.69",1,no_fill,,,,0.0,0.0,
-2026-10-29,cloudy,neutral,AAPL,NR7 Breakout,buy_stop,351.44,348.36,357.6,0.88,1.684,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $351.43",1,no_fill,,,,0.0,0.0,
 2026-11-04,cloudy,healthy,UPS,NR7 Breakout,buy_stop,112.98,111.85,115.24,1.0,1.981,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $112.97",1,eod,113.44,114.31,15:55,0.669,0.666,1.0
 2026-11-04,cloudy,healthy,GME,NR7 Breakout,buy_stop,25.02,24.52,26.02,2.0,1.845,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $25.01",1,eod,25.02,25.13,15:55,0.17,0.339,1.0
 2026-11-09,cloudy,healthy,UAL,NR7 Breakout,buy_stop,120.76,118.17,125.94,2.14,2.233,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $120.75",1,eod,120.76,120.43,15:55,-0.174,-0.373,1.0
-2026-11-09,cloudy,healthy,AAL,NR7 Breakout,buy_stop,14.15,13.85,14.75,2.12,1.912,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $14.14",1,eod,14.15,14.15,15:55,-0.047,-0.1,1.0
+2026-11-09,cloudy,healthy,AAL,NR7 Breakout,buy_stop,14.15,13.85,14.75,2.12,1.912,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $14.14",1,eod,14.15,14.15,15:55,-0.031,-0.065,1.0
+2026-11-10,cloudy,healthy,GD,NR7 Breakout,buy_stop,365.96,361.68,374.52,1.17,1.326,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $365.95",1,eod,365.96,367.53,15:55,0.281,0.329,1.0
 2026-11-20,cloudy,neutral,COST,NR7 Breakout,buy_stop,1117.75,1108.59,1136.07,0.82,1.573,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $1117.74",1,stop,1119.08,1108.59,14:20,-1.267,-1.036,1.0
 2026-11-23,cloudy,neutral,JNJ,NR7 Breakout,buy_stop,272.51,269.16,279.21,1.23,2.212,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $272.50",1,no_fill,,,,0.0,0.0,
 2026-11-30,cloudy,neutral,MA,NR7 Breakout,buy_stop,669.27,662.02,683.77,1.08,1.565,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $669.26",1,no_fill,,,,0.0,0.0,
 2026-12-01,cloudy,neutral,PINS,NR7 Breakout,buy_stop,20.62,20.11,21.64,2.47,2.208,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $20.61",1,eod,20.62,21.3,15:55,1.284,3.174,1.0
 2026-12-01,cloudy,neutral,CCL,NR7 Breakout,buy_stop,29.74,29.18,30.86,1.88,1.744,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $29.73",1,eod,29.74,29.88,15:55,0.197,0.37,1.0
-2026-12-02,cloudy,neutral,IBM,NR7 Breakout,buy_stop,250.21,247.42,255.79,1.12,1.953,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $250.20",1,eod,250.21,252.67,15:55,0.792,0.882,1.0
 2026-12-02,cloudy,neutral,GILD,NR7 Breakout,buy_stop,176.14,173.9,180.62,1.27,1.873,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $176.13",1,stop,176.14,173.9,15:45,-1.078,-1.37,1.0
 2026-12-03,cloudy,neutral,ANET,NR7 Breakout,buy_stop,201.83,195.56,214.37,3.11,2.187,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $201.82",1,eod,201.83,201.11,15:55,-0.147,-0.456,1.0
 2026-12-03,cloudy,neutral,NXPI,NR7 Breakout,buy_stop,275.43,268.78,288.73,2.41,1.698,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $275.42",1,eod,275.64,286.91,15:55,1.652,3.985,1.0
@@ -351,33 +353,41 @@ date,weather,breadth,ticker,setup,order_type,entry,stop,target,risk_pct,score,re
 2026-12-09,cloudy,healthy,CMG,NR7 Breakout,buy_stop,40.1,39.56,41.18,1.35,1.939,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $40.09",1,eod,40.1,40.8,15:55,1.221,1.644,1.0
 2026-12-11,cloudy,neutral,GD,NR7 Breakout,buy_stop,378.85,375.33,385.89,0.93,1.812,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $378.84",1,no_fill,,,,0.0,0.0,
 2026-12-11,cloudy,neutral,NCLH,NR7 Breakout,buy_stop,19.58,19.21,20.32,1.89,1.723,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $19.57",1,no_fill,,,,0.0,0.0,
+2026-12-17,cloudy,neutral,GE,NR7 Breakout,buy_stop,328.01,323.06,337.91,1.51,1.25,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $328.00",1,eod,328.01,331.96,15:55,0.731,1.103,1.0
+2026-12-18,sunny,neutral,TGT,NR7 Breakout,buy_stop,166.5,163.86,171.78,1.59,1.974,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $166.49",1,eod,166.5,166.84,15:55,0.066,0.104,1.0
+2026-12-18,sunny,neutral,ZS,NR7 Breakout,buy_stop,291.99,283.81,308.35,2.8,1.895,"Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $291.98",1,stop,291.99,283.81,15:50,-1.035,-2.899,1.0
 2026-10-15,cloudy,neutral,IONQ,Beaten-Down Turnaround,buy_stop,31.25,30.02,33.71,3.94,158.383,Market fell 1.1% yesterday and this stock is 57% below its 6-month high - buy only if it climbs above the morning high,2,target,31.38,33.71,15:15,1.868,7.318,1.0
 2026-10-15,cloudy,neutral,QBTS,Beaten-Down Turnaround,buy_stop,11.83,11.34,12.81,4.14,113.309,Market fell 1.1% yesterday and this stock is 62% below its 6-month high - buy only if it climbs above the morning high,2,target,11.88,12.81,15:45,1.873,7.721,1.0
 2026-10-19,cloudy,neutral,KLAC,Beaten-Down Turnaround,buy_stop,173.06,169.29,180.6,2.18,62.705,Market fell 1.1% yesterday and this stock is 46% below its 6-month high - buy only if it climbs above the morning high,2,no_fill,,,,0.0,0.0,
-2026-10-19,cloudy,neutral,SNDK,Beaten-Down Turnaround,buy_stop,175.88,169.69,188.26,3.52,54.294,Market fell 1.1% yesterday and this stock is 45% below its 6-month high - buy only if it climbs above the morning high,2,no_fill,,,,0.0,0.0,
-2026-10-23,cloudy,neutral,NCLH,Beaten-Down Turnaround,buy_stop,15.0,14.53,15.94,3.13,64.962,Market fell 1.2% yesterday and this stock is 29% below its 6-month high - buy only if it climbs above the morning high,2,eod,15.0,15.24,15:55,0.478,1.498,2.0
+2026-10-19,cloudy,neutral,LRCX,Beaten-Down Turnaround,buy_stop,277.88,272.34,288.96,1.99,49.67,Market fell 1.1% yesterday and this stock is 40% below its 6-month high - buy only if it climbs above the morning high,2,stop,277.88,272.34,14:35,-1.05,-2.092,1.0
+2026-10-23,cloudy,neutral,NCLH,Beaten-Down Turnaround,buy_stop,15.0,14.53,15.94,3.13,64.965,Market fell 1.2% yesterday and this stock is 29% below its 6-month high - buy only if it climbs above the morning high,2,eod,15.0,15.24,15:55,0.478,1.498,2.0
 2026-10-23,cloudy,neutral,LRCX,Beaten-Down Turnaround,buy_stop,229.23,225.13,237.43,1.79,61.297,Market fell 1.2% yesterday and this stock is 48% below its 6-month high - buy only if it climbs above the morning high,2,target,230.36,237.43,09:45,1.667,2.966,2.0
-2026-11-02,cloudy,healthy,APP,Beaten-Down Turnaround,buy_stop,237.65,230.58,251.79,2.97,130.36,Market fell 1.8% yesterday and this stock is 63% below its 6-month high - buy only if it climbs above the morning high,2,stop,237.65,230.58,14:30,-1.033,-3.072,1.0
+2026-11-02,cloudy,healthy,APP,Beaten-Down Turnaround,buy_stop,237.65,230.58,251.79,2.97,130.361,Market fell 1.8% yesterday and this stock is 63% below its 6-month high - buy only if it climbs above the morning high,2,stop,237.65,230.58,14:30,-1.033,-3.072,1.0
 2026-11-02,cloudy,healthy,ORCL,Beaten-Down Turnaround,buy_stop,126.51,122.22,135.09,3.39,128.999,Market fell 1.8% yesterday and this stock is 48% below its 6-month high - buy only if it climbs above the morning high,2,no_fill,,,,0.0,0.0,
 2026-11-06,cloudy,healthy,QBTS,Beaten-Down Turnaround,buy_stop,9.78,9.2,10.94,5.93,102.462,Market fell 4.4% yesterday and this stock is 71% below its 6-month high - buy only if it climbs above the morning high,2,target,9.78,10.94,09:50,1.982,11.749,2.0
 2026-11-06,cloudy,healthy,ARM,Beaten-Down Turnaround,buy_stop,177.63,170.64,191.61,3.94,82.863,Market fell 4.4% yesterday and this stock is 63% below its 6-month high - buy only if it climbs above the morning high,2,no_fill,,,,0.0,0.0,
 2026-11-17,cloudy,healthy,AA,Beaten-Down Turnaround,buy_stop,38.6,37.69,40.42,2.36,88.565,Market fell 1.9% yesterday and this stock is 54% below its 6-month high - buy only if it climbs above the morning high,2,no_fill,,,,0.0,0.0,
 2026-11-17,cloudy,healthy,KLAC,Beaten-Down Turnaround,buy_stop,146.52,142.62,154.32,2.66,82.21,Market fell 1.9% yesterday and this stock is 53% below its 6-month high - buy only if it climbs above the morning high,2,no_fill,,,,0.0,0.0,
-2026-11-18,cloudy,healthy,AA,Beaten-Down Turnaround,buy_stop,36.63,35.48,38.93,3.14,122.054,Market fell 1.0% yesterday and this stock is 56% below its 6-month high - buy only if it climbs above the morning high,2,no_fill,,,,0.0,0.0,
-2026-11-18,cloudy,healthy,CRM,Beaten-Down Turnaround,buy_stop,193.51,186.83,206.87,3.45,64.993,Market fell 1.0% yesterday and this stock is 27% below its 6-month high - buy only if it climbs above the morning high,2,no_fill,,,,0.0,0.0,
+2026-11-18,cloudy,healthy,AA,Beaten-Down Turnaround,buy_stop,36.63,35.48,38.93,3.14,122.052,Market fell 1.0% yesterday and this stock is 56% below its 6-month high - buy only if it climbs above the morning high,2,no_fill,,,,0.0,0.0,
+2026-11-18,cloudy,healthy,CRM,Beaten-Down Turnaround,buy_stop,193.51,186.83,206.87,3.45,64.994,Market fell 1.0% yesterday and this stock is 27% below its 6-month high - buy only if it climbs above the morning high,2,no_fill,,,,0.0,0.0,
 2026-11-20,cloudy,neutral,ALB,Beaten-Down Turnaround,buy_stop,84.77,81.15,92.01,4.27,129.8,Market fell 2.0% yesterday and this stock is 54% below its 6-month high - buy only if it climbs above the morning high,2,no_fill,,,,0.0,0.0,
-2026-11-20,cloudy,neutral,BIDU,Beaten-Down Turnaround,buy_stop,65.45,63.78,68.79,2.55,120.951,Market fell 2.0% yesterday and this stock is 53% below its 6-month high - buy only if it climbs above the morning high,2,no_fill,,,,0.0,0.0,
-2026-11-23,cloudy,neutral,ORCL,Beaten-Down Turnaround,buy_stop,118.71,112.92,130.29,4.88,146.754,Market fell 3.6% yesterday and this stock is 60% below its 6-month high - buy only if it climbs above the morning high,2,no_fill,,,,0.0,0.0,
-2026-11-23,cloudy,neutral,ON,Beaten-Down Turnaround,buy_stop,66.57,64.89,69.93,2.52,130.964,Market fell 3.6% yesterday and this stock is 55% below its 6-month high - buy only if it climbs above the morning high,2,stop,66.57,63.64,09:30,-1.783,-4.497,2.0
+2026-11-20,cloudy,neutral,BIDU,Beaten-Down Turnaround,buy_stop,65.45,63.78,68.79,2.55,120.952,Market fell 2.0% yesterday and this stock is 53% below its 6-month high - buy only if it climbs above the morning high,2,no_fill,,,,0.0,0.0,
+2026-11-23,cloudy,neutral,ORCL,Beaten-Down Turnaround,buy_stop,118.71,112.92,130.29,4.88,135.915,Market fell 3.6% yesterday and this stock is 60% below its 6-month high - buy only if it climbs above the morning high,2,no_fill,,,,0.0,0.0,
+2026-11-23,cloudy,neutral,ON,Beaten-Down Turnaround,buy_stop,66.57,64.89,69.93,2.52,130.963,Market fell 3.6% yesterday and this stock is 55% below its 6-month high - buy only if it climbs above the morning high,2,stop,66.57,63.64,09:30,-1.783,-4.497,2.0
 2026-12-07,cloudy,healthy,MSTR,Beaten-Down Turnaround,buy_stop,64.96,62.31,70.26,4.08,98.47,Market fell 1.5% yesterday and this stock is 62% below its 6-month high - buy only if it climbs above the morning high,2,stop,64.96,62.31,10:20,-1.024,-4.175,2.0
-2026-12-07,cloudy,healthy,RDDT,Beaten-Down Turnaround,buy_stop,101.46,97.75,108.88,3.66,71.845,Market fell 1.5% yesterday and this stock is 53% below its 6-month high - buy only if it climbs above the morning high,2,stop,101.5,97.75,13:55,-1.038,-3.791,1.0
-2026-10-06,sunny,weak,OKLO,Beaten-Down Volume,buy_stop,38.91,36.62,,5.89,55.865,#1 on the beaten-down list (56% below its 6-month high) and volume woke up (3.0x normal) - hold up to 3 days,3,stop,38.91,36.62,09:30,-1.016,-5.979,2.0
+2026-12-07,cloudy,healthy,RDDT,Beaten-Down Turnaround,buy_stop,101.46,97.75,108.88,3.66,75.821,Market fell 1.5% yesterday and this stock is 53% below its 6-month high - buy only if it climbs above the morning high,2,stop,101.5,97.75,13:55,-1.038,-3.791,1.0
+2026-12-11,cloudy,neutral,BIDU,Beaten-Down Turnaround,buy_stop,65.92,63.89,69.98,3.08,119.011,Market fell 2.9% yesterday and this stock is 49% below its 6-month high - buy only if it climbs above the morning high,2,eod,65.92,63.98,15:55,-0.988,-3.04,2.0
+2026-12-11,cloudy,neutral,CCJ,Beaten-Down Turnaround,buy_stop,63.66,62.39,66.2,1.99,68.523,Market fell 2.9% yesterday and this stock is 44% below its 6-month high - buy only if it climbs above the morning high,2,eod,63.71,63.57,15:55,-0.16,-0.319,2.0
+2026-12-15,cloudy,neutral,ORCL,Beaten-Down Turnaround,buy_stop,109.43,104.59,119.11,4.42,218.382,Market fell 1.1% yesterday and this stock is 50% below its 6-month high - buy only if it climbs above the morning high,2,eod,109.43,112.42,15:55,0.595,2.63,2.0
+2026-12-15,cloudy,neutral,RDDT,Beaten-Down Turnaround,buy_stop,93.11,88.44,102.45,5.02,125.357,Market fell 1.1% yesterday and this stock is 55% below its 6-month high - buy only if it climbs above the morning high,2,eod,93.11,97.83,15:55,0.991,4.97,2.0
+2026-12-16,cloudy,neutral,ARM,Beaten-Down Turnaround,buy_stop,171.26,165.52,182.74,3.35,102.872,Market fell 1.3% yesterday and this stock is 65% below its 6-month high - buy only if it climbs above the morning high,2,stop,171.26,165.52,11:25,-1.029,-3.448,1.0
+2026-12-16,cloudy,neutral,UPST,Beaten-Down Turnaround,buy_stop,15.76,15.39,16.5,2.35,94.3,Market fell 1.3% yesterday and this stock is 58% below its 6-month high - buy only if it climbs above the morning high,2,target,15.76,16.5,15:40,1.956,4.591,1.0
 2026-10-12,cloudy,weak,ALB,Beaten-Down Volume,buy_stop,97.24,91.5,,5.9,54.176,#5 on the beaten-down list (54% below its 6-month high) and volume woke up (2.7x normal) - hold up to 3 days,3,eod,97.61,97.95,15:55,0.042,0.248,3.0
 2026-10-14,cloudy,weak,ENPH,Beaten-Down Volume,buy_stop,29.84,28.08,,5.9,56.564,#3 on the beaten-down list (57% below its 6-month high) and volume woke up (2.3x normal) - hold up to 3 days,3,eod,29.97,30.64,15:55,0.363,2.133,3.0
 2026-10-14,cloudy,weak,ALB,Beaten-Down Volume,buy_stop,100.16,94.25,,5.9,55.814,#5 on the beaten-down list (56% below its 6-month high) and volume woke up (2.4x normal) - hold up to 3 days,3,eod,100.16,95.48,15:55,-0.808,-4.768,3.0
 2026-10-28,sunny,neutral,ENPH,Beaten-Down Volume,buy_stop,25.29,23.8,,5.89,59.642,#5 on the beaten-down list (60% below its 6-month high) and volume woke up (13.2x normal) - hold up to 3 days,3,eod,25.29,25.66,15:55,0.231,1.362,3.0
 2026-10-30,stormy,healthy,APP,Beaten-Down Volume,buy_stop,236.04,222.11,,5.9,59.018,#5 on the beaten-down list (59% below its 6-month high) and volume woke up (2.8x normal) - hold up to 3 days,3,eod,236.04,245.52,15:55,0.663,3.912,3.0
-2026-11-02,cloudy,healthy,APP,Beaten-Down Volume,buy_stop,235.22,221.34,,5.9,63.264,#5 on the beaten-down list (63% below its 6-month high) and volume woke up (2.1x normal) - hold up to 3 days,3,eod,236.14,271.3,15:55,2.515,14.775,3.0
+2026-11-02,cloudy,healthy,APP,Beaten-Down Volume,buy_stop,235.22,221.34,,5.9,63.264,#5 on the beaten-down list (63% below its 6-month high) and volume woke up (2.1x normal) - hold up to 3 days,3,eod,236.14,271.34,15:55,2.518,14.792,3.0
 2026-11-04,cloudy,healthy,APP,Beaten-Down Volume,buy_stop,268.44,252.6,,5.9,60.529,#5 on the beaten-down list (61% below its 6-month high) and volume woke up (2.4x normal) - hold up to 3 days,3,eod,268.44,391.25,15:55,7.732,45.604,3.0
 2026-11-05,stormy,healthy,OKLO,Beaten-Down Volume,buy_stop,19.41,18.26,,5.92,72.228,#1 on the beaten-down list (72% below its 6-month high) and volume woke up (2.6x normal) - hold up to 3 days,3,eod,19.61,26.83,15:55,6.258,36.681,3.0
 2026-11-05,stormy,healthy,QBTS,Beaten-Down Volume,buy_stop,8.79,8.28,,5.8,67.1,#3 on the beaten-down list (67% below its 6-month high) and volume woke up (2.5x normal) - hold up to 3 days,3,eod,8.9,11.46,15:55,5.0,28.635,3.0
@@ -386,101 +396,102 @@ date,weather,breadth,ticker,setup,order_type,entry,stop,target,risk_pct,score,re
 2026-11-10,cloudy,healthy,QBTS,Beaten-Down Volume,buy_stop,10.56,9.93,,5.97,63.645,#5 on the beaten-down list (64% below its 6-month high) and volume woke up (3.2x normal) - hold up to 3 days,3,stop,10.58,9.93,10:30,-1.048,-6.237,3.0
 2026-11-23,cloudy,neutral,IREN,Beaten-Down Volume,buy_stop,15.66,14.74,,5.87,83.283,#1 on the beaten-down list (83% below its 6-month high) and volume woke up (2.2x normal) - hold up to 3 days,3,no_fill,,,,0.0,0.0,
 2026-11-23,cloudy,neutral,ENPH,Beaten-Down Volume,buy_stop,21.09,19.85,,5.88,73.379,#5 on the beaten-down list (73% below its 6-month high) and volume woke up (2.0x normal) - hold up to 3 days,3,stop,21.09,19.85,10:20,-1.017,-5.974,2.0
-2026-11-25,stormy,neutral,SNDK,Beaten-Down Volume,buy_stop,68.54,64.49,,5.91,73.513,#4 on the beaten-down list (74% below its 6-month high) and volume woke up (2.5x normal) - hold up to 3 days,3,eod,68.87,89.73,15:55,5.131,30.159,3.0
+2026-11-25,stormy,neutral,SNDK,Beaten-Down Volume,buy_stop,68.54,64.49,,5.91,73.513,#4 on the beaten-down list (74% below its 6-month high) and volume woke up (2.5x normal) - hold up to 3 days,3,eod,68.87,89.77,15:55,5.141,30.217,3.0
 2026-11-27,cloudy,neutral,SNDK,Beaten-Down Volume,buy_stop,81.95,77.12,,5.89,74.988,#3 on the beaten-down list (75% below its 6-month high) and volume woke up (2.2x normal) - hold up to 3 days,3,eod,81.97,93.84,15:55,2.439,14.366,3.0
 2026-11-30,cloudy,neutral,SNDK,Beaten-Down Volume,buy_stop,87.5,82.33,,5.91,70.995,#5 on the beaten-down list (71% below its 6-month high) and volume woke up (2.3x normal) - hold up to 3 days,3,eod,87.96,90.03,15:55,0.382,2.245,3.0
 2026-12-03,cloudy,neutral,QBTS,Beaten-Down Volume,buy_stop,10.75,10.12,,5.86,67.453,#5 on the beaten-down list (67% below its 6-month high) and volume woke up (4.6x normal) - hold up to 3 days,3,stop,10.81,10.12,14:55,-1.112,-6.477,2.0
-2026-10-02,sunny,weak,CLSK,VWAP Pullback,buy_limit,13.26,13.04,13.7,1.66,33.163,"Up 6.0% on 1.4x volume, rising VWAP - buy the dip to VWAP",1,stop,13.16,13.04,10:50,-0.605,-1.011,1.0
-2026-10-02,sunny,weak,NVDA,VWAP Pullback,buy_limit,236.53,235.08,239.43,0.61,13.944,"Up 2.8% on 1.8x volume, rising VWAP - buy the dip to VWAP",1,stop,236.53,235.08,11:05,-1.163,-0.712,1.0
-2026-10-05,sunny,weak,NU,VWAP Pullback,buy_limit,15.27,15.13,15.55,0.92,365.117,"Up 14.0% on 6.5x volume, rising VWAP - buy the dip to VWAP",1,stop,15.27,15.13,11:40,-1.109,-1.016,1.0
-2026-10-05,sunny,weak,WDC,VWAP Pullback,buy_limit,440.7,433.46,455.18,1.64,26.999,"Up 6.7% on 2.2x volume, rising VWAP - buy the dip to VWAP",1,eod,440.7,441.66,15:55,0.072,0.118,1.0
-2026-10-06,sunny,weak,MRVL,VWAP Pullback,buy_limit,290.14,286.91,296.6,1.11,141.843,"Up 7.2% on 4.9x volume, rising VWAP - buy the dip to VWAP",1,stop,290.14,286.91,12:00,-1.089,-1.212,1.0
-2026-10-06,sunny,weak,VST,VWAP Pullback,buy_limit,156.87,155.6,159.41,0.81,106.506,"Up 8.6% on 4.2x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
-2026-10-07,cloudy,weak,ELF,VWAP Pullback,buy_limit,104.76,103.77,106.74,0.95,11.424,"Up 2.1% on 1.4x volume, rising VWAP - buy the dip to VWAP",1,target,104.76,106.74,14:45,1.893,1.788,1.0
-2026-10-07,cloudy,weak,ABBV,VWAP Pullback,buy_limit,271.26,269.89,274.0,0.51,7.203,"Up 2.2% on 1.4x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
-2026-10-08,cloudy,weak,SPOT,VWAP Pullback,buy_limit,519.57,515.02,528.67,0.88,8.92,"Up 1.4% on 1.6x volume, rising VWAP - buy the dip to VWAP",1,stop,519.57,515.02,11:30,-1.114,-0.975,1.0
-2026-10-08,cloudy,weak,MA,VWAP Pullback,buy_limit,574.75,572.43,579.39,0.4,5.58,"Up 1.1% on 1.5x volume, rising VWAP - buy the dip to VWAP",1,target,574.75,579.39,13:05,1.751,0.707,1.0
+2026-10-09,sunny,weak,PINS,VWAP Pullback,buy_limit,21.11,20.93,21.47,0.85,17.083,"Up 2.9% on 1.5x volume, rising VWAP - buy the dip to VWAP",1,target,21.06,21.47,11:35,2.16,1.845,1.0
 2026-10-09,sunny,weak,PDD,VWAP Pullback,buy_limit,80.45,80.0,81.35,0.56,16.262,"Up 3.0% on 1.4x volume, rising VWAP - buy the dip to VWAP",1,target,80.45,81.35,12:05,1.82,1.018,1.0
-2026-10-09,sunny,weak,PINS,VWAP Pullback,buy_limit,21.11,20.93,21.47,0.85,15.619,"Up 2.9% on 1.3x volume, rising VWAP - buy the dip to VWAP",1,target,21.06,21.47,11:35,2.16,1.845,1.0
 2026-10-12,cloudy,weak,SHOP,VWAP Pullback,buy_limit,176.24,174.62,179.48,0.92,12.663,"Up 3.7% on 1.9x volume, rising VWAP - buy the dip to VWAP",1,target,176.24,179.48,15:40,1.89,1.737,1.0
 2026-10-12,cloudy,weak,META,VWAP Pullback,buy_limit,740.77,735.25,751.81,0.75,8.194,"Up 3.7% on 1.3x volume, rising VWAP - buy the dip to VWAP",1,target,740.77,751.81,13:05,1.865,1.389,1.0
-2026-10-13,cloudy,weak,HPQ,VWAP Pullback,buy_limit,30.78,30.44,31.46,1.1,13.635,"Up 3.4% on 1.4x volume, rising VWAP - buy the dip to VWAP",1,eod,30.78,30.65,15:55,-0.487,-0.538,1.0
-2026-10-13,cloudy,weak,IBM,VWAP Pullback,buy_limit,231.5,229.96,234.58,0.67,9.19,"Up 2.3% on 1.3x volume, rising VWAP - buy the dip to VWAP",1,eod,231.5,230.8,15:55,-0.601,-0.4,1.0
-2026-10-14,cloudy,weak,PFE,VWAP Pullback,buy_limit,29.03,28.9,29.29,0.45,14.52,"Up 2.7% on 1.9x volume, rising VWAP - buy the dip to VWAP",1,target,29.03,29.29,12:25,1.776,0.795,1.0
+2026-10-13,cloudy,weak,HPQ,VWAP Pullback,buy_limit,30.78,30.44,31.46,1.1,15.142,"Up 3.4% on 1.6x volume, rising VWAP - buy the dip to VWAP",1,eod,30.78,30.65,15:55,-0.487,-0.538,1.0
+2026-10-13,cloudy,weak,SNAP,VWAP Pullback,buy_limit,6.71,6.63,6.87,1.19,9.174,"Up 3.6% on 2.2x volume, rising VWAP - buy the dip to VWAP",1,stop,6.71,6.63,12:35,-1.083,-1.291,1.0
+2026-10-14,cloudy,weak,PFE,VWAP Pullback,buy_limit,29.08,28.95,29.34,0.45,31.847,"Up 2.7% on 3.0x volume, rising VWAP - buy the dip to VWAP",1,stop,29.08,28.95,10:50,-1.223,-0.547,1.0
 2026-10-14,cloudy,weak,MRK,VWAP Pullback,buy_limit,144.69,143.81,146.45,0.61,13.652,"Up 2.1% on 1.6x volume, rising VWAP - buy the dip to VWAP",1,target,144.69,146.45,11:40,1.835,1.115,1.0
-2026-10-15,cloudy,neutral,NXPI,VWAP Pullback,buy_limit,225.37,223.46,229.19,0.85,28.035,"Up 2.3% on 3.1x volume, rising VWAP - buy the dip to VWAP",1,target,225.37,229.19,11:15,1.881,1.593,1.0
-2026-10-15,cloudy,neutral,AMGN,VWAP Pullback,buy_limit,438.58,435.94,443.86,0.6,20.728,"Up 3.0% on 1.7x volume, rising VWAP - buy the dip to VWAP",1,stop,438.02,435.94,15:50,-0.953,-0.574,1.0
+2026-10-15,cloudy,neutral,NXPI,VWAP Pullback,buy_limit,225.37,223.46,229.19,0.85,28.038,"Up 2.3% on 3.1x volume, rising VWAP - buy the dip to VWAP",1,target,225.37,229.19,11:15,1.881,1.593,1.0
+2026-10-15,cloudy,neutral,AMGN,VWAP Pullback,buy_limit,438.58,435.94,443.86,0.6,20.728,"Up 3.0% on 1.7x volume, rising VWAP - buy the dip to VWAP",1,stop,438.44,435.94,15:50,-1.113,-0.67,1.0
 2026-10-16,cloudy,neutral,AA,VWAP Pullback,buy_limit,42.88,42.5,43.64,0.89,27.979,"Up 7.8% on 5.9x volume, rising VWAP - buy the dip to VWAP",1,stop,42.88,42.5,13:00,-1.112,-0.985,1.0
-2026-10-16,cloudy,neutral,WFC,VWAP Pullback,buy_limit,84.14,83.63,85.16,0.61,11.804,"Up 1.9% on 1.5x volume, rising VWAP - buy the dip to VWAP",1,stop,84.14,83.63,12:35,-1.164,-0.705,1.0
+2026-10-16,cloudy,neutral,SLB,VWAP Pullback,buy_limit,49.36,48.98,50.12,0.77,11.622,"Up 2.3% on 1.4x volume, rising VWAP - buy the dip to VWAP",1,eod,49.36,49.5,15:55,0.238,0.183,1.0
 2026-10-19,cloudy,neutral,AMZN,VWAP Pullback,buy_limit,257.52,256.03,260.5,0.58,7.147,"Up 3.9% on 1.6x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
-2026-10-19,cloudy,neutral,SNOW,VWAP Pullback,buy_limit,314.8,310.5,323.4,1.37,4.471,"Up 3.8% on 1.4x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
-2026-10-20,sunny,neutral,NOC,VWAP Pullback,buy_limit,541.53,538.51,547.57,0.56,42.463,"Up 6.9% on 5.2x volume, rising VWAP - buy the dip to VWAP",1,stop,541.53,538.21,11:05,-1.278,-0.712,1.0
+2026-10-19,cloudy,neutral,SNOW,VWAP Pullback,buy_limit,314.8,310.5,323.4,1.37,4.472,"Up 3.8% on 1.4x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
+2026-10-20,sunny,neutral,NOC,VWAP Pullback,buy_limit,541.53,538.51,547.57,0.56,43.082,"Up 6.9% on 5.2x volume, rising VWAP - buy the dip to VWAP",1,stop,541.53,538.51,11:05,-1.179,-0.657,1.0
 2026-10-20,sunny,neutral,LLY,VWAP Pullback,buy_limit,1295.57,1286.89,1312.93,0.67,16.225,"Up 5.1% on 2.0x volume, rising VWAP - buy the dip to VWAP",1,stop,1295.57,1286.89,14:25,-1.149,-0.769,1.0
 2026-10-21,cloudy,neutral,UAL,VWAP Pullback,buy_limit,99.81,98.75,101.93,1.06,6.687,"Up 3.3% on 2.5x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
 2026-10-21,cloudy,neutral,DDOG,VWAP Pullback,buy_limit,268.38,265.07,275.0,1.23,4.943,"Up 6.7% on 1.4x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
-2026-10-23,cloudy,neutral,COP,VWAP Pullback,buy_limit,149.65,148.82,151.31,0.55,7.589,"Up 3.8% on 2.0x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
-2026-10-23,cloudy,neutral,OXY,VWAP Pullback,buy_limit,63.62,63.22,64.42,0.63,6.134,"Up 2.3% on 1.4x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
+2026-10-23,cloudy,neutral,COP,VWAP Pullback,buy_limit,149.65,148.81,151.33,0.56,7.581,"Up 3.8% on 2.0x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
+2026-10-23,cloudy,neutral,DVN,VWAP Pullback,buy_limit,50.27,49.91,50.99,0.72,6.552,"Up 3.5% on 2.4x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
 2026-10-26,cloudy,neutral,LVS,VWAP Pullback,buy_limit,36.53,36.27,37.05,0.71,14.113,"Up 2.5% on 1.4x volume, rising VWAP - buy the dip to VWAP",1,eod,36.53,36.58,15:55,0.052,0.037,1.0
 2026-10-26,cloudy,neutral,RCL,VWAP Pullback,buy_limit,282.86,280.41,287.76,0.87,12.632,"Up 2.4% on 1.3x volume, rising VWAP - buy the dip to VWAP",1,stop,282.86,280.41,14:50,-1.115,-0.965,1.0
 2026-10-27,cloudy,neutral,SOFI,VWAP Pullback,buy_limit,16.0,15.85,16.3,0.94,41.674,"Up 12.5% on 5.5x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
 2026-10-27,cloudy,neutral,GM,VWAP Pullback,buy_limit,79.66,79.05,80.88,0.77,21.125,"Up 4.9% on 2.2x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
-2026-10-29,cloudy,neutral,NCLH,VWAP Pullback,buy_limit,17.73,17.57,18.05,0.9,94.438,"Up 11.2% on 6.0x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
+2026-10-29,cloudy,neutral,NCLH,VWAP Pullback,buy_limit,17.73,17.57,18.05,0.9,94.598,"Up 11.2% on 6.0x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
 2026-10-29,cloudy,neutral,CMG,VWAP Pullback,buy_limit,30.6,30.32,31.16,0.92,91.833,"Up 6.6% on 3.5x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
 2026-11-02,cloudy,healthy,APP,VWAP Pullback,buy_limit,234.64,231.52,240.88,1.33,24.204,"Up 2.9% on 2.1x volume, rising VWAP - buy the dip to VWAP",1,stop,234.64,231.52,14:30,-1.075,-1.428,1.0
-2026-11-02,cloudy,healthy,PDD,VWAP Pullback,buy_limit,82.19,81.69,83.19,0.61,19.761,"Up 5.1% on 2.1x volume, rising VWAP - buy the dip to VWAP",1,stop,82.19,81.69,15:55,-1.164,-0.708,1.0
+2026-11-02,cloudy,healthy,PDD,VWAP Pullback,buy_limit,82.19,81.69,83.19,0.61,19.765,"Up 5.1% on 2.1x volume, rising VWAP - buy the dip to VWAP",1,stop,82.19,81.69,15:55,-1.164,-0.708,1.0
 2026-11-03,cloudy,healthy,ANET,VWAP Pullback,buy_limit,169.33,167.12,173.75,1.31,35.049,"Up 3.4% on 2.7x volume, rising VWAP - buy the dip to VWAP",1,eod,169.33,169.9,15:55,0.181,0.236,1.0
-2026-11-03,cloudy,healthy,ORCL,VWAP Pullback,buy_limit,123.29,121.3,127.27,1.61,10.613,"Up 5.1% on 3.4x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
-2026-11-04,cloudy,healthy,XYZ,VWAP Pullback,buy_limit,86.58,86.0,87.74,0.67,160.942,"Up 14.8% on 8.4x volume, rising VWAP - buy the dip to VWAP",1,target,86.58,87.74,11:45,1.85,1.239,1.0
-2026-11-04,cloudy,healthy,AMZN,VWAP Pullback,buy_limit,268.37,266.46,272.19,0.71,76.559,"Up 7.3% on 2.7x volume, rising VWAP - buy the dip to VWAP",1,stop,268.1,266.46,11:05,-0.999,-0.711,1.0
+2026-11-03,cloudy,healthy,NVDA,VWAP Pullback,buy_limit,208.01,206.41,211.21,0.77,22.084,"Up 3.0% on 1.9x volume, rising VWAP - buy the dip to VWAP",1,stop,207.62,206.41,14:50,-0.886,-0.682,1.0
+2026-11-04,cloudy,healthy,XYZ,VWAP Pullback,buy_limit,86.58,86.0,87.74,0.67,160.965,"Up 14.8% on 8.4x volume, rising VWAP - buy the dip to VWAP",1,target,86.58,87.74,11:45,1.85,1.239,1.0
+2026-11-04,cloudy,healthy,AMZN,VWAP Pullback,buy_limit,268.37,266.46,272.19,0.71,76.558,"Up 7.3% on 2.7x volume, rising VWAP - buy the dip to VWAP",1,stop,268.1,266.46,11:05,-0.999,-0.711,1.0
 2026-11-06,cloudy,healthy,IREN,VWAP Pullback,buy_limit,21.21,20.5,22.63,3.35,179.288,"Up 17.8% on 2.5x volume, rising VWAP - buy the dip to VWAP",1,stop,20.77,20.5,12:40,-0.409,-1.399,1.0
-2026-11-06,cloudy,healthy,ANET,VWAP Pullback,buy_limit,170.36,167.8,175.48,1.5,49.945,"Up 7.0% on 1.8x volume, rising VWAP - buy the dip to VWAP",1,stop,168.34,167.8,11:10,-0.277,-0.42,1.0
+2026-11-06,cloudy,healthy,ANET,VWAP Pullback,buy_limit,170.36,167.8,175.48,1.5,49.945,"Up 7.0% on 1.8x volume, rising VWAP - buy the dip to VWAP",1,stop,168.7,167.8,11:10,-0.417,-0.633,1.0
 2026-11-09,cloudy,healthy,WYNN,VWAP Pullback,buy_limit,86.74,85.95,88.32,0.91,24.449,"Up 4.6% on 1.3x volume, rising VWAP - buy the dip to VWAP",1,stop,86.74,85.95,11:30,-1.109,-1.01,1.0
 2026-11-09,cloudy,healthy,BBY,VWAP Pullback,buy_limit,104.83,103.9,106.69,0.89,17.088,"Up 5.9% on 1.8x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
 2026-11-10,cloudy,healthy,SE,VWAP Pullback,buy_limit,82.05,81.12,83.91,1.13,12.579,"Up 7.5% on 3.6x volume, rising VWAP - buy the dip to VWAP",1,stop,82.05,81.12,11:10,-1.088,-1.232,1.0
 2026-11-10,cloudy,healthy,AVGO,VWAP Pullback,buy_limit,327.76,323.81,335.66,1.21,4.802,"Up 3.7% on 1.4x volume, rising VWAP - buy the dip to VWAP",1,stop,327.76,323.81,11:55,-1.082,-1.304,1.0
-2026-11-12,cloudy,healthy,AVGO,VWAP Pullback,buy_limit,361.17,357.03,369.45,1.15,44.305,"Up 4.7% on 2.3x volume, rising VWAP - buy the dip to VWAP",1,target,361.17,369.45,11:20,1.912,2.19,1.0
+2026-11-12,cloudy,healthy,AVGO,VWAP Pullback,buy_limit,361.17,357.03,369.45,1.15,44.304,"Up 4.7% on 2.3x volume, rising VWAP - buy the dip to VWAP",1,target,361.17,369.45,11:20,1.912,2.19,1.0
 2026-11-12,cloudy,healthy,OXY,VWAP Pullback,buy_limit,57.76,57.31,58.66,0.78,5.141,"Up 1.3% on 1.6x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
-2026-11-13,cloudy,healthy,NU,VWAP Pullback,buy_limit,12.57,12.42,12.87,1.19,14.523,"Up 7.9% on 2.8x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
+2026-11-13,cloudy,healthy,NU,VWAP Pullback,buy_limit,12.57,12.42,12.87,1.19,13.612,"Up 7.9% on 2.7x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
 2026-11-13,cloudy,healthy,GME,VWAP Pullback,buy_limit,26.11,25.86,26.61,0.96,12.779,"Up 2.8% on 4.0x volume, rising VWAP - buy the dip to VWAP",1,stop,26.11,25.86,15:20,-1.104,-1.056,1.0
 2026-11-17,cloudy,healthy,DIS,VWAP Pullback,buy_limit,120.69,120.11,121.85,0.48,12.942,"Up 2.5% on 4.1x volume, rising VWAP - buy the dip to VWAP",1,stop,120.69,120.11,10:50,-1.208,-0.58,1.0
-2026-11-17,cloudy,healthy,SNAP,VWAP Pullback,buy_limit,5.39,5.31,5.55,1.48,9.688,"Up 7.4% on 1.9x volume, rising VWAP - buy the dip to VWAP",1,stop,5.39,5.31,10:45,-1.067,-1.583,1.0
+2026-11-17,cloudy,healthy,SNAP,VWAP Pullback,buy_limit,5.39,5.31,5.55,1.48,9.689,"Up 7.4% on 1.9x volume, rising VWAP - buy the dip to VWAP",1,stop,5.39,5.31,10:45,-1.067,-1.583,1.0
 2026-11-18,cloudy,healthy,LYFT,VWAP Pullback,buy_limit,17.58,17.39,17.96,1.08,30.548,"Up 5.2% on 1.5x volume, rising VWAP - buy the dip to VWAP",1,stop,17.58,17.39,11:20,-1.092,-1.18,1.0
-2026-11-18,cloudy,healthy,TGT,VWAP Pullback,buy_limit,166.31,165.06,168.81,0.75,20.545,"Up 5.8% on 5.3x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
+2026-11-18,cloudy,healthy,TGT,VWAP Pullback,buy_limit,166.31,165.06,168.81,0.75,22.785,"Up 5.8% on 5.9x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
 2026-11-19,cloudy,healthy,PDD,VWAP Pullback,buy_limit,85.45,84.89,86.57,0.66,273.665,"Up 10.4% on 6.6x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
 2026-11-19,cloudy,healthy,BABA,VWAP Pullback,buy_limit,86.38,85.5,88.14,1.02,8.859,"Up 3.3% on 2.3x volume, rising VWAP - buy the dip to VWAP",1,stop,86.38,85.5,12:05,-1.098,-1.118,1.0
 2026-11-20,cloudy,neutral,UNH,VWAP Pullback,buy_limit,343.14,339.33,350.76,1.11,38.617,"Up 4.0% on 2.4x volume, rising VWAP - buy the dip to VWAP",1,stop,343.14,339.33,15:30,-1.09,-1.209,1.0
 2026-11-20,cloudy,neutral,KR,VWAP Pullback,buy_limit,69.35,68.89,70.27,0.66,24.522,"Up 2.3% on 2.7x volume, rising VWAP - buy the dip to VWAP",1,stop,69.35,68.89,13:25,-1.15,-0.763,1.0
 2026-11-23,cloudy,neutral,XPEV,VWAP Pullback,buy_limit,8.78,8.66,9.02,1.37,80.404,"Up 8.9% on 2.3x volume, rising VWAP - buy the dip to VWAP",1,eod,8.78,8.67,15:55,-0.989,-1.352,1.0
 2026-11-23,cloudy,neutral,AFRM,VWAP Pullback,buy_limit,58.76,57.84,60.6,1.57,34.244,"Up 9.7% on 2.9x volume, rising VWAP - buy the dip to VWAP",1,eod,58.74,58.37,15:55,-0.466,-0.729,1.0
-2026-11-27,cloudy,neutral,SHOP,VWAP Pullback,buy_limit,140.59,138.4,144.97,1.56,22.205,"Up 5.8% on 1.5x volume, rising VWAP - buy the dip to VWAP",1,stop,136.05,138.4,09:30,1.01,1.626,1.0
-2026-11-27,cloudy,neutral,DE,VWAP Pullback,buy_limit,654.41,648.4,666.43,0.92,14.212,"Up 2.3% on 1.5x volume, rising VWAP - buy the dip to VWAP",1,eod,654.41,658.95,15:55,0.646,0.593,2.0
-2026-11-30,cloudy,neutral,GOOGL,VWAP Pullback,buy_limit,284.65,281.73,290.49,1.03,11.868,"Up 4.3% on 2.0x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
+2026-11-27,cloudy,neutral,SHOP,VWAP Pullback,buy_limit,140.59,138.4,144.97,1.56,22.204,"Up 5.8% on 1.5x volume, rising VWAP - buy the dip to VWAP",1,stop,136.05,138.4,09:30,1.01,1.626,1.0
+2026-11-27,cloudy,neutral,DE,VWAP Pullback,buy_limit,654.4,648.4,666.4,0.92,14.212,"Up 2.3% on 1.5x volume, rising VWAP - buy the dip to VWAP",1,eod,654.4,658.95,15:55,0.649,0.595,2.0
+2026-11-30,cloudy,neutral,GOOGL,VWAP Pullback,buy_limit,284.62,281.7,290.46,1.03,10.301,"Up 4.3% on 1.8x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
 2026-11-30,cloudy,neutral,SNOW,VWAP Pullback,buy_limit,284.67,280.61,292.79,1.43,5.425,"Up 4.4% on 1.6x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
-2026-12-01,cloudy,neutral,XYZ,VWAP Pullback,buy_limit,79.05,78.16,80.83,1.13,18.684,"Up 5.0% on 8.8x volume, rising VWAP - buy the dip to VWAP",1,eod,79.05,79.54,15:55,0.461,0.519,1.0
+2026-12-01,cloudy,neutral,XYZ,VWAP Pullback,buy_limit,79.05,78.16,80.83,1.13,18.682,"Up 5.0% on 8.8x volume, rising VWAP - buy the dip to VWAP",1,eod,79.05,79.54,15:55,0.461,0.519,1.0
 2026-12-01,cloudy,neutral,HUT,VWAP Pullback,buy_limit,62.81,61.09,66.25,2.74,17.717,"Up 13.2% on 2.1x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
 2026-12-02,cloudy,neutral,AMGN,VWAP Pullback,buy_limit,481.75,478.64,487.97,0.65,17.548,"Up 3.6% on 1.6x volume, rising VWAP - buy the dip to VWAP",1,eod,481.33,482.52,15:55,0.228,0.147,1.0
-2026-12-02,cloudy,neutral,ELF,VWAP Pullback,buy_limit,122.74,121.29,125.64,1.18,9.172,"Up 2.9% on 1.7x volume, rising VWAP - buy the dip to VWAP",1,stop,122.74,121.29,14:20,-1.084,-1.28,1.0
-2026-12-03,cloudy,neutral,NET,VWAP Pullback,buy_limit,370.64,365.37,381.18,1.42,53.626,"Up 13.3% on 3.7x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
-2026-12-03,cloudy,neutral,IBM,VWAP Pullback,buy_limit,265.94,264.2,269.42,0.65,31.521,"Up 6.4% on 5.5x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
+2026-12-02,cloudy,neutral,ELF,VWAP Pullback,buy_limit,122.74,121.29,125.64,1.18,9.21,"Up 2.9% on 1.7x volume, rising VWAP - buy the dip to VWAP",1,stop,122.74,121.29,14:20,-1.084,-1.28,1.0
+2026-12-03,cloudy,neutral,NET,VWAP Pullback,buy_limit,370.64,365.37,381.18,1.42,53.63,"Up 13.3% on 3.7x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
+2026-12-03,cloudy,neutral,IBM,VWAP Pullback,buy_limit,265.94,264.2,269.42,0.65,33.56,"Up 6.4% on 5.8x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
 2026-12-07,cloudy,healthy,SHOP,VWAP Pullback,buy_limit,153.2,151.21,157.18,1.3,37.792,"Up 8.8% on 2.7x volume, rising VWAP - buy the dip to VWAP",1,stop,153.2,151.21,11:35,-1.076,-1.398,1.0
 2026-12-07,cloudy,healthy,JD,VWAP Pullback,buy_limit,26.14,25.94,26.54,0.77,26.625,"Up 4.0% on 1.7x volume, rising VWAP - buy the dip to VWAP",1,stop,26.14,25.94,15:50,-1.13,-0.864,1.0
 2026-12-08,cloudy,healthy,DDOG,VWAP Pullback,buy_limit,190.31,187.13,196.67,1.67,24.852,"Up 9.9% on 2.1x volume, rising VWAP - buy the dip to VWAP",1,eod,190.31,188.77,15:55,-0.544,-0.908,1.0
 2026-12-08,cloudy,healthy,SCHW,VWAP Pullback,buy_limit,91.72,91.19,92.78,0.58,5.674,"Up 1.2% on 3.0x volume, rising VWAP - buy the dip to VWAP",1,target,91.72,92.78,12:25,1.826,1.055,1.0
-2026-12-09,cloudy,healthy,CHWY,VWAP Pullback,buy_limit,25.53,25.32,25.95,0.82,170.033,"Up 26.6% on 12.8x volume, rising VWAP - buy the dip to VWAP",1,target,25.53,25.95,15:30,1.877,1.544,1.0
+2026-12-09,cloudy,healthy,CHWY,VWAP Pullback,buy_limit,25.53,25.32,25.95,0.82,163.541,"Up 26.6% on 12.3x volume, rising VWAP - buy the dip to VWAP",1,target,25.53,25.95,15:30,1.877,1.544,1.0
 2026-12-09,cloudy,healthy,NU,VWAP Pullback,buy_limit,12.84,12.7,13.12,1.09,43.54,"Up 7.4% on 2.6x volume, rising VWAP - buy the dip to VWAP",1,stop,12.84,12.7,14:20,-1.091,-1.189,1.0
 2026-12-11,cloudy,neutral,BIDU,VWAP Pullback,buy_limit,65.27,64.64,66.53,0.97,32.585,"Up 6.5% on 2.4x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
-2026-12-11,cloudy,neutral,UAL,VWAP Pullback,buy_limit,109.76,108.59,112.1,1.07,14.499,"Up 9.8% on 3.2x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
+2026-12-11,cloudy,neutral,UAL,VWAP Pullback,buy_limit,109.76,108.59,112.1,1.07,14.498,"Up 9.8% on 3.2x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
+2026-12-14,cloudy,neutral,AVGO,VWAP Pullback,buy_limit,361.62,356.8,371.26,1.33,17.853,"Up 3.3% on 1.3x volume, rising VWAP - buy the dip to VWAP",1,stop,361.61,356.8,11:35,-1.072,-1.429,1.0
+2026-12-14,cloudy,neutral,CEG,VWAP Pullback,buy_limit,232.63,229.67,238.55,1.27,14.555,"Up 3.3% on 1.4x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
+2026-12-15,cloudy,neutral,ORCL,VWAP Pullback,buy_limit,107.41,105.72,110.79,1.57,160.212,"Up 9.1% on 4.4x volume, rising VWAP - buy the dip to VWAP",1,eod,107.41,108.36,15:55,0.498,0.784,1.0
+2026-12-15,cloudy,neutral,CEG,VWAP Pullback,buy_limit,242.79,239.79,248.79,1.24,11.245,"Up 3.5% on 1.6x volume, rising VWAP - buy the dip to VWAP",1,eod,242.71,242.31,15:55,-0.214,-0.265,1.0
+2026-12-16,cloudy,neutral,LRCX,VWAP Pullback,buy_limit,183.9,180.45,190.8,1.88,39.316,"Up 7.4% on 1.3x volume, rising VWAP - buy the dip to VWAP",1,stop,183.43,180.45,11:05,-0.917,-1.723,1.0
+2026-12-16,cloudy,neutral,META,VWAP Pullback,buy_limit,672.6,666.06,685.68,0.97,14.051,"Up 2.3% on 1.5x volume, rising VWAP - buy the dip to VWAP",1,stop,669.37,666.06,10:40,-0.608,-0.594,1.0
+2026-12-17,cloudy,neutral,ARM,VWAP Pullback,buy_limit,188.03,184.59,194.91,1.83,42.32,"Up 10.7% on 2.3x volume, rising VWAP - buy the dip to VWAP",1,eod,188.03,192.63,15:55,1.282,2.344,1.0
+2026-12-17,cloudy,neutral,HUT,VWAP Pullback,buy_limit,61.93,60.4,64.99,2.47,35.215,"Up 8.7% on 1.5x volume, rising VWAP - buy the dip to VWAP",1,stop,61.93,60.4,12:50,-1.04,-2.568,1.0
+2026-12-18,sunny,neutral,CCL,VWAP Pullback,buy_limit,30.68,30.43,31.18,0.81,19.748,"Up 6.3% on 5.3x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
+2026-12-18,sunny,neutral,WFC,VWAP Pullback,buy_limit,77.99,77.46,79.05,0.68,15.416,"Up 1.7% on 2.8x volume, rising VWAP - buy the dip to VWAP",1,no_fill,,,,0.0,0.0,
 2026-10-15,cloudy,neutral,TTD,Downtrend Reversal,buy_stop,13.04,12.69,13.74,2.68,13.845,"Down 31% in 60 days, now up 6.1% on 2.3x volume - buy if it makes a new high",1,eod,13.04,13.11,15:55,0.175,0.469,1.0
-2026-10-21,cloudy,neutral,UAL,Downtrend Reversal,buy_stop,102.04,99.8,106.52,2.2,8.205,"Down 21% in 60 days, now up 3.3% on 2.5x volume - buy if it makes a new high",1,eod,102.04,101.68,15:55,-0.204,-0.448,1.0
+2026-10-21,cloudy,neutral,UAL,Downtrend Reversal,buy_stop,102.04,99.8,106.52,2.2,8.206,"Down 21% in 60 days, now up 3.3% on 2.5x volume - buy if it makes a new high",1,eod,102.04,101.68,15:55,-0.204,-0.448,1.0
 2026-10-27,cloudy,neutral,SOFI,Downtrend Reversal,buy_stop,16.36,15.99,17.1,2.26,68.142,"Down 20% in 60 days, now up 12.5% on 5.5x volume - buy if it makes a new high",1,eod,16.36,16.4,15:55,0.05,0.114,1.0
 2026-10-29,cloudy,neutral,DASH,Downtrend Reversal,buy_stop,180.68,177.8,186.44,1.59,31.993,"Down 18% in 60 days, now up 6.3% on 5.1x volume - buy if it makes a new high",1,stop,180.8,177.8,11:55,-1.104,-1.758,1.0
 2026-11-02,cloudy,healthy,RIVN,Downtrend Reversal,buy_stop,13.53,13.09,14.41,3.25,35.521,"Down 24% in 60 days, now up 10.8% on 3.3x volume - buy if it makes a new high",1,stop,13.53,13.09,15:10,-1.03,-3.349,1.0
-2026-11-02,cloudy,healthy,FSLR,Downtrend Reversal,buy_stop,186.1,182.34,193.62,2.02,14.448,"Down 30% in 60 days, now up 6.4% on 2.3x volume - buy if it makes a new high",1,stop,186.1,182.34,12:45,-1.049,-2.118,1.0
-2026-11-04,cloudy,healthy,UBER,Downtrend Reversal,buy_stop,71.31,69.97,73.99,1.88,24.269,"Down 15% in 60 days, now up 6.9% on 3.5x volume - buy if it makes a new high",1,stop,71.43,69.97,14:50,-1.142,-2.142,1.0
-2026-11-04,cloudy,healthy,APP,Downtrend Reversal,buy_stop,268.8,261.79,282.82,2.61,22.468,"Down 23% in 60 days, now up 9.3% on 2.4x volume - buy if it makes a new high",1,eod,268.8,271.3,15:55,0.318,0.829,1.0
-2026-11-06,cloudy,healthy,WYNN,Downtrend Reversal,buy_stop,84.02,81.79,88.48,2.65,14.66,"Down 23% in 60 days, now up 5.3% on 2.8x volume - buy if it makes a new high",1,eod,84.02,83.08,15:55,-0.459,-1.218,1.0
-2026-11-09,cloudy,healthy,NRG,Downtrend Reversal,buy_stop,96.71,93.79,102.55,3.02,18.995,"Down 30% in 60 days, now up 9.1% on 2.1x volume - buy if it makes a new high",1,eod,96.71,97.49,15:55,0.234,0.706,1.0
+2026-11-02,cloudy,healthy,FSLR,Downtrend Reversal,buy_stop,186.1,182.34,193.62,2.02,14.447,"Down 30% in 60 days, now up 6.4% on 2.3x volume - buy if it makes a new high",1,stop,186.1,182.34,12:45,-1.049,-2.118,1.0
+2026-11-04,cloudy,healthy,UBER,Downtrend Reversal,buy_stop,71.31,69.97,73.99,1.88,24.269,"Down 15% in 60 days, now up 6.9% on 3.5x volume - buy if it makes a new high",1,stop,71.53,69.97,14:50,-1.217,-2.279,1.0
+2026-11-04,cloudy,healthy,APP,Downtrend Reversal,buy_stop,268.8,261.79,282.82,2.61,22.468,"Down 23% in 60 days, now up 9.3% on 2.4x volume - buy if it makes a new high",1,eod,268.8,271.34,15:55,0.324,0.844,1.0
+2026-11-06,cloudy,healthy,WYNN,Downtrend Reversal,buy_stop,84.02,81.79,88.48,2.65,14.661,"Down 23% in 60 days, now up 5.3% on 2.8x volume - buy if it makes a new high",1,eod,84.02,83.08,15:55,-0.459,-1.218,1.0
+2026-11-09,cloudy,healthy,NRG,Downtrend Reversal,buy_stop,96.71,93.79,102.55,3.02,18.994,"Down 30% in 60 days, now up 9.1% on 2.1x volume - buy if it makes a new high",1,eod,96.71,97.49,15:55,0.234,0.706,1.0
 2026-11-10,cloudy,healthy,MARA,Downtrend Reversal,buy_stop,7.59,7.2,8.37,5.14,29.885,"Down 32% in 60 days, now up 13.1% on 2.3x volume - buy if it makes a new high",1,no_fill,,,,0.0,0.0,
-2026-11-13,cloudy,healthy,NU,Downtrend Reversal,buy_stop,12.79,12.56,13.25,1.8,22.374,"Down 17% in 60 days, now up 7.9% on 2.8x volume - buy if it makes a new high",1,target,12.79,13.25,12:05,1.943,3.493,1.0
-2026-11-23,cloudy,neutral,NVDA,Downtrend Reversal,buy_stop,171.51,163.78,186.97,4.51,89.932,"Down 42% in 60 days, now up 35.4% on 2.5x volume - buy if it makes a new high",1,no_fill,,,,0.0,0.0,
+2026-11-13,cloudy,healthy,NU,Downtrend Reversal,buy_stop,12.79,12.56,13.25,1.8,20.971,"Down 17% in 60 days, now up 7.9% on 2.7x volume - buy if it makes a new high",1,target,12.79,13.25,12:05,1.943,3.493,1.0
+2026-11-23,cloudy,neutral,NVDA,Downtrend Reversal,buy_stop,171.51,163.46,187.61,4.69,89.932,"Down 42% in 60 days, now up 35.4% on 2.5x volume - buy if it makes a new high",1,no_fill,,,,0.0,0.0,
 2026-12-03,cloudy,neutral,IONQ,Downtrend Reversal,buy_stop,33.86,31.9,37.78,5.79,76.793,"Down 25% in 60 days, now up 17.1% on 4.5x volume - buy if it makes a new high",1,eod,33.86,34.65,15:55,0.383,2.216,1.0
+2026-12-17,cloudy,neutral,BNTX,Downtrend Reversal,buy_stop,88.43,86.6,92.09,2.07,11.729,"Down 16% in 60 days, now up 5.7% on 2.1x volume - buy if it makes a new high",1,stop,88.43,86.6,15:50,-1.048,-2.167,1.0
