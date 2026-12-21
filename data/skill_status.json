@@ -1,7 +1,7 @@
 {
   "Bull Flag": {
     "mode": "practice",
-    "why": "Benched: averaging -0.12R over last 3 real trades",
+    "why": "Needs 10 real trades to play live (has 4) - chart skills must prove themselves first",
     "since": "2026-12-17"
   },
   "Oversold Comeback": {
@@ -51,7 +51,7 @@
   },
   "ORB Stocks in Play": {
     "mode": "live",
-    "why": "Playing: averaging +0.28R over last 18 real trades",
+    "why": "Playing: averaging +0.27R over last 20 real trades",
     "since": "2026-11-04"
   },
   "Oversold Bounce": {
@@ -66,7 +66,7 @@
   },
   "NR7 Breakout": {
     "mode": "live",
-    "why": "Playing: averaging +0.17R over last 13 real trades",
+    "why": "Playing: averaging +0.17R over last 14 real trades",
     "since": "2026-11-07"
   },
   "Turnaround Tuesday": {
@@ -86,7 +86,7 @@
   },
   "VWAP Pullback": {
     "mode": "practice",
-    "why": "Benched: averaging -0.14R over last 20 real trades",
+    "why": "Holding: averaging -0.05R over last 20 real trades (not clearly good or bad)",
     "since": "2026-11-04"
   },
   "Downtrend Reversal": {
