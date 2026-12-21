@@ -1,74 +1,73 @@
-**Day Trade Picks - Fri Dec 18, 2026** (sent 10:30 AM ET)
+**Day Trade Picks - Mon Dec 21, 2026** (sent 10:30 AM ET)
 
-Market mood: ☀️ SUNNY - good day to trade (SPY +0.33% today, above its 20-day average)
+Market mood: ☀️ SUNNY - good day to trade (SPY +0.44% today, above its 20-day average)
 
 How many stocks are rising [practice, info only]: NEUTRAL (51% of S&P 500 stocks in uptrends, long-term trend falling)
 
 👀 Beaten-down watchlist [practice, info only] - furthest below their 6-month high:
-- $IREN: 78% below its high (3 months: -72.1%, today +1.4%)
-- $SMR: 77% below its high (3 months: -69.5%, today +3.5%)
-- $CLSK: 73% below its high (3 months: -65.6%, today +0.9%)
-- $MARA: 71% below its high (3 months: -64.6%, today +1.3%)
-- $SOUN: 68% below its high (3 months: -57.7%, today +3.8%)
+- $IREN: 75% below its high (3 months: -70.8%, today -3.1%)
+- $SMR: 74% below its high (3 months: -65.1%, today -0.3%)
+- $CLSK: 70% below its high (3 months: -63.7%, today -3.8%)
+- $SNDK: 69% below its high (3 months: -60.9%, today -4.0%)
+- $MARA: 67% below its high (3 months: -63.0%, today -6.3%)
 
-**1. $CCL - Crowd Breakout (ORB Stocks in Play)**
-Buy: only if the price climbs UP to $31.23
-Safety (sell if it falls to): $30.59
+**1. $NKE - Crowd Breakout (ORB Stocks in Play)**
+Buy: only if the price climbs UP to $32.11
+Safety (sell if it falls to): $31.71
 Win: no set price - sell at 3:55 PM ET
 If you risked $10: lose $10.00 at Safety.
-Why: Stock in play: 5.2x normal volume, green opening range - buy the breakout
-Luck check (58 past days replayed 2,000 times): the Buy happens 93% of the time. Win first 0%, Safety first 11%. Average +$0.70 per $10 risked. A simulation, not a promise.
-News [practice, info only]: ⚠️ EARNINGS (earnings report today - expect big moves either way)
-Hype [practice, info only]: QUIET (1 Reddit mentions in 24 hours, yesterday: 0)
-⚠️ What could go wrong: earnings report soon - the price can jump or crash
-👀 Early warning: if it falls to $30.91 after you buy (halfway to Safety), the idea is weakening.
+Why: Stock in play: 3.5x normal volume, green opening range - buy the breakout
+Luck check (58 past days replayed 2,000 times): the Buy happens 37% of the time. Win first 0%, Safety first 10%. Average -$0.50 per $10 risked. A simulation, not a promise.
+News [practice, info only]: IN THE NEWS (15 headlines in the last 24 hours, mood: BAD, about: earnings, people)
+Hype [practice, info only]: QUIET (2 Reddit mentions in 24 hours, yesterday: 8)
+⚠️ What could go wrong: nothing special today - just normal risk
+👀 Early warning: if it falls to $31.91 after you buy (halfway to Safety), the idea is weakening.
 
-**2. $DAL - Crowd Breakout (ORB Stocks in Play)**
-Buy: only if the price climbs UP to $81.07
-Safety (sell if it falls to): $80.38
+**2. $VST - Crowd Breakout (ORB Stocks in Play)**
+Buy: only if the price climbs UP to $149.21
+Safety (sell if it falls to): $146.85
 Win: no set price - sell at 3:55 PM ET
 If you risked $10: lose $10.00 at Safety.
-Why: Stock in play: 3.4x normal volume, green opening range - buy the breakout
-Luck check (58 past days replayed 2,000 times): the Buy happens 81% of the time. Win first 0%, Safety first 43%. Average -$0.10 per $10 risked. A simulation, not a promise.
-News [practice, info only]: IN THE NEWS (2 headlines in the last 24 hours, mood: NEUTRAL, about: deal)
-Hype [practice, info only]: QUIET (hardly mentioned on Reddit)
-⚠️ What could go wrong: nothing special today - just normal risk
-👀 Early warning: if it falls to $80.72 after you buy (halfway to Safety), the idea is weakening.
-
-**3. $TGT - Tight Spring (NR7 Breakout)**
-Buy: only if the price climbs UP to $166.50
-Safety (sell if it falls to): $163.86
-Win (sell if it rises to): $171.78
-If you risked $10: lose $10.00 at Safety, win +$20.00 at Win.
-Why: Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $166.49
-Luck check (58 past days replayed 2,000 times): the Buy happens 71% of the time. Win first 0%, Safety first 11%. Average -$0.50 per $10 risked. A simulation, not a promise.
-News [practice, info only]: IN THE NEWS (5 headlines in the last 24 hours, mood: NEUTRAL)
-Hype [practice, info only]: QUIET (hardly mentioned on Reddit)
-⚠️ What could go wrong: nothing special today - just normal risk
-👀 Early warning: if it falls to $165.18 after you buy (halfway to Safety), the idea is weakening.
-
-**4. $ZS - Tight Spring (NR7 Breakout)**
-Buy: only if the price climbs UP to $291.99
-Safety (sell if it falls to): $283.81
-Win (sell if it rises to): $308.35
-If you risked $10: lose $10.00 at Safety, win +$20.00 at Win.
-Why: Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $291.98
-Luck check (58 past days replayed 2,000 times): the Buy happens 93% of the time. Win first 3%, Safety first 16%. Average +$0.70 per $10 risked. A simulation, not a promise.
-News [practice, info only]: QUIET (no headlines in the last 24 hours)
+Why: Stock in play: 3.2x normal volume, green opening range - buy the breakout
+Luck check (58 past days replayed 2,000 times): the Buy happens 62% of the time. Win first 0%, Safety first 21%. Average -$0.30 per $10 risked. A simulation, not a promise.
+News [practice, info only]: IN THE NEWS (8 headlines in the last 24 hours, mood: GOOD, about: deal)
 Hype [practice, info only]: QUIET (1 Reddit mentions in 24 hours, yesterday: 1)
 ⚠️ What could go wrong: nothing special today - just normal risk
-👀 Early warning: if it falls to $287.90 after you buy (halfway to Safety), the idea is weakening.
+👀 Early warning: if it falls to $148.03 after you buy (halfway to Safety), the idea is weakening.
+
+**3. $META - Tight Spring (NR7 Breakout)**
+Buy: only if the price climbs UP to $735.89
+Safety (sell if it falls to): $723.09
+Win (sell if it rises to): $761.49
+If you risked $10: lose $10.00 at Safety, win +$20.00 at Win.
+Why: Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $735.88
+Luck check (58 past days replayed 2,000 times): the Buy happens 84% of the time. Win first 1%, Safety first 18%. Average -$1.00 per $10 risked. A simulation, not a promise.
+News [practice, info only]: IN THE NEWS (3 headlines in the last 24 hours, mood: NEUTRAL, about: people)
+Hype [practice, info only]: QUIET (10 Reddit mentions in 24 hours, 10x yesterday)
+⚠️ What could go wrong: nothing special today - just normal risk
+👀 Early warning: if it falls to $729.49 after you buy (halfway to Safety), the idea is weakening.
+
+**4. $RBLX - Tight Spring (NR7 Breakout)**
+Buy: only if the price climbs UP to $77.55
+Safety (sell if it falls to): $75.76
+Win (sell if it rises to): $81.13
+If you risked $10: lose $10.00 at Safety, win +$20.00 at Win.
+Why: Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $77.54
+Luck check (58 past days replayed 2,000 times): the Buy happens 87% of the time. Win first 6%, Safety first 22%. Average +$1.30 per $10 risked. A simulation, not a promise.
+News [practice, info only]: QUIET (no headlines in the last 24 hours)
+Hype [practice, info only]: QUIET (1 Reddit mentions in 24 hours, yesterday: 0)
+⚠️ What could go wrong: nothing special today - just normal risk
+👀 Early warning: if it falls to $76.66 after you buy (halfway to Safety), the idea is weakening.
 
 --- PRACTICE picks (skills still being tested - just watch, don't trade these) ---
-1. $CCL Dip Buy: buy dip to $30.67, Safety $30.42, Win $31.17, hold up to 2 days (until 3:55 PM on day 2)
-2. $WFC Dip Buy: buy dip to $77.99, Safety $77.46, Win $79.05
-3. $NCLH Dip Buy: buy dip to $19.03, Safety $18.84, Win $19.41
-4. $MA Back Above Normal: buy above $657.78, Safety $654.68, Win $663.98
-5. $KR Back Above Normal: buy above $68.64, Safety $67.85, Win $70.22
-6. $V Back Above Normal: buy above $430.16, Safety $423.46, Win $443.56
-7. $APP Rest & Rocket: buy above $482.71, Safety $469.99, Win $508.15
-8. $IBM Rest & Rocket: buy above $282.75, Safety $278.02, Win $292.21
-9. $MSTR Bounce Back: buy above $57.71, Safety $55.37, Win $61.22
+1. $OKLO Volume Wake-Up: buy above $22.83, Safety $21.48, no Win price, hold up to 3 days (until 3:55 PM on day 3)
+2. $VST Dip Buy: buy dip to $146.82, Safety $145.27, Win $149.92
+3. $RDDT Dip Buy: buy dip to $112.35, Safety $110.94, Win $115.17
+4. $GOOGL Hype Rider: buy above $296.70, Safety $294.45, Win $301.20
+5. $U Back Above Normal: buy above $52.47, Safety $50.11, Win $57.19
+6. $RIVN Dip Buy: buy dip to $13.20, Safety $13.03, Win $13.54
+7. $MSFT Back Above Normal: buy above $465.46, Safety $460.24, Win $475.90
+8. $RBLX Rest & Rocket: buy above $77.55, Safety $75.76, Win $81.13
 
 Not bought by 3:00 PM ET? Forget it. Still holding at 3:55 PM ET? Sell - unless the pick says Hold.
 
