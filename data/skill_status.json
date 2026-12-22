@@ -26,7 +26,7 @@
   },
   "Gap-Down Bounce": {
     "mode": "practice",
-    "why": "Needs 10 real trades to play live (has 7) - chart skills must prove themselves first",
+    "why": "Needs 10 real trades to play live (has 9) - chart skills must prove themselves first",
     "since": "2026-12-17"
   },
   "Hype Breakout": {
@@ -51,7 +51,7 @@
   },
   "ORB Stocks in Play": {
     "mode": "live",
-    "why": "Playing: averaging +0.27R over last 20 real trades",
+    "why": "Playing: averaging +0.11R over last 20 real trades",
     "since": "2026-11-04"
   },
   "Oversold Bounce": {
@@ -81,7 +81,7 @@
   },
   "Beaten-Down Volume": {
     "mode": "practice",
-    "why": "Benched: averaging -0.74R over last 3 real trades",
+    "why": "Benched: averaging -0.87R over last 4 real trades",
     "since": "2026-12-07"
   },
   "VWAP Pullback": {
