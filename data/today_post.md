@@ -1,20 +1,23 @@
-**Day Trade Picks - Wed Dec 23, 2026** (sent 10:30 AM ET)
+**Day Trade Picks - Thu Dec 24, 2026** (sent 10:30 AM ET)
 
-Market mood: ⛅ CLOUDY - mixed day, be picky (SPY -0.34% today, above its 20-day average)
+Market mood: ☀️ SUNNY - good day to trade (SPY +0.73% today, above its 20-day average)
 
-How many stocks are rising [practice, info only]: NEUTRAL (53% of S&P 500 stocks in uptrends, long-term trend falling)
+How many stocks are rising [practice, info only]: NEUTRAL (54% of S&P 500 stocks in uptrends, long-term trend falling)
 
 👀 Beaten-down watchlist [practice, info only] - furthest below their 6-month high:
-- $IREN: 75% below its high (3 months: -71.3%, today -10.7%)
-- $SMR: 74% below its high (3 months: -65.3%, today -11.5%)
-- $CLSK: 71% below its high (3 months: -64.7%, today -7.4%)
-- $MARA: 70% below its high (3 months: -65.8%, today -1.1%)
-- $SNDK: 69% below its high (3 months: -59.6%, today -7.2%)
+- $SMR: 75% below its high (3 months: -66.0%, today +2.1%)
+- $IREN: 74% below its high (3 months: -71.3%, today +7.3%)
+- $CLSK: 71% below its high (3 months: -64.4%, today +2.5%)
+- $SOUN: 69% below its high (3 months: -58.0%, today +3.9%)
+- $SNDK: 69% below its high (3 months: -60.7%, today +2.6%)
 
 No real picks today - nothing met our rules. No trade is a good trade.
 
 --- PRACTICE picks (skills still being tested - just watch, don't trade these) ---
-1. $PATH Bounce Back: buy above $9.07, Safety $8.82, Win $9.45
+1. $WYNN Dip Buy: buy dip to $79.99, Safety $79.35, Win $81.27
+2. $MSTR Dip Buy: buy dip to $64.38, Safety $62.90, Win $67.34
+3. $COIN Back Above Normal: buy above $102.97, Safety $97.68, Win $113.55
+4. $ENPH Dip Buy: buy dip to $21.62, Safety $21.30, Win $22.26
 
 Not bought by 3:00 PM ET? Forget it. Still holding at 3:55 PM ET? Sell - unless the pick says Hold.
 
