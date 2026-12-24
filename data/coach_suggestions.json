@@ -1,28 +1,15 @@
 {
-  "Oversold Comeback": {
-    "change": {
-      "hold_days": 1
-    },
-    "train_R": [
-      -8.29,
-      -2.22
-    ],
-    "test_R": [
-      -1.02,
-      0.0
-    ]
-  },
   "VWAP Pullback": {
     "change": {
       "min_rvol": 2.0
     },
     "train_R": [
-      -13.75,
-      -3.99
+      -17.05,
+      -6.27
     ],
     "test_R": [
-      -1.19,
-      1.99
+      -0.19,
+      1.73
     ]
   }
 }

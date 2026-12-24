@@ -86,7 +86,7 @@
   },
   "VWAP Pullback": {
     "mode": "practice",
-    "why": "Holding: averaging -0.05R over last 20 real trades (not clearly good or bad)",
+    "why": "Holding: averaging -0.07R over last 20 real trades (not clearly good or bad)",
     "since": "2026-11-04"
   },
   "Downtrend Reversal": {
