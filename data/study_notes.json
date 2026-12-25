@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 16:31",
+ "updated": "2026-12-25 16:30",
  "stocks": 178,
  "days": 450,
  "baseline": {
@@ -540,7 +540,7 @@
    "check": {
     "n": 126,
     "rise_pct": 32.5,
-    "fall_pct": 29.4,
+    "fall_pct": 30.2,
     "avg_move": -0.08
    }
   },
@@ -1502,7 +1502,7 @@
     "n": 12,
     "rise_pct": 58.3,
     "fall_pct": 33.3,
-    "avg_move": 0.48
+    "avg_move": 0.47
    }
   },
   {
@@ -1625,7 +1625,7 @@
    "check": {
     "n": 2908,
     "rise_pct": 32.0,
-    "fall_pct": 40.6,
+    "fall_pct": 40.5,
     "avg_move": -0.28
    }
   },
@@ -1780,7 +1780,7 @@
    "check": {
     "n": 1950,
     "rise_pct": 34.3,
-    "fall_pct": 35.5,
+    "fall_pct": 35.4,
     "avg_move": 0.02
    }
   },
@@ -2556,7 +2556,7 @@
     "n": 1243,
     "rise_pct": 34.8,
     "fall_pct": 32.7,
-    "avg_move": 0.23
+    "avg_move": 0.24
    }
   },
   {
@@ -2990,7 +2990,7 @@
     "n": 30,
     "rise_pct": 20.0,
     "fall_pct": 30.0,
-    "avg_move": -0.32
+    "avg_move": -0.33
    }
   },
   {
@@ -3361,7 +3361,7 @@
    "check": {
     "n": 87,
     "rise_pct": 35.6,
-    "fall_pct": 28.7,
+    "fall_pct": 29.9,
     "avg_move": 0.02
    }
   },
@@ -3610,7 +3610,7 @@
     "n": 28,
     "rise_pct": 28.6,
     "fall_pct": 14.3,
-    "avg_move": 0.55
+    "avg_move": 0.56
    }
   },
   {
@@ -3796,7 +3796,7 @@
     "n": 6,
     "rise_pct": 66.7,
     "fall_pct": 0.0,
-    "avg_move": 2.47
+    "avg_move": 2.48
    }
   },
   {
@@ -3889,7 +3889,7 @@
     "n": 8,
     "rise_pct": 37.5,
     "fall_pct": 12.5,
-    "avg_move": -0.42
+    "avg_move": -0.43
    }
   },
   {
@@ -4261,7 +4261,7 @@
     "n": 61,
     "rise_pct": 39.3,
     "fall_pct": 26.2,
-    "avg_move": 1.06
+    "avg_move": 1.05
    }
   },
   {
@@ -4291,7 +4291,7 @@
    "check": {
     "n": 69,
     "rise_pct": 33.3,
-    "fall_pct": 33.3,
+    "fall_pct": 34.8,
     "avg_move": -0.17
    }
   },
@@ -4354,7 +4354,7 @@
     "n": 20,
     "rise_pct": 50.0,
     "fall_pct": 15.0,
-    "avg_move": 0.96
+    "avg_move": 0.97
    }
   },
   {
@@ -4385,7 +4385,7 @@
     "n": 43,
     "rise_pct": 48.8,
     "fall_pct": 11.6,
-    "avg_move": 1.1
+    "avg_move": 1.09
    }
   },
   {
@@ -4446,8 +4446,8 @@
    "check": {
     "n": 45,
     "rise_pct": 46.7,
-    "fall_pct": 8.9,
-    "avg_move": 1.12
+    "fall_pct": 11.1,
+    "avg_move": 1.11
    }
   },
   {
