@@ -21,7 +21,7 @@
   },
   "Gap & Go": {
     "mode": "practice",
-    "why": "Holding: averaging +0.08R over backtest (21 trades) (not clearly good or bad)",
+    "why": "Holding: averaging -0.07R over backtest (10 trades) (not clearly good or bad)",
     "since": "2026-10-28"
   },
   "Gap-Down Bounce": {
