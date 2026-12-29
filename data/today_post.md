@@ -1,58 +1,68 @@
-**Day Trade Picks - Mon Dec 28, 2026** (sent 10:30 AM ET)
+**Day Trade Picks - Tue Dec 29, 2026** (sent 10:30 AM ET)
 
-Market mood: ⛅ CLOUDY - mixed day, be picky (SPY -0.39% today, above its 20-day average)
+Market mood: ⛅ CLOUDY - mixed day, be picky (SPY -0.16% today, above its 20-day average)
 
-How many stocks are rising [practice, info only]: NEUTRAL (56% of S&P 500 stocks in uptrends, long-term trend falling)
+How many stocks are rising [practice, info only]: NEUTRAL (57% of S&P 500 stocks in uptrends, long-term trend falling)
 
 👀 Beaten-down watchlist [practice, info only] - furthest below their 6-month high:
-- $SMR: 73% below its high (3 months: -61.7%, today -3.8%)
-- $IREN: 72% below its high (3 months: -67.1%, today +0.2%)
-- $CLSK: 69% below its high (3 months: -60.3%, today +0.5%)
-- $SNDK: 69% below its high (3 months: -59.2%, today -0.3%)
-- $SOUN: 68% below its high (3 months: -54.5%, today -5.7%)
+- $SMR: 73% below its high (3 months: -60.7%, today +2.8%)
+- $IREN: 72% below its high (3 months: -66.2%, today +3.7%)
+- $SOUN: 69% below its high (3 months: -56.3%, today +0.4%)
+- $SNDK: 69% below its high (3 months: -59.4%, today -1.1%)
+- $CLSK: 67% below its high (3 months: -59.9%, today +0.7%)
 
-**1. $CHWY - Tight Spring (NR7 Breakout)**
-Buy: only if the price climbs UP to $27.53
-Safety (sell if it falls to): $26.91
-Win (sell if it rises to): $28.77
-If you risked $10: lose $10.00 at Safety, win +$20.00 at Win.
-Why: Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $27.52
-Luck check (57 past days replayed 2,000 times): the Buy happens 87% of the time. Win first 2%, Safety first 17%. Average +$0.20 per $10 risked. A simulation, not a promise.
-News [practice, info only]: QUIET (no headlines in the last 24 hours)
-Hype [practice, info only]: QUIET (hardly mentioned on Reddit)
-⚠️ What could go wrong: nothing special today - just normal risk
-👀 Early warning: if it falls to $27.22 after you buy (halfway to Safety), the idea is weakening.
-
-**2. $REGN - Tight Spring (NR7 Breakout)**
-Buy: only if the price climbs UP to $1055.06
-Safety (sell if it falls to): $1046.28
-Win (sell if it rises to): $1072.62
-If you risked $10: lose $10.00 at Safety, win +$20.00 at Win.
-Why: Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $1055.05
-Luck check (56 past days replayed 2,000 times): the Buy happens 77% of the time. Win first 12%, Safety first 34%. Average +$0.40 per $10 risked. A simulation, not a promise.
-News [practice, info only]: QUIET (no headlines in the last 24 hours)
-Hype [practice, info only]: QUIET (hardly mentioned on Reddit)
-⚠️ What could go wrong: nothing special today - just normal risk
-👀 Early warning: if it falls to $1050.67 after you buy (halfway to Safety), the idea is weakening.
-
-**3. $DLTR - Crowd Breakout (ORB Stocks in Play)**
-Buy: only if the price climbs UP to $154.82
-Safety (sell if it falls to): $151.34
+**1. $IONQ - Crowd Breakout (ORB Stocks in Play)**
+Buy: only if the price climbs UP to $34.22
+Safety (sell if it falls to): $32.93
 Win: no set price - sell at 3:55 PM ET
 If you risked $10: lose $10.00 at Safety.
-Why: Stock in play: 2.4x normal volume, green opening range - buy the breakout
-Luck check (57 past days replayed 2,000 times): the Buy happens 89% of the time. Win first 0%, Safety first 8%. Average +$0.70 per $10 risked. A simulation, not a promise.
-News [practice, info only]: QUIET (no headlines in the last 24 hours)
+Why: Stock in play: 3.9x normal volume, green opening range - buy the breakout
+Luck check (57 past days replayed 2,000 times): the Buy happens 58% of the time. Win first 0%, Safety first 9%. Average +$0.30 per $10 risked. A simulation, not a promise.
+News [practice, info only]: IN THE NEWS (10 headlines in the last 24 hours, mood: GOOD)
+Hype [practice, info only]: QUIET (6 Reddit mentions in 24 hours, 6x yesterday)
+⚠️ What could go wrong: this skill lost $10.45 on its last 8 picks
+👀 Early warning: if it falls to $33.58 after you buy (halfway to Safety), the idea is weakening.
+
+**2. $UPS - Tight Spring (NR7 Breakout)**
+Buy: only if the price climbs UP to $116.11
+Safety (sell if it falls to): $115.24
+Win (sell if it rises to): $117.85
+If you risked $10: lose $10.00 at Safety, win +$20.00 at Win.
+Why: Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $116.10
+Luck check (57 past days replayed 2,000 times): the Buy happens 91% of the time. Win first 13%, Safety first 29%. Average +$2.10 per $10 risked. A simulation, not a promise.
+News [practice, info only]: IN THE NEWS (1 headline in the last 24 hours, mood: NEUTRAL)
 Hype [practice, info only]: QUIET (hardly mentioned on Reddit)
 ⚠️ What could go wrong: nothing special today - just normal risk
-👀 Early warning: if it falls to $153.08 after you buy (halfway to Safety), the idea is weakening.
+👀 Early warning: if it falls to $115.67 after you buy (halfway to Safety), the idea is weakening.
+
+**3. $RGTI - Crowd Breakout (ORB Stocks in Play)**
+Buy: only if the price climbs UP to $11.31
+Safety (sell if it falls to): $10.92
+Win: no set price - sell at 3:55 PM ET
+If you risked $10: lose $10.00 at Safety.
+Why: Stock in play: 2.2x normal volume, green opening range - buy the breakout
+Luck check (57 past days replayed 2,000 times): the Buy happens 65% of the time. Win first 0%, Safety first 15%. Average -$0.10 per $10 risked. A simulation, not a promise.
+News [practice, info only]: IN THE NEWS (4 headlines in the last 24 hours, mood: GOOD)
+Hype [practice, info only]: QUIET (hardly mentioned on Reddit)
+⚠️ What could go wrong: this skill lost $10.45 on its last 8 picks
+👀 Early warning: if it falls to $11.12 after you buy (halfway to Safety), the idea is weakening.
+
+**4. $RUN - Tight Spring (NR7 Breakout)**
+Buy: only if the price climbs UP to $8.74
+Safety (sell if it falls to): $8.51
+Win (sell if it rises to): $9.20
+If you risked $10: lose $10.00 at Safety, win +$20.00 at Win.
+Why: Yesterday was its quietest day in 7 days, in an uptrend - buy if it breaks out above $8.73
+Luck check (57 past days replayed 2,000 times): the Buy happens 71% of the time. Win first 4%, Safety first 23%. Average -$0.10 per $10 risked. A simulation, not a promise.
+News [practice, info only]: IN THE NEWS (1 headline in the last 24 hours, mood: NEUTRAL)
+Hype [practice, info only]: QUIET (hardly mentioned on Reddit)
+⚠️ What could go wrong: nothing special today - just normal risk
+👀 Early warning: if it falls to $8.62 after you buy (halfway to Safety), the idea is weakening.
 
 --- PRACTICE picks (skills still being tested - just watch, don't trade these) ---
-1. $DLTR Dip Buy: buy dip to $153.91, Safety $152.65, Win $156.43
-2. $TGT Dip Buy: buy dip to $162.39, Safety $161.14, Win $164.89
-3. $CHWY Strong Kid: buy above $27.53, Safety $27.07, Win $28.45, hold up to 2 days (until 3:55 PM on day 2)
-4. $NVO Dip Buy: buy dip to $40.12, Safety $39.88, Win $40.60
-5. $AA Back Above Normal: buy above $36.00, Safety $35.75, Win $36.50
+1. $IONQ Dip Buy: buy dip to $33.41, Safety $32.73, Win $34.77
+2. $QBTS Dip Buy: buy dip to $9.27, Safety $9.06, Win $9.69
+3. $RGTI Dip Buy: buy dip to $11.07, Safety $10.81, Win $11.59
 
 Not bought by 3:00 PM ET? Forget it. Still holding at 3:55 PM ET? Sell - unless the pick says Hold.
 
