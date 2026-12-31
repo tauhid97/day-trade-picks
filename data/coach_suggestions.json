@@ -1,28 +1,15 @@
 {
-  "ORB Stocks in Play": {
-    "change": {
-      "min_rvol": 3.0
-    },
-    "train_R": [
-      -3.51,
-      -0.37
-    ],
-    "test_R": [
-      1.85,
-      3.31
-    ]
-  },
   "VWAP Pullback": {
     "change": {
       "stop_atr": 0.4
     },
     "train_R": [
-      -13.9,
-      -6.29
+      -12.33,
+      -4.99
     ],
     "test_R": [
-      -8.36,
-      -0.29
+      -8.63,
+      -0.54
     ]
   }
 }
