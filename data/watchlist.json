@@ -1,37 +1,37 @@
 {
- "date": "2026-12-30",
- "market_chg": -0.14,
+ "date": "2026-12-31",
+ "market_chg": -0.6,
  "red_day": false,
  "beaten": [
   {
    "ticker": "SMR",
-   "below_high_pct": 74,
-   "chg_3m": -62.0,
-   "today": -3.8333336512247684
+   "below_high_pct": 75,
+   "chg_3m": -63.4,
+   "today": -2.9824492130764435
   },
   {
    "ticker": "IREN",
-   "below_high_pct": 71,
-   "chg_3m": -65.5,
-   "today": -4.001413491236228
+   "below_high_pct": 74,
+   "chg_3m": -67.9,
+   "today": -1.7254630531283621
   },
   {
    "ticker": "CLSK",
-   "below_high_pct": 68,
-   "chg_3m": -60.4,
-   "today": -5.031370743234875
-  },
-  {
-   "ticker": "SNDK",
-   "below_high_pct": 68,
-   "chg_3m": -60.2,
-   "today": 0.4392104687430676
+   "below_high_pct": 71,
+   "chg_3m": -62.1,
+   "today": -2.1097027312509398
   },
   {
    "ticker": "MARA",
-   "below_high_pct": 67,
-   "chg_3m": -58.2,
-   "today": -3.059071475277908
+   "below_high_pct": 69,
+   "chg_3m": -60.1,
+   "today": -0.4474268873658316
+  },
+  {
+   "ticker": "SOUN",
+   "below_high_pct": 69,
+   "chg_3m": -57.9,
+   "today": -3.042389421694691
   }
  ],
  "holding_up": []
