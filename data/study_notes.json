@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 16:30",
+ "updated": "2027-01-01 16:31",
  "stocks": 178,
  "days": 450,
  "baseline": {
@@ -354,7 +354,7 @@
    "check": {
     "n": 11806,
     "rise_pct": 32.2,
-    "fall_pct": 36.2,
+    "fall_pct": 36.3,
     "avg_move": -0.07
    }
   },
@@ -448,7 +448,7 @@
     "n": 64,
     "rise_pct": 31.2,
     "fall_pct": 43.8,
-    "avg_move": -0.21
+    "avg_move": -0.2
    }
   },
   {
@@ -1409,7 +1409,7 @@
     "n": 12,
     "rise_pct": 25.0,
     "fall_pct": 66.7,
-    "avg_move": -1.01
+    "avg_move": -1.0
    }
   },
   {
@@ -1471,7 +1471,7 @@
     "n": 34,
     "rise_pct": 35.3,
     "fall_pct": 44.1,
-    "avg_move": 0.27
+    "avg_move": 0.28
    }
   },
   {
@@ -2618,7 +2618,7 @@
     "n": 1,
     "rise_pct": 0.0,
     "fall_pct": 100.0,
-    "avg_move": -2.47
+    "avg_move": -2.31
    }
   },
   {
@@ -2649,7 +2649,7 @@
     "n": 2,
     "rise_pct": 0.0,
     "fall_pct": 100.0,
-    "avg_move": -2.11
+    "avg_move": -2.04
    }
   },
   {
@@ -2896,7 +2896,7 @@
    "check": {
     "n": 9567,
     "rise_pct": 29.1,
-    "fall_pct": 32.1,
+    "fall_pct": 32.0,
     "avg_move": -0.01
    }
   },
@@ -2959,7 +2959,7 @@
     "n": 21,
     "rise_pct": 28.6,
     "fall_pct": 28.6,
-    "avg_move": -0.16
+    "avg_move": -0.15
    }
   },
   {
@@ -2990,7 +2990,7 @@
     "n": 36,
     "rise_pct": 19.4,
     "fall_pct": 33.3,
-    "avg_move": -0.42
+    "avg_move": -0.41
    }
   },
   {
@@ -3021,7 +3021,7 @@
     "n": 78,
     "rise_pct": 19.2,
     "fall_pct": 32.1,
-    "avg_move": -0.24
+    "avg_move": -0.23
    }
   },
   {
@@ -3300,7 +3300,7 @@
     "n": 128,
     "rise_pct": 40.6,
     "fall_pct": 34.4,
-    "avg_move": 0.45
+    "avg_move": 0.44
    }
   },
   {
@@ -4106,7 +4106,7 @@
     "n": 16,
     "rise_pct": 18.8,
     "fall_pct": 37.5,
-    "avg_move": -0.34
+    "avg_move": -0.36
    }
   },
   {
@@ -4136,7 +4136,7 @@
    "check": {
     "n": 6328,
     "rise_pct": 31.1,
-    "fall_pct": 35.2,
+    "fall_pct": 35.3,
     "avg_move": -0.04
    }
   },
@@ -4354,7 +4354,7 @@
     "n": 32,
     "rise_pct": 34.4,
     "fall_pct": 31.2,
-    "avg_move": 0.24
+    "avg_move": 0.25
    }
   },
   {
